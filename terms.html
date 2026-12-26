@@ -31,71 +31,153 @@
 <link rel="apple-touch-icon" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
 
 <link rel="preconnect" href="https://cdn.tailwindcss.com" />
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+<link rel="preconnect" href="https://res.cloudinary.com" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
-<script>
-tailwind.config = {
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
   theme: {
     extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
       colors: {
-        brand: {
-          dark: '#0B131F', cardBg: '#121C2B', lightBg: '#F8FAFC',
-          lime: '#B8EC34', limeHover: '#a3d928', accent: '#10B981', muted: '#94A3B8'
-        }
+        'charcoal': '#2B3036',
+        'on-charcoal': '#F7F4EF',
+        'charcoal-muted': '#42474E',
+        'on-charcoal-muted': '#E6E0D6',
+        'terracotta-accent': '#9E3B24',
+        'on-terracotta-accent': '#FFFFFF',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#2B3036',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E0D6',
+        'light-on-secondary-container': '#2B3036',
+        'light-tertiary': '#004B5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DDF4FF',
+        'light-on-tertiary-container': '#003543',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#1C1B19',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#E6E0D6',
+        'light-surface-bright': '#FAF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1ECE4',
+        'light-surface-container': '#E9E3D9',
+        'light-surface-container-high': '#E0D9CE',
+        'light-surface-container-highest': '#D6CEC2',
+        'light-on-surface': '#1C1B19',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#524E48',
+        'light-outline': '#7D776E',
+        'light-outline-variant': '#D2CBC0',
+        'light-inverse-surface': '#2B3036',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#FFB4A3',
       },
-      boxShadow: {
-        'glow': '0 0 25px rgba(184, 236, 52, 0.25)',
-        'card-glow': '0 10px 30px -10px rgba(0, 0, 0, 0.3)'
-      }
-    }
-  }
-}
+      borderRadius: { 'none': '0px', 'sm': '2px', 'DEFAULT': '2px', 'md': '4px', 'full': '9999px' },
+      spacing: {
+        'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px',
+        'section': '64px', 'section-lg': '96px', 'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms', 'panel-enter': '250ms' },
+      transitionTimingFunction: { 'state-change': 'cubic-bezier(0.2, 0, 0, 1)', 'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)' },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
 <style>
-  body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0B131F; color: #F8FAFC; }
-  .glass-pill { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12); }
+  .material-symbols-outlined {
+    display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+    box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+  }
+  [hidden] { display: none !important; }
 
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-track { background: #0B131F; }
-  ::-webkit-scrollbar-thumb { background: #24303f; border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: #B8EC34; }
+  .skip-link { position:absolute; left:-9999px; top:0; z-index:100; padding:10px 16px; background:#7E240F; color:#FFFFFF; font-weight:700; border-radius:0 0 2px 0; }
+  .skip-link:focus { left:0; }
 
-  /* ============ POLICY BODY — DARK TEXT ============ */
+  *:focus-visible { outline: 2px solid #7E240F; outline-offset: 2px; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+
+  /* ============ POLICY BODY — light editorial ============ */
   .policy-body p {
-    color: #0f172a;
+    color: #524E48;
     line-height: 1.85;
     margin-bottom: 1rem;
     font-size: 0.95rem;
   }
   .policy-body h2 {
-    color: #0B131F;
-    font-weight: 800;
-    font-size: 1.35rem;
+    font-family: 'Instrument Serif', serif;
+    color: #1C1B19;
+    font-weight: 400;
+    font-size: 1.5rem;
     margin-top: 2.25rem;
     margin-bottom: 0.85rem;
     letter-spacing: -0.02em;
+    padding-top: 0.5rem;
   }
   .policy-body h3 {
-    color: #0B131F;
-    font-weight: 700;
+    font-family: 'Instrument Sans', sans-serif;
+    color: #1C1B19;
+    font-weight: 600;
     font-size: 1.05rem;
     margin-top: 1.5rem;
     margin-bottom: 0.5rem;
   }
   .policy-body ul {
-    margin: 1rem 0 1.25rem 1.25rem;
+    margin: 1rem 0 1.25rem 0.25rem;
     list-style: none;
   }
   .policy-body ul li {
-    color: #0f172a;
+    color: #524E48;
     padding-left: 1.5rem;
     position: relative;
     margin-bottom: 0.5rem;
@@ -110,22 +192,22 @@ tailwind.config = {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #B8EC34;
+    background: #9E3B24;
   }
   .policy-body a {
-    color: #0B131F;
+    color: #7E240F;
     text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-decoration-color: #B8EC34;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #9E3B24;
     text-underline-offset: 2px;
     font-weight: 600;
   }
-  .policy-body a:hover { color: #5a7d0a; }
-  .policy-body strong { color: #0B131F; font-weight: 700; }
+  .policy-body a:hover { color: #9E3B24; }
+  .policy-body strong { color: #1C1B19; font-weight: 700; }
   .policy-body ol {
-    margin: 1rem 0 1.25rem 1.5rem;
+    margin: 1rem 0 1.25rem 1.25rem;
     list-style: decimal;
-    color: #0f172a;
+    color: #524E48;
   }
   .policy-body ol li {
     padding-left: 0.5rem;
@@ -134,26 +216,29 @@ tailwind.config = {
     font-size: 0.95rem;
   }
   .policy-body blockquote {
-    border-left: 4px solid #B8EC34;
+    border-left: 3px solid #9E3B24;
     padding: 0.75rem 0 0.75rem 1.25rem;
     margin: 1.25rem 0;
-    color: #334155;
-    background: #f1f5f9;
-    border-radius: 0 8px 8px 0;
-    font-style: italic;
+    color: #1C1B19;
+    background: #F1ECE4;
+    border-radius: 0 2px 2px 0;
+    font-family: 'Instrument Serif', serif;
+    font-style: normal;
+    font-size: 1.15rem;
   }
 
-  .toc-link { color: #94a3b8; transition: color .15s; font-size: 0.85rem; display: block; padding: 0.35rem 0; }
-  .toc-link:hover { color: #B8EC34; }
-  .toc-link.active { color: #B8EC34; font-weight: 600; }
-
-  *:focus-visible { outline: 2px solid #B8EC34; outline-offset: 2px; border-radius: 4px; }
-  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
-
-  .skip-link { position:absolute; left:-9999px; top:0; z-index:100; padding:10px 16px; background:#0B131F; color:#B8EC34; font-weight:700; border-radius:0 0 8px 0; }
-  .skip-link:focus { left:0; }
-
-  #fab-actions { transform-origin: bottom right; }
+  /* ============ TOC ============ */
+  .toc-link {
+    color: #524E48;
+    transition: color .15s;
+    font-size: 0.85rem;
+    display: block;
+    padding: 0.35rem 0;
+    border-left: 2px solid transparent;
+    padding-left: 0.75rem;
+  }
+  .toc-link:hover { color: #7E240F; }
+  .toc-link.active { color: #7E240F; font-weight: 600; border-left-color: #7E240F; }
 </style>
 
 <script type="application/ld+json">
@@ -173,93 +258,100 @@ tailwind.config = {
 </script>
 </head>
 
-<body class="overflow-x-hidden antialiased selection:bg-brand-lime selection:text-brand-dark">
+<body class="bg-light-surface text-light-on-surface antialiased overflow-x-hidden selection:bg-light-primary selection:text-light-on-primary">
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<!-- ================= HEADER ================= -->
-<header id="navbar" role="banner" class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-20">
-      <a href="index.html" class="flex items-center gap-3 group" aria-label="Kilimanjaro Group home">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-14 w-auto group-hover:scale-105 transition-transform" width="200" height="56" />
-      </a>
-
-      <nav class="hidden lg:flex items-center space-x-1 bg-white/5 px-6 py-2 rounded-full border border-white/10" aria-label="Main navigation">
-        <a href="index.html#overview" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">About</a>
-        <a href="products.html" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Products</a>
-        <a href="index.html#services" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Services</a>
-        <a href="index.html#divisions" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Divisions</a>
-        <a href="news.html" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">News</a>
-        <a href="index.html#partners" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Partners</a>
-      </nav>
-
-      <div class="hidden sm:flex items-center gap-6">
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Staff Login</a>
-        <a href="contact.html" class="px-6 py-3 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 flex items-center gap-2 shadow-glow">
-          Get in Touch <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i>
-        </a>
+<!-- ================= HEADER / NAVBAR ================= -->
+<header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+    <a href="index.html" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-12 w-auto object-contain shrink-0" loading="eager" />
+      <div class="flex flex-col">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-tight">Kilimanjaro Group</span>
+        <span data-design-text-token="mono-sm" class="hidden sm:block font-mono text-mono-sm text-light-on-surface-variant">EST. 2011 · KAHAMA, TANZANIA</span>
       </div>
+    </a>
 
-      <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white text-2xl focus:outline-none" aria-label="Toggle menu">
-        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">FAQ</span></a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-sm shrink-0">
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hidden sm:inline-flex font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Staff Login</span>
+      </a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg"><span class="hidden sm:inline">Get in </span>Touch</span>
+      </a>
+      <button id="mobile-menu-btn" class="lg:hidden text-light-on-surface text-2xl focus:outline-none" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">menu</span>
       </button>
     </div>
   </div>
 
-  <div id="mobile-menu" class="hidden lg:hidden bg-brand-cardBg border-b border-white/10 px-6 py-6">
-    <nav class="flex flex-col gap-4" aria-label="Mobile navigation">
-      <a href="index.html#overview" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">About</a>
-      <a href="products.html" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Products</a>
-      <a href="index.html#services" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Services</a>
-      <a href="index.html#divisions" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Divisions</a>
-      <a href="news.html" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">News</a>
-      <a href="index.html#partners" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Partners</a>
-      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener noreferrer" class="mt-2 w-full text-center py-3 text-brand-lime font-bold rounded-xl border border-brand-lime/30 flex items-center justify-center mobile-link">Staff Login</a>
-      <a href="contact.html" class="mt-2 w-full text-center py-3 bg-brand-lime text-brand-dark font-bold rounded-xl shadow-glow mobile-link">Get in Touch</a>
+  <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-lg">
+    <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">FAQ</span></a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Staff Login</span></a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg mobile-link">
+        <span data-design-text-token="label-lg">Get in Touch</span>
+      </a>
     </nav>
   </div>
 </header>
 
 <!-- ================= HERO ================= -->
-<section class="relative pt-40 pb-16 lg:pt-48 lg:pb-20 bg-brand-dark overflow-hidden">
-  <div class="absolute top-1/4 right-10 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="absolute top-1/3 left-10 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+<section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
+  <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-16 lg:py-20 flex flex-col gap-gutter-md">
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center gap-3 px-4 py-2 rounded-full glass-pill border border-white/15 text-xs font-semibold text-gray-300 mb-6">
-      <a href="index.html" class="hover:text-brand-lime transition-colors">Home</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500" aria-hidden="true"></i>
-      <span class="text-brand-lime" aria-current="page">Terms of Service</span>
+    <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center gap-gutter-sm self-start bg-charcoal-muted/90 border border-on-charcoal-muted/20 px-3 py-1 rounded-sm">
+      <a href="index.html" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">HOME</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <span class="font-mono text-mono-sm text-terracotta-accent uppercase" aria-current="page">TERMS OF SERVICE</span>
     </nav>
 
-    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] max-w-4xl">
-      Terms of <span class="text-brand-lime">Service</span>
+    <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-charcoal text-balance max-w-4xl leading-tight">
+      Terms of Service
     </h1>
 
-    <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed mt-6">
+    <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-charcoal-muted max-w-prose text-pretty">
       The terms governing your use of our website and engagement with Kilimanjaro Group's products and services.
     </p>
 
-    <div class="flex flex-wrap items-center gap-4 mt-8 text-xs text-gray-400">
-      <span class="inline-flex items-center gap-2"><i class="fa-solid fa-calendar text-brand-lime" aria-hidden="true"></i> Last updated: <strong class="text-gray-200">29 September 2026</strong></span>
-      <span class="inline-flex items-center gap-2"><i class="fa-solid fa-scale-balanced text-brand-lime" aria-hidden="true"></i> Governed by the laws of Tanzania</span>
+    <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-charcoal-muted">
+      <span class="flex items-center gap-gutter-sm font-mono text-mono-sm text-on-charcoal-muted">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+        Last updated: <strong class="text-on-charcoal">29 September 2026</strong>
+      </span>
+      <span class="flex items-center gap-gutter-sm font-mono text-mono-sm text-on-charcoal-muted">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">balance</span>
+        Governed by the laws of Tanzania
+      </span>
     </div>
   </div>
 </section>
 
 <!-- ================= CONTENT ================= -->
-<section class="relative bg-[#F8FAFC] text-slate-900">
-  <div class="absolute top-0 left-0 right-0 h-40 pointer-events-none z-10" style="background: linear-gradient(to bottom, rgba(11,19,31,0.92) 0%, rgba(11,19,31,0.5) 40%, rgba(11,19,31,0.1) 80%, rgba(11,19,31,0) 100%);"></div>
-
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 relative z-20">
-    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14">
+<main id="main-content" class="bg-light-surface py-section lg:py-section-lg">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+    <div class="grid lg:grid-cols-12 gap-gutter-xl">
 
       <!-- TOC -->
       <aside class="lg:col-span-3 lg:sticky lg:top-28 lg:self-start" aria-label="Table of contents">
-        <div class="bg-brand-cardBg rounded-2xl border border-white/10 p-5">
-          <h2 class="text-xs font-extrabold uppercase tracking-widest text-brand-lime mb-3">On This Page</h2>
-          <nav id="toc" class="space-y-0.5">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg">
+          <h2 class="font-mono text-mono-sm text-light-primary uppercase mb-gutter-md">On This Page</h2>
+          <nav id="toc" class="flex flex-col gap-gutter-xs">
             <a href="#acceptance" class="toc-link">1. Acceptance of Terms</a>
             <a href="#eligibility" class="toc-link">2. Eligibility</a>
             <a href="#use-of-site" class="toc-link">3. Use of the Site</a>
@@ -281,7 +373,7 @@ tailwind.config = {
 
       <!-- Body -->
       <div class="lg:col-span-9">
-        <article id="main-content" class="bg-white rounded-3xl border border-slate-200 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)] p-8 sm:p-12">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg sm:p-gutter-xl">
           <div class="policy-body">
 
             <section id="acceptance">
@@ -447,11 +539,11 @@ tailwind.config = {
               </ul>
             </section>
 
-            <div class="mt-12 pt-8 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+            <div class="mt-gutter-xl pt-gutter-lg border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md font-mono text-mono-sm text-light-on-surface-variant">
               <span>© 2026 Kilimanjaro Group Ltd. All rights reserved.</span>
-              <span class="flex gap-4">
-                <a href="privacy.html" class="hover:text-brand-dark font-semibold">Privacy Policy</a>
-                <a href="csr.html" class="hover:text-brand-dark font-semibold">CSR</a>
+              <span class="flex gap-gutter-md">
+                <a href="privacy.html" class="text-light-primary hover:underline font-semibold">Privacy Policy</a>
+                <a href="csr.html" class="text-light-primary hover:underline font-semibold">CSR</a>
               </span>
             </div>
           </div>
@@ -460,79 +552,81 @@ tailwind.config = {
 
     </div>
   </div>
-</section>
+</main>
 
 <!-- ================= FOOTER ================= -->
-<footer class="bg-brand-dark text-gray-400 py-16 border-t border-white/5 text-xs" role="contentinfo">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-12 gap-10">
-      <div class="md:col-span-4 space-y-4">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-16 w-auto" width="200" height="64" loading="lazy" />
-        <p class="text-gray-400 leading-relaxed">Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.</p>
-        <div class="flex gap-3 text-base">
-          <a href="https://facebook.com/kilimanjarogroup" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-          <a href="https://x.com/kilimanjarogroup" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-          <a href="https://linkedin.com/company/kilimanjaro-group" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-        </div>
-      </div>
-      <div class="md:col-span-2">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Branches</h3>
-        <ul class="space-y-2">
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Geita</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Mwanza</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Musoma (MMG)</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Dar es Salaam</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Tanga · Dodoma · Nzega</a></li>
-        </ul>
-      </div>
-      <div class="md:col-span-2">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Quick Links</h3>
-        <ul class="space-y-2">
-          <li><a href="index.html" class="hover:text-brand-lime transition-colors">Home</a></li>
-          <li><a href="products.html" class="hover:text-brand-lime transition-colors">Products</a></li>
-          <li><a href="news.html" class="hover:text-brand-lime transition-colors">News</a></li>
-          <li><a href="privacy.html" class="hover:text-brand-lime transition-colors">Privacy Policy</a></li>
-          <li><a href="terms.html" class="hover:text-brand-lime transition-colors">Terms of Service</a></li>
-        </ul>
-      </div>
-      <div class="md:col-span-4">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Stay Connected</h3>
-        <p class="mb-4">Get updates on our solutions and news.</p>
-        <form class="flex gap-2 bg-white/5 border border-white/10 rounded-full p-1" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-          <label for="footerEmail" class="sr-only">Email address</label>
-          <input id="footerEmail" type="email" placeholder="Your email" required class="flex-1 bg-transparent px-4 py-2 text-xs text-white outline-none" />
-          <button type="submit" class="px-5 py-2 rounded-full bg-brand-lime text-brand-dark font-extrabold text-xs hover:bg-brand-limeHover transition-colors">Join</button>
-        </form>
-        <p class="mt-4 text-xs"><i class="fa-solid fa-envelope text-brand-lime" aria-hidden="true"></i> <a href="mailto:info@kilimanjarogroupltd.co.tz" class="hover:text-brand-lime">info@kilimanjarogroupltd.co.tz</a></p>
-        <p class="mt-1 text-xs"><i class="fa-solid fa-phone text-brand-lime" aria-hidden="true"></i> +255 679 746 702 · +27 76 896 8767</p>
+<footer class="bg-charcoal text-on-charcoal-muted py-section border-t border-charcoal-muted" role="contentinfo">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+    <div class="md:col-span-4 flex flex-col gap-gutter-md">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-16 w-auto object-contain shrink-0" loading="lazy" />
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted text-pretty">
+        Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.
+      </p>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">EST. 2011 · KAHAMA, TANZANIA</span>
+      <div class="flex gap-gutter-sm">
+        <a href="https://facebook.com/kilimanjarogroup" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="Facebook"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">public</span></a>
+        <a href="https://x.com/kilimanjarogroup" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="X Twitter"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">alternate_email</span></a>
+        <a href="https://linkedin.com/company/kilimanjaro-group" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="LinkedIn"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">work</span></a>
       </div>
     </div>
-    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-      <span>© 2026 Kilimanjaro Group. All rights reserved.</span>
-      <span class="flex gap-4">
-        <a href="privacy.html" class="hover:text-brand-lime transition-colors">Privacy</a>
-        <a href="terms.html" class="hover:text-brand-lime transition-colors">Terms</a>
-        <a href="csr.html" class="hover:text-brand-lime transition-colors">CSR</a>
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener noreferrer" class="hover:text-brand-lime transition-colors">Staff Login</a>
-      </span>
+
+    <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Branches</span>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Geita</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mwanza</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Musoma (MMG)</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Dar es Salaam</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Tanga · Dodoma · Nzega</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Quick Links</span>
+      <a href="index.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Home</a>
+      <a href="products.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Products</a>
+      <a href="news.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">News</a>
+      <a href="privacy.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy Policy</a>
+      <a href="terms.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms of Service</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Contact</span>
+      <a href="tel:+255679746702" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+255 679 746 702</a>
+      <a href="tel:+27768968767" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+27 76 896 8767</a>
+      <a href="mailto:info@kilimanjarogroupltd.co.tz" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">info@kilimanjarogroupltd.co.tz</a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Staff Login</a>
+      <a href="https://bufqcwcicvwknpyrofhc.supabase.co/storage/v1/object/public/documents/company%20profile/kilimanjaro%20CPv2.pdf-compressed.pdf" download="Kilimanjaro-Group-Company-Profile.pdf" target="_blank" rel="noopener" class="font-body text-body-sm text-light-primary hover:underline">Download Company Profile</a>
+    </div>
+  </div>
+
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin mt-gutter-xl pt-gutter-md border-t border-charcoal-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">© 2026 Kilimanjaro Group. All rights reserved.</span>
+    <div class="flex items-center gap-gutter-md">
+      <a href="privacy.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy</a>
+      <a href="terms.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms</a>
+      <a href="csr.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">CSR</a>
     </div>
   </div>
 </footer>
 
-<!-- FAB -->
+<!-- ================= FAB ================= -->
 <div id="fab-container" class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
   <div id="fab-actions" class="flex flex-col items-end gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
-    <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group" target="_blank" rel="noopener noreferrer" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">WhatsApp Us</span>
-      <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform"><i class="fa-brands fa-whatsapp text-xl" aria-hidden="true"></i></span>
+    <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group" target="_blank" rel="noopener" class="group flex items-center gap-3">
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">WhatsApp Us</span>
+      <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+      </span>
     </a>
     <a href="tel:+255677800002" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">Call Us</span>
-      <span class="w-12 h-12 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform"><i class="fa-solid fa-phone text-lg" aria-hidden="true"></i></span>
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">Call Us</span>
+      <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call</span>
+      </span>
     </a>
   </div>
-  <button id="fab-toggle" aria-label="Contact options" aria-expanded="false" class="w-14 h-14 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-glow hover:scale-110 transition-transform">
-    <i id="fab-icon" class="fa-solid fa-headset text-xl transition-transform duration-300" aria-hidden="true"></i>
+  <button id="fab-toggle" aria-label="Contact options" aria-expanded="false"
+          class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative">
+    <span id="fab-icon" class="material-symbols-outlined text-[26px] transition-transform duration-300" aria-hidden="true">headset_mic</span>
   </button>
 </div>
 
@@ -541,7 +635,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-  mobileMenuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  mobileMenuBtn?.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    mobileMenuBtn.setAttribute('aria-expanded', mobileMenu.classList.contains('hidden') ? 'false' : 'true');
+  });
 
   const fabToggle = document.getElementById('fab-toggle');
   const fabActions = document.getElementById('fab-actions');

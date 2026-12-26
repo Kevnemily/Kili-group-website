@@ -171,10 +171,10 @@ tailwind.config = {
   "address": { "@type": "PostalAddress", "streetAddress": "Mhongoro Street, Mbulu Msalabani, P.O. Box 533", "addressLocality": "Kahama", "addressRegion": "Shinyanga", "postalCode": "37301", "addressCountry": "TZ" },
   "geo": { "@type": "GeoCoordinates", "latitude": -3.8333, "longitude": 32.6000 },
   "contactPoint": [
-    { "@type": "ContactPoint", "telephone": "+255-679-746-702", "email": "info@kilimanjarogroupltd.co.tz", "contactType": "customer service", "areaServed": "TZ", "availableLanguage": ["en","sw"] },
-    { "@type": "ContactPoint", "telephone": "+255-677-800-002", "email": "Sales@kilimanjarogroupltd.co.tz", "contactType": "sales", "areaServed": "TZ", "availableLanguage": ["en","sw"] }
+    { "@type": "ContactPoint", "telephone": "+255-679-746-702", "contactType": "customer service", "areaServed": "TZ", "availableLanguage": ["en","sw"] },
+    { "@type": "ContactPoint", "telephone": "+255-677-800-002", "contactType": "sales", "areaServed": "TZ", "availableLanguage": ["en","sw"] }
   ],
-  "email": "info@kilimanjarogroupltd.co.tz",
+  "email": "info@kilimanjaroexplosives.co.tz",
   "sameAs": ["https://facebook.com/kilimanjarogroup", "https://linkedin.com/company/kilimanjaro-group", "https://x.com/kilimanjarogroup"],
   "numberOfEmployees": { "@type": "QuantitativeValue", "value": 100 },
   "areaServed": { "@type": "Country", "name": "Tanzania" }
@@ -187,7 +187,6 @@ tailwind.config = {
   "name": "Kilimanjaro Group",
   "image": "https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png",
   "priceRange": "$$",
-  "email": "info@kilimanjarogroupltd.co.tz",
   "address": { "@type": "PostalAddress", "streetAddress": "Mhongoro Street, Mbulu Msalabani", "addressLocality": "Kahama", "addressRegion": "Shinyanga", "addressCountry": "TZ" },
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
@@ -916,10 +915,9 @@ tailwind.config = {
           <div class="space-y-4">
             <h3 class="text-3xl font-extrabold text-white">Ready to power your mining operation?</h3>
             <p class="text-gray-400 text-sm">Schedule a complimentary consultation with our senior mining solutions advisors today.</p>
-            <div class="flex flex-col gap-3 text-xs text-gray-300 pt-2">
+            <div class="flex flex-wrap items-center gap-4 text-xs text-gray-300 pt-2">
               <div class="flex items-center gap-2"><i class="fa-solid fa-phone text-brand-lime"></i> <a id="contact-primary-phone" href="tel:+255679746702" class="hover:text-brand-lime">+255 679 746 702</a></div>
-              <div class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brand-lime"></i> <a href="mailto:info@kilimanjarogroupltd.co.tz" class="hover:text-brand-lime">info@kilimanjarogroupltd.co.tz</a></div>
-              <div class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brand-lime"></i> <a href="mailto:Sales@kilimanjarogroupltd.co.tz" class="hover:text-brand-lime">Sales@kilimanjarogroupltd.co.tz</a></div>
+              <div class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brand-lime"></i> <a id="contact-email" href="mailto:info@kilimanjaroexplosives.co.tz" class="hover:text-brand-lime">info@kilimanjaroexplosives.co.tz</a></div>
             </div>
           </div>
           <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
@@ -1028,14 +1026,11 @@ tailwind.config = {
           <i class="fa-solid fa-envelope text-brand-lime"></i>
           <a href="mailto:info@kilimanjarogroupltd.co.tz" class="hover:text-brand-lime">info@kilimanjarogroupltd.co.tz</a>
         </p>
-        <p class="mt-1 text-xs">
-          <i class="fa-solid fa-envelope text-brand-lime"></i>
-          <a href="mailto:Sales@kilimanjarogroupltd.co.tz" class="hover:text-brand-lime">Sales@kilimanjarogroupltd.co.tz</a>
-        </p>
-        <p class="mt-1 text-xs">
+      
+        <p class="mt-4 text-xs">
           <i class="fa-solid fa-phone text-brand-lime"></i>
           <a id="footer-primary-phone" href="tel:+255679746702" class="hover:text-brand-lime">+255 679 746 702</a> ·
-          <a id="footer-secondary-phone" href="tel:+27768968767" class="hover:text-brand-lime">+27 76 896 8767</a>
+          <a id="footer-secondary-phone" href="tel:+27768968767" class="hover:text-brand-lime">+27 76 896 8767</a> <br>
         </p>
         <a href="https://bufqcwcicvwknpyrofhc.supabase.co/storage/v1/object/public/documents/company%20profile/kilimanjaro%20CPv2.pdf-compressed.pdf"
            download="Kilimanjaro-Group-Company-Profile.pdf"
@@ -1050,7 +1045,6 @@ tailwind.config = {
       <span class="flex gap-4">
         <a href="privacy.html" class="hover:text-brand-lime">Privacy</a>
         <a href="terms.html" class="hover:text-brand-lime">Terms</a>
-        <a href="csr.html" class="hover:text-brand-lime">CSR</a>
         <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hover:text-brand-lime">Staff Login</a>
       </span>
     </div>
@@ -1216,7 +1210,7 @@ async function loadSiteSettings() {
     setText('footer-secondary-phone', s.secondary_phone);
     setHref('footer-secondary-phone', `tel:${String(s.secondary_phone).replace(/\s+/g, '')}`);
   }
-  if (s.primary_email) { setHref('contact-email', `mailto:${s.primary_email}`); }
+  if (s.primary_email) { setText('contact-email', s.primary_email); setHref('contact-email', `mailto:${s.primary_email}`); }
   if (s.whatsapp_number) {
     const num = String(s.whatsapp_number).replace(/[^\d]/g, '');
     setHref('fab-whatsapp', `https://wa.me/${num}?text=${encodeURIComponent("Hello Kilimanjaro Group, I'd like to inquire about your services.")}`);
@@ -1523,6 +1517,9 @@ async function loadPageBanner(pageSlug) {
   if (b.breadcrumb_label) setText('page-banner-breadcrumb', b.breadcrumb_label);
 }
 
+/* ============================================================
+   BOOT
+   ============================================================ */
 async function bootSupabase() {
   if (!supabaseClient) { console.info('[Supabase] Not configured.'); return; }
   const pageSlug = document.body.dataset.pageSlug || null;

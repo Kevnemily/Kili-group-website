@@ -1,647 +1,690 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Our Products · Kilimanjaro Group</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products · Kilimanjaro Group</title>
+  <meta name="description" content="Explore Kilimanjaro Group's comprehensive range of mining explosives, chemicals, PPE, equipment, and logistics products trusted across Tanzania." />
+  <link rel="canonical" href="https://kilimanjarogroupltd.co.tz/products.html" />
+  <link rel="icon" type="image/png" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
 
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script>
-tailwind.config = {
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
   theme: {
     extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
       colors: {
-        brand: {
-          dark: '#0B131F',
-          cardBg: '#121C2B',
-          lightBg: '#F8FAFC',
-          lime: '#B8EC34',
-          limeHover: '#a3d928',
-          accent: '#10B981',
-          muted: '#94A3B8'
-        }
+        'charcoal': '#2B3036',
+        'on-charcoal': '#F7F4EF',
+        'charcoal-muted': '#42474E',
+        'on-charcoal-muted': '#E6E0D6',
+        'terracotta-accent': '#9E3B24',
+        'on-terracotta-accent': '#FFFFFF',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#2B3036',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E0D6',
+        'light-on-secondary-container': '#2B3036',
+        'light-tertiary': '#004B5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DDF4FF',
+        'light-on-tertiary-container': '#003543',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#1C1B19',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#E6E0D6',
+        'light-surface-bright': '#FAF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1ECE4',
+        'light-surface-container': '#E9E3D9',
+        'light-surface-container-high': '#E0D9CE',
+        'light-surface-container-highest': '#D6CEC2',
+        'light-on-surface': '#1C1B19',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#524E48',
+        'light-outline': '#7D776E',
+        'light-outline-variant': '#D2CBC0',
+        'light-inverse-surface': '#2B3036',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#FFB4A3',
       },
-      boxShadow: {
-        'glow': '0 0 25px rgba(184, 236, 52, 0.25)',
-        'card-glow': '0 10px 30px -10px rgba(0, 0, 0, 0.3)',
-        'glow-lg': '0 0 60px rgba(184, 236, 52, 0.15)'
-      }
-    }
-  }
-}
+      borderRadius: { 'none': '0px', 'sm': '2px', 'DEFAULT': '2px', 'md': '4px', 'full': '9999px' },
+      spacing: {
+        'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px',
+        'section': '64px', 'section-lg': '96px', 'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms', 'panel-enter': '250ms' },
+      transitionTimingFunction: { 'state-change': 'cubic-bezier(0.2, 0, 0, 1)', 'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)' },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 
-<style>
-  body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0B131F; color: #F8FAFC; }
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-  .glass-pill { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12); }
-
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-track { background: #0B131F; }
-  ::-webkit-scrollbar-thumb { background: #24303f; border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: #B8EC34; }
-
-  .search-input:focus { border-color: #B8EC34; box-shadow: 0 0 0 3px rgba(184,236,52,0.15); }
-
-  .product-item.hidden { display: none; }
-  .product-item { cursor: pointer; }
-
-  #fab-actions { transform-origin: bottom right; }
-
-  .skeleton { background: linear-gradient(90deg, #1a2636 25%, #24303f 50%, #1a2636 75%); background-size: 200% 100%; animation: sk 1.4s ease-in-out infinite; border-radius: 12px; }
-  @keyframes sk { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
-</style>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .product-item.hidden { display: none; }
+    .product-item { cursor: pointer; }
+    .skeleton { background: linear-gradient(90deg, #E6E0D6 25%, #F1ECE4 50%, #E6E0D6 75%); background-size: 200% 100%; animation: sk 1.4s ease-in-out infinite; border-radius: 2px; }
+    @keyframes sk { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+  </style>
 </head>
 
-<body class="overflow-x-hidden antialiased selection:bg-brand-lime selection:text-brand-dark">
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary">
 
-<!-- ================= HEADER / NAVBAR ================= -->
-<header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-20">
-      <a href="index.html" class="flex items-center gap-3 group">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-14 w-auto group-hover:scale-105 transition-transform" />
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="index.html" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-12 w-auto shrink-0" width="200" height="56" />
+        <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-tight">Kilimanjaro Group</span>
+          <span data-design-text-token="mono-sm" class="hidden sm:block font-mono text-mono-sm text-light-on-surface-variant">EST. 2011 · KAHAMA, TANZANIA</span>
+        </div>
       </a>
 
-      <nav class="hidden lg:flex items-center space-x-1 bg-white/5 px-6 py-2 rounded-full border border-white/10">
-        <a href="index.html#overview" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">About</a>
-        <a href="products.html" class="px-4 py-2 text-sm font-semibold text-brand-lime transition-colors">Products</a>
-        <a href="index.html#services" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Services</a>
-        <a href="index.html#divisions" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Divisions</a>
-        <a href="index.html#partners" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Partners</a>
-        <a href="index.html#faq" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">FAQ</a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Divisions</span></a>
+        <a href="products.html" class="font-label text-label-lg text-light-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Products</span></a>
+        <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Projects</span></a>
+        <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Leadership</span></a>
+        <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">News</span></a>
+        <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">FAQ</span></a>
       </nav>
 
-      <div class="hidden sm:flex items-center gap-6">
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">
-          Staff Login
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hidden sm:inline-flex font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Staff Login</span>
         </a>
-        <a href="contact.html" class="px-6 py-3 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 flex items-center gap-2 shadow-glow">
-          Get in Touch <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+        <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg"><span class="hidden sm:inline">Get in </span>Touch</span>
         </a>
+        <button id="mobile-menu-btn" class="lg:hidden text-light-on-surface text-2xl focus:outline-none" aria-label="Toggle Menu">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-lg">
+      <nav class="flex flex-col gap-gutter-md">
+        <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Divisions</span></a>
+        <a href="products.html" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Products</span></a>
+        <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Projects</span></a>
+        <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Leadership</span></a>
+        <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">News</span></a>
+        <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">FAQ</span></a>
+        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Staff Login</span></a>
+        <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg mobile-link">
+          <span data-design-text-token="label-lg">Get in Touch</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE BANNER ================= -->
+  <section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
+    <div class="absolute inset-0 z-0" aria-hidden="true">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1786977658/blasts_pdt8zc.webp" alt="Kilimanjaro Group products" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-charcoal/80"></div>
+    </div>
+
+    <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section lg:py-section-lg flex flex-col gap-gutter-lg">
+      <div class="inline-flex items-center gap-gutter-sm self-start bg-charcoal-muted/90 border border-on-charcoal-muted/20 px-3 py-1 rounded-sm">
+        <a href="index.html" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">HOME</a>
+        <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+        <span class="font-mono text-mono-sm text-terracotta-accent uppercase">OUR PRODUCTS</span>
       </div>
 
-      <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white text-2xl focus:outline-none" aria-label="Toggle Menu">
-        <i class="fa-solid fa-bars"></i>
-      </button>
+      <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-charcoal text-balance max-w-4xl">
+        Quality Products For Mining Excellence.
+      </h1>
+
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-charcoal-muted max-w-prose text-pretty">
+        Explore our comprehensive range of high-quality products trusted by mining operations across Tanzania and beyond.
+      </p>
     </div>
-  </div>
+  </section>
 
-  <div id="mobile-menu" class="hidden lg:hidden bg-brand-cardBg border-b border-white/10 px-6 py-6">
-    <nav class="flex flex-col gap-4">
-      <a href="index.html#overview" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">About</a>
-      <a href="products.html" class="text-brand-lime font-medium text-lg mobile-link">Products</a>
-      <a href="index.html#services" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Services</a>
-      <a href="index.html#divisions" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Divisions</a>
-      <a href="index.html#partners" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Partners</a>
-      <a href="index.html#faq" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">FAQ</a>
+  <!-- ================= SEARCH + FILTER ================= -->
+  <section class="relative z-20 -mt-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg sm:p-gutter-xl">
 
-      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="mt-2 w-full text-center py-3 text-brand-lime font-bold rounded-xl border border-brand-lime/30 flex items-center justify-center mobile-link">
-        Staff Login
-      </a>
-      <a href="contact.html" class="mt-2 w-full text-center py-3 bg-brand-lime text-brand-dark font-bold rounded-xl shadow-glow mobile-link">
-        Get in Touch
-      </a>
-    </nav>
-  </div>
-</header>
-
-<!-- ================= PAGE BANNER ================= -->
-<section class="relative pt-40 pb-24 lg:pt-48 lg:pb-32 bg-brand-dark overflow-hidden">
-  <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1600" alt="Products" class="absolute inset-0 w-full h-full object-cover" />
-  <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(
-    to bottom,
-    rgba(11, 19, 31, 0.55) 0%,
-    rgba(11, 19, 31, 0.80) 40%,
-    rgba(11, 19, 31, 0.95) 70%,
-    #0B131F 100%
-  );"></div>
-  <div class="absolute top-1/4 right-10 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass-pill border border-white/15 text-xs font-semibold text-gray-300 mb-6">
-      <a href="index.html" class="hover:text-brand-lime transition-colors">Home</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
-      <span class="text-brand-lime">Our Products</span>
-    </div>
-
-    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.05] max-w-4xl">
-      Quality Products For
-      <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-100 to-gray-400">Mining</span>
-      <span class="text-brand-lime">Excellence</span>
-    </h1>
-
-    <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed mt-6">
-      Explore our comprehensive range of high-quality products trusted by mining operations across Tanzania and beyond.
-    </p>
-  </div>
-</section>
-
-<!-- ================= SEARCH + FILTER ================= -->
-<section class="relative z-20 -mt-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="bg-brand-cardBg rounded-3xl p-6 sm:p-8 border border-white/10 shadow-card-glow">
-
-    <div class="relative max-w-2xl mx-auto mb-6">
-      <i class="fa-solid fa-search absolute left-5 top-1/2 -translate-y-1/2 text-gray-500 text-sm pointer-events-none"></i>
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="Search for a product, category, or feature..."
-        autocomplete="off"
-        class="search-input w-full pl-14 pr-14 py-4 rounded-full bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 outline-none transition-all"
-      />
-      <button id="clearSearch" aria-label="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark text-gray-400 flex items-center justify-center transition-colors">
-        <i class="fa-solid fa-times text-xs"></i>
-      </button>
-    </div>
-
-    <div class="flex flex-wrap gap-2 justify-center" id="filterBar">
-      <button class="filter-btn active px-5 py-3 rounded-full bg-brand-lime text-brand-dark font-extrabold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-glow" data-filter="all">
-        <i class="fa-solid fa-th-large"></i> All Products
-      </button>
-      <!-- dynamic category buttons injected here -->
-    </div>
-
-    <div class="text-center mt-6 text-xs font-semibold text-gray-400" id="resultsCount">
-      Loading products…
-    </div>
-
-  </div>
-</section>
-
-<!-- ================= PRODUCTS GRID ================= -->
-<section class="py-20 bg-brand-dark">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="productsGrid">
-      <!-- Skeleton loaders -->
-      <div class="skeleton h-[420px]"></div>
-      <div class="skeleton h-[420px]"></div>
-      <div class="skeleton h-[420px]"></div>
-    </div>
-
-    <div class="hidden text-center py-20" id="noResults">
-      <div class="inline-flex w-20 h-20 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 items-center justify-center text-brand-lime text-3xl mb-6">
-        <i class="fa-solid fa-search"></i>
+      <div class="relative max-w-2xl mx-auto mb-gutter-lg">
+        <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-light-on-surface-variant text-[20px] pointer-events-none" aria-hidden="true">search</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for a product, category, or feature..."
+          autocomplete="off"
+          class="w-full pl-12 pr-12 py-3.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder-light-on-surface-variant focus:outline focus:outline-2 focus:outline-light-primary"
+        />
+        <button id="clearSearch" aria-label="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-sm bg-light-surface-container hover:bg-light-primary hover:text-light-on-primary text-light-on-surface-variant items-center justify-center transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
       </div>
-      <h3 class="text-2xl font-extrabold text-white mb-2">No products found</h3>
-      <p class="text-sm text-gray-400 mb-6">We couldn't find any products matching your search. Try a different keyword or category.</p>
-      <button id="resetFilters" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-colors shadow-glow">
-        Reset Filters
-      </button>
-    </div>
 
-    <div class="hidden text-center py-20" id="errorState">
-      <div class="inline-flex w-20 h-20 rounded-2xl bg-red-500/10 border border-red-500/20 items-center justify-center text-red-400 text-3xl mb-6">
-        <i class="fa-solid fa-triangle-exclamation"></i>
+      <div class="flex flex-wrap gap-gutter-sm justify-center" id="filterBar">
+        <button class="filter-btn active px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="all">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md">All Products</span>
+        </button>
+        <!-- dynamic category buttons injected here -->
       </div>
-      <h3 class="text-2xl font-extrabold text-white mb-2">Failed to load products</h3>
-      <p class="text-sm text-gray-400 mb-6">Please check your connection and try again.</p>
-      <button onclick="window.location.reload()" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-colors shadow-glow">
-        Retry
-      </button>
+
+      <div class="text-center mt-gutter-lg font-mono text-mono-sm text-light-on-surface-variant" id="resultsCount">
+        Loading products…
+      </div>
+
     </div>
+  </section>
 
-  </div>
-</section>
+  <!-- ================= PRODUCTS GRID ================= -->
+  <section class="py-section lg:py-section-lg bg-light-surface">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg" id="productsGrid">
+        <div class="skeleton h-[420px]"></div>
+        <div class="skeleton h-[420px]"></div>
+        <div class="skeleton h-[420px]"></div>
+      </div>
 
-<!-- ================= CTA ================= -->
-<section class="py-20 bg-slate-900 border-t border-white/10">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-cardBg via-brand-dark to-slate-900 border border-white/10 p-8 sm:p-14 text-center">
-      <div class="absolute top-0 right-0 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="hidden text-center py-section" id="noResults">
+        <div class="inline-flex w-20 h-20 rounded-sm bg-light-primary/10 border border-light-primary/20 items-center justify-center text-light-primary text-3xl mb-gutter-lg">
+          <span class="material-symbols-outlined text-[40px]" aria-hidden="true">search_off</span>
+        </div>
+        <h3 class="font-display text-headline-lg text-light-on-surface mb-gutter-sm">No products found</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">We couldn't find any products matching your search. Try a different keyword or category.</p>
+        <button id="resetFilters" class="px-gutter-lg py-3 rounded-sm bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-lg transition-colors">
+          <span data-design-text-token="label-lg">Reset Filters</span>
+        </button>
+      </div>
 
-      <div class="relative z-10 space-y-4 max-w-2xl mx-auto">
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Need a Custom Solution?</h2>
-        <p class="text-gray-400 text-sm leading-relaxed">Our team is ready to help you find the perfect products for your mining operation. Get in touch for a personalized quote.</p>
+      <div class="hidden text-center py-section" id="errorState">
+        <div class="inline-flex w-20 h-20 rounded-sm bg-light-error-container border border-light-error/20 items-center justify-center text-light-error text-3xl mb-gutter-lg">
+          <span class="material-symbols-outlined text-[40px]" aria-hidden="true">error</span>
+        </div>
+        <h3 class="font-display text-headline-lg text-light-on-surface mb-gutter-sm">Failed to load products</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">Please check your connection and try again.</p>
+        <button onclick="window.location.reload()" class="px-gutter-lg py-3 rounded-sm bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-label-lg transition-colors">
+          <span data-design-text-token="label-lg">Retry</span>
+        </button>
+      </div>
 
-        <div class="flex flex-wrap gap-3 justify-center pt-4">
-          <a href="contact.html" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 shadow-glow inline-flex items-center gap-3">
-            Contact Us <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a href="index.html#services" class="px-7 py-3.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm transition-all inline-flex items-center gap-3">
-            <i class="fa-solid fa-cog"></i> View Our Services
-          </a>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="py-section lg:py-section-lg bg-light-surface-container-low border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="relative rounded-sm overflow-hidden bg-charcoal border border-charcoal-muted p-gutter-xl sm:p-gutter-xl text-center">
+        <div class="relative z-10 flex flex-col gap-gutter-md max-w-2xl mx-auto items-center">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted uppercase">Custom Solutions</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-charcoal text-balance">
+            Need a Custom Solution?
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal-muted text-pretty">
+            Our team is ready to help you find the perfect products for your mining operation. Get in touch for a personalized quote.
+          </p>
+
+          <div class="flex flex-wrap gap-gutter-sm justify-center pt-gutter-sm">
+            <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm bg-terracotta-accent text-on-terracotta-accent px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Contact Us</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="index.html#divisions" class="inline-flex items-center justify-center gap-gutter-sm bg-charcoal/60 text-on-charcoal border border-on-charcoal-muted/40 px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-charcoal-muted">
+              <span data-design-text-token="label-lg">View Our Divisions</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="bg-brand-dark text-gray-400 py-16 border-t border-white/5 text-xs">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-12 gap-10">
-
-      <div class="md:col-span-4 space-y-4">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-16 w-auto" />
-        <p class="text-gray-400 leading-relaxed">
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-charcoal text-on-charcoal-muted py-section border-t border-charcoal-muted">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-4 flex flex-col gap-gutter-md">
+        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-16 w-auto" width="200" height="64" />
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted text-pretty">
           Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.
         </p>
-        <div class="flex gap-3 text-base">
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">EST. 2011 · KAHAMA, TANZANIA</span>
       </div>
 
-      <div class="md:col-span-2">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Branches</h4>
-        <ul class="space-y-2">
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Geita</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Mwanza</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Musoma (MMG)</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Dar es Salaam</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Tanga · Dodoma · Nzega</a></li>
-        </ul>
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Branches</span>
+        <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Geita</a>
+        <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mwanza</a>
+        <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Musoma (MMG)</a>
+        <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Dar es Salaam</a>
+        <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Tanga · Dodoma · Nzega</a>
       </div>
 
-      <div class="md:col-span-2">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Quick Links</h4>
-        <ul class="space-y-2">
-          <li><a href="index.html" class="hover:text-brand-lime transition-colors">Home</a></li>
-          <li><a href="products.html" class="hover:text-brand-lime transition-colors">Products</a></li>
-          <li><a href="index.html#services" class="hover:text-brand-lime transition-colors">Services</a></li>
-          <li><a href="index.html#divisions" class="hover:text-brand-lime transition-colors">Divisions</a></li>
-          <li><a href="contact.html" class="hover:text-brand-lime transition-colors">Contact</a></li>
-        </ul>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Quick Links</span>
+        <a href="index.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Home</a>
+        <a href="products.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Products</a>
+        <a href="chemicals.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mining Chemicals</a>
+        <a href="supplies.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Equipment &amp; Supplies</a>
+        <a href="logistics.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Logistics &amp; Transport</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Contact</a>
       </div>
 
-      <div class="md:col-span-4">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Stay Connected</h4>
-        <p class="mb-4">Get updates on our solutions and news.</p>
-        <form class="flex gap-2 bg-white/5 border border-white/10 rounded-full p-1" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-          <input type="email" placeholder="Your email" required class="flex-1 bg-transparent px-4 py-2 text-xs text-white outline-none" />
-          <button type="submit" class="px-5 py-2 rounded-full bg-brand-lime text-brand-dark font-extrabold text-xs hover:bg-brand-limeHover transition-colors">Join</button>
-        </form>
-        <p class="mt-4 text-xs"><i class="fa-solid fa-phone text-brand-lime"></i> +255 679 746 702 · +27 76 896 8767</p>
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Contact</span>
+        <a href="tel:+255679746702" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+255 679 746 702</a>
+        <a href="mailto:info@kilimanjaroexplosives.co.tz" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">info@kilimanjaroexplosives.co.tz</a>
+        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Staff Login</a>
+        <a href="https://bufqcwcicvwknpyrofhc.supabase.co/storage/v1/object/public/documents/company%20profile/kilimanjaro%20CPv2.pdf-compressed.pdf" download="Kilimanjaro-Group-Company-Profile.pdf" target="_blank" rel="noopener" class="font-body text-body-sm text-light-primary hover:underline">Download Company Profile</a>
       </div>
-
     </div>
 
-    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-      <span>© 2026 Kilimanjaro Group. All rights reserved.</span>
-      <span class="flex gap-4">
-        <a href="privacy.html" class="hover:text-brand-lime transition-colors">Privacy</a>
-        <a href="terms.html" class="hover:text-brand-lime transition-colors">Terms</a>
-        
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hover:text-brand-lime transition-colors">Staff Login</a>
-      </span>
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin mt-gutter-xl pt-gutter-md border-t border-charcoal-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">© 2026 Kilimanjaro Group. All rights reserved.</span>
+      <div class="flex items-center gap-gutter-md">
+        <a href="privacy.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy</a>
+        <a href="terms.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms</a>
+      </div>
     </div>
+  </footer>
+
+  <!-- ================= FLOATING ACTION BUTTON ================= -->
+  <div id="fab-container" class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+    <div id="fab-actions" class="flex flex-col items-end gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
+      <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group%2C%20I%27d%20like%20to%20inquire%20about%20your%20products." target="_blank" rel="noopener" class="group flex items-center gap-3">
+        <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">WhatsApp Us</span>
+        <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+        </span>
+      </a>
+      <a href="tel:+255677800002" class="group flex items-center gap-3">
+        <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">Call Us</span>
+        <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call</span>
+        </span>
+      </a>
+    </div>
+    <button id="fab-toggle" aria-label="Contact options" aria-expanded="false"
+            class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative">
+      <span id="fab-icon" class="material-symbols-outlined text-[26px] transition-transform duration-300" aria-hidden="true">headset_mic</span>
+    </button>
   </div>
-</footer>
 
-<!-- ================= FLOATING ACTION BUTTON ================= -->
-<div id="fab-container" class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
-  <div id="fab-actions" class="flex flex-col items-end gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
-    <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group%2C%20I%27d%20like%20to%20inquire%20about%20your%20products." target="_blank" rel="noopener" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">WhatsApp Us</span>
-      <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-brands fa-whatsapp text-xl"></i>
-      </span>
-    </a>
-    <a href="tel:+255677800002" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">Call Us</span>
-      <span class="w-12 h-12 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-solid fa-phone text-lg"></i>
-      </span>
-    </a>
-  </div>
-  <button id="fab-toggle" aria-label="Contact options" aria-expanded="false"
-          class="w-14 h-14 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-glow hover:scale-110 transition-transform relative">
-    <i id="fab-icon" class="fa-solid fa-headset text-xl transition-transform duration-300"></i>
-  </button>
-</div>
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+  const SUPABASE_URL = 'https://bufqcwcicvwknpyrofhc.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ1ZnFjd2NpY3Z3a25weXJvZmhjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MDk3MDQsImV4cCI6MjA3NDI4NTcwNH0.sxChRQ9w3aQPDWFCxANxpIHxvAmVBSyzUbGknZmKb_0';
+  const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-<!-- ================= JAVASCRIPT ================= -->
-<script>
-const SUPABASE_URL = 'https://bufqcwcicvwknpyrofhc.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ1ZnFjd2NpY3Z3a25weXJvZmhjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MDk3MDQsImV4cCI6MjA3NDI4NTcwNH0.sxChRQ9w3aQPDWFCxANxpIHxvAmVBSyzUbGknZmKb_0';
-const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  const FALLBACK_IMG = 'https://res.cloudinary.com/dp7piqlbe/image/upload/v1786977658/blasts_pdt8zc.webp';
 
-const FALLBACK_IMG = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800';
+  let allProducts = [];
+  let allCategories = [];
+  let currentCat = 'all';
+  let searchTerm = '';
 
-let allProducts = [];
-let allCategories = [];
-let currentCat = 'all';
-let searchTerm = '';
+  /* ---------- Mobile Menu ---------- */
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+  mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
 
-/* ---------- Mobile Menu ---------- */
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-const mobileMenu = document.getElementById('mobile-menu');
-document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-
-/* ---------- Floating Action Button ---------- */
-const fabToggle = document.getElementById('fab-toggle');
-const fabActions = document.getElementById('fab-actions');
-const fabIcon = document.getElementById('fab-icon');
-const fabContainer = document.getElementById('fab-container');
-let fabOpen = false;
-function setFab(open) {
-  fabOpen = open;
-  fabToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  if (open) {
-    fabActions.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-    fabActions.classList.add('opacity-100', 'translate-y-0');
-    fabIcon.classList.add('rotate-45');
-  } else {
-    fabActions.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
-    fabActions.classList.remove('opacity-100', 'translate-y-0');
-    fabIcon.classList.remove('rotate-45');
+  /* ---------- Floating Action Button ---------- */
+  const fabToggle = document.getElementById('fab-toggle');
+  const fabActions = document.getElementById('fab-actions');
+  const fabIcon = document.getElementById('fab-icon');
+  const fabContainer = document.getElementById('fab-container');
+  let fabOpen = false;
+  function setFab(open) {
+    fabOpen = open;
+    fabToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) {
+      fabActions.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+      fabActions.classList.add('opacity-100', 'translate-y-0');
+      fabIcon.classList.add('rotate-45');
+    } else {
+      fabActions.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+      fabActions.classList.remove('opacity-100', 'translate-y-0');
+      fabIcon.classList.remove('rotate-45');
+    }
   }
-}
-fabToggle.addEventListener('click', (e) => { e.stopPropagation(); setFab(!fabOpen); });
-document.addEventListener('click', (e) => { if (fabOpen && !fabContainer.contains(e.target)) setFab(false); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && fabOpen) setFab(false); });
+  fabToggle.addEventListener('click', (e) => { e.stopPropagation(); setFab(!fabOpen); });
+  document.addEventListener('click', (e) => { if (fabOpen && !fabContainer.contains(e.target)) setFab(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && fabOpen) setFab(false); });
 
-/* ---------- Helpers ---------- */
-function escapeHtml(str) {
-  return String(str ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]);
-}
-function escapeAttr(str) { return escapeHtml(str).replace(/`/g, '&#96;'); }
+  /* ---------- Helpers ---------- */
+  function escapeHtml(str) {
+    return String(str ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]);
+  }
+  function escapeAttr(str) { return escapeHtml(str).replace(/`/g, '&#96;'); }
 
-function categoryIcon(slug) {
-  const s = (slug || '').toLowerCase();
-  if (s.includes('explosive')) return 'fa-bomb';
-  if (s.includes('chemical')) return 'fa-flask';
-  if (s.includes('supplies') || s.includes('supply')) return 'fa-tools';
-  if (s.includes('equipment')) return 'fa-tools';
-  if (s.includes('safety')) return 'fa-shield-halved';
-  return 'fa-box';
-}
-
-/* ---------- Load categories ---------- */
-async function loadCategories() {
-  const { data, error } = await db
-    .from('product_categories')
-    .select('id, slug, name, icon, display_order')
-    .eq('is_active', true)
-    .order('display_order', { ascending: true });
-
-  if (error) {
-    console.error('loadCategories:', error);
-    return;
+  function categoryIcon(slug) {
+    const s = (slug || '').toLowerCase();
+    if (s.includes('explosive')) return 'bomb';
+    if (s.includes('chemical')) return 'science';
+    if (s.includes('supplies') || s.includes('supply')) return 'construction';
+    if (s.includes('equipment')) return 'precision_manufacturing';
+    if (s.includes('safety')) return 'health_and_safety';
+    if (s.includes('logistic')) return 'local_shipping';
+    return 'inventory_2';
   }
 
-  allCategories = data || [];
-
-  const filterBar = document.getElementById('filterBar');
-  // Remove previous dynamic buttons
-  filterBar.querySelectorAll('.filter-btn:not([data-filter="all"])').forEach(el => el.remove());
-
-  allCategories.forEach(cat => {
-    const btn = document.createElement('button');
-    btn.className = 'filter-btn px-5 py-3 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:border-brand-lime/50 hover:text-brand-lime font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2';
-    btn.setAttribute('data-filter', cat.slug);
-    btn.innerHTML = `<i class="fa-solid ${escapeAttr(cat.icon || categoryIcon(cat.slug))}"></i> ${escapeHtml(cat.name)}`;
-    filterBar.appendChild(btn);
-  });
-
-  bindFilterButtons();
-}
-
-/* ---------- Load products ---------- */
-async function loadProducts() {
-  const grid = document.getElementById('productsGrid');
-  const errorState = document.getElementById('errorState');
-
-  const { data, error } = await db
-    .from('catalog_products')
-    .select(`
-      id, slug, name, short_description, featured_image_url, gallery_images,
-      price_text, availability, delivery_time, certification, tags,
-      is_featured, published_at, created_at, updated_at,
-      category:product_categories!inner (id, slug, name, icon)
-    `)
-    .eq('status', 'published')
-    .eq('is_visible', true)
-    .order('is_featured', { ascending: false })
-    .order('published_at', { ascending: false, nullsFirst: false });
-
-  if (error) {
-    console.error('loadProducts:', error);
-    grid.innerHTML = '';
-    errorState.classList.remove('hidden');
-    document.getElementById('resultsCount').innerHTML = 'Failed to load products';
-    return;
-  }
-
-  allProducts = data || [];
-
-  // Fetch features for all products in one query
-  const productIds = allProducts.map(p => p.id);
-  let featuresByProduct = {};
-  if (productIds.length > 0) {
-    const { data: feats, error: featErr } = await db
-      .from('catalog_product_features')
-      .select('product_id, feature_text, display_order')
-      .in('product_id', productIds)
+  /* ---------- Load categories ---------- */
+  async function loadCategories() {
+    const { data, error } = await db
+      .from('product_categories')
+      .select('id, slug, name, icon, display_order')
+      .eq('is_active', true)
       .order('display_order', { ascending: true });
 
-    if (!featErr && feats) {
-      feats.forEach(f => {
-        if (!featuresByProduct[f.product_id]) featuresByProduct[f.product_id] = [];
-        featuresByProduct[f.product_id].push(f.feature_text);
-      });
+    if (error) {
+      console.error('loadCategories:', error);
+      return;
     }
+
+    allCategories = data || [];
+
+    const filterBar = document.getElementById('filterBar');
+    filterBar.querySelectorAll('.filter-btn:not([data-filter="all"])').forEach(el => el.remove());
+
+    allCategories.forEach(cat => {
+      const btn = document.createElement('button');
+      btn.className = 'filter-btn px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs';
+      btn.setAttribute('data-filter', cat.slug);
+      btn.innerHTML = `<span class="material-symbols-outlined text-[18px]" aria-hidden="true">${escapeAttr(categoryIcon(cat.slug))}</span> <span data-design-text-token="label-md">${escapeHtml(cat.name)}</span>`;
+      filterBar.appendChild(btn);
+    });
+
+    bindFilterButtons();
   }
 
-  // Attach features to each product
-  allProducts.forEach(p => {
-    p._features = (featuresByProduct[p.id] || []).slice(0, 3);
-  });
+  /* ---------- Load products ---------- */
+  async function loadProducts() {
+    const grid = document.getElementById('productsGrid');
+    const errorState = document.getElementById('errorState');
 
-  renderProducts();
-}
+    const { data, error } = await db
+      .from('catalog_products')
+      .select(`
+        id, slug, name, short_description, featured_image_url, gallery_images,
+        price_text, availability, delivery_time, certification, tags,
+        is_featured, published_at, created_at, updated_at,
+        category:product_categories!inner (id, slug, name, icon)
+      `)
+      .eq('status', 'published')
+      .eq('is_visible', true)
+      .order('is_featured', { ascending: false })
+      .order('published_at', { ascending: false, nullsFirst: false });
 
-/* ---------- Render products ---------- */
-function renderProducts() {
-  const grid = document.getElementById('productsGrid');
-  const noResults = document.getElementById('noResults');
-  const resultsCount = document.getElementById('resultsCount');
-  const errorState = document.getElementById('errorState');
-
-  errorState.classList.add('hidden');
-
-  const term = searchTerm.toLowerCase().trim();
-  const visible = allProducts.filter(p => {
-    const catSlug = p.category?.slug || '';
-    const matchCat = currentCat === 'all' || catSlug === currentCat;
-    const searchable = [
-      p.name,
-      p.short_description,
-      p.category?.name,
-      (p.tags || []).join(' '),
-      (p._features || []).join(' ')
-    ].join(' ').toLowerCase();
-    const matchSearch = term === '' || searchable.includes(term);
-    return matchCat && matchSearch;
-  });
-
-  grid.innerHTML = '';
-
-  if (visible.length === 0) {
-    noResults.classList.remove('hidden');
-    resultsCount.innerHTML = `Showing <strong class="text-brand-lime font-extrabold">0</strong> of ${allProducts.length} products`;
-    return;
-  }
-
-  noResults.classList.add('hidden');
-  resultsCount.innerHTML = `Showing <strong class="text-brand-lime font-extrabold">${visible.length}</strong> of ${allProducts.length} products`;
-
-  visible.forEach(p => grid.appendChild(renderCard(p)));
-  bindCardClicks();
-}
-
-function renderCard(p) {
-  const card = document.createElement('div');
-  card.className = 'product-item group bg-brand-cardBg rounded-3xl overflow-hidden border border-white/10 hover:border-brand-lime/50 transition-all duration-300 hover:-translate-y-2 shadow-xl';
-  card.setAttribute('data-category', p.category?.slug || '');
-  card.setAttribute('data-product-id', p.id);
-
-  const img = p.featured_image_url || FALLBACK_IMG;
-  const catName = p.category?.name || 'Product';
-  const catIcon = p.category?.icon || categoryIcon(p.category?.slug);
-  const desc = p.short_description || '';
-
-  const featurePills = (p._features || []).map(f =>
-    `<span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-bold text-gray-300">${escapeHtml(f)}</span>`
-  ).join('');
-
-  const featuredBadge = p.is_featured
-    ? `<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-amber-400/90 text-amber-950 text-[10px] font-extrabold uppercase tracking-wide">Featured</span>`
-    : '';
-
-  card.innerHTML = `
-    <div class="h-52 overflow-hidden relative">
-      <img src="${escapeAttr(img)}" alt="${escapeAttr(p.name)}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='${FALLBACK_IMG}'" />
-      <div class="absolute inset-0 bg-gradient-to-t from-brand-cardBg via-transparent to-transparent"></div>
-      <span class="product-category absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide">${escapeHtml(catName)}</span>
-      ${featuredBadge}
-    </div>
-    <div class="p-6">
-      <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 flex items-center justify-center text-brand-lime text-xl mb-4 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-        <i class="fa-solid ${escapeAttr(catIcon)}"></i>
-      </div>
-      <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-lime transition-colors">${escapeHtml(p.name)}</h3>
-      <p class="text-xs text-gray-400 leading-relaxed mb-4">${escapeHtml(desc)}</p>
-      ${featurePills ? `<div class="flex flex-wrap gap-2 mb-4 product-features">${featurePills}</div>` : '<div class="mb-4"></div>'}
-      <span class="text-xs font-bold text-brand-lime inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-        View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
-      </span>
-    </div>
-  `;
-  return card;
-}
-
-/* ---------- Filters ---------- */
-function bindFilterButtons() {
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const activeClasses = ['bg-brand-lime','text-brand-dark','shadow-glow'];
-  const inactiveClasses = ['bg-white/5','border','border-white/10','text-gray-300'];
-
-  function setActive(btn, isActive) {
-    if (isActive) {
-      btn.classList.remove(...inactiveClasses);
-      btn.classList.add(...activeClasses);
-    } else {
-      btn.classList.remove(...activeClasses);
-      btn.classList.add(...inactiveClasses);
+    if (error) {
+      console.error('loadProducts:', error);
+      grid.innerHTML = '';
+      errorState.classList.remove('hidden');
+      document.getElementById('resultsCount').textContent = 'Failed to load products';
+      return;
     }
-  }
 
-  filterBtns.forEach(btn => {
-    btn.onclick = () => {
-      filterBtns.forEach(b => setActive(b, false));
-      setActive(btn, true);
-      currentCat = btn.getAttribute('data-filter');
-      renderProducts();
-    };
-  });
-}
+    allProducts = data || [];
 
-/* ---------- Search ---------- */
-let searchTimeout;
-document.getElementById('searchInput').addEventListener('input', function() {
-  clearTimeout(searchTimeout);
-  const val = this.value;
-  searchTimeout = setTimeout(() => {
-    searchTerm = val;
-    renderProducts();
-    const clearBtn = document.getElementById('clearSearch');
-    if (val.length > 0) {
-      clearBtn.classList.remove('hidden'); clearBtn.classList.add('flex');
-    } else {
-      clearBtn.classList.add('hidden'); clearBtn.classList.remove('flex');
-    }
-  }, 200);
-});
+    const productIds = allProducts.map(p => p.id);
+    let featuresByProduct = {};
+    if (productIds.length > 0) {
+      const { data: feats, error: featErr } = await db
+        .from('catalog_product_features')
+        .select('product_id, feature_text, display_order')
+        .in('product_id', productIds)
+        .order('display_order', { ascending: true });
 
-document.getElementById('clearSearch').addEventListener('click', function() {
-  const input = document.getElementById('searchInput');
-  input.value = '';
-  searchTerm = '';
-  renderProducts();
-  this.classList.add('hidden'); this.classList.remove('flex');
-  input.focus();
-});
-
-document.getElementById('resetFilters').addEventListener('click', function() {
-  const input = document.getElementById('searchInput');
-  input.value = '';
-  searchTerm = '';
-  currentCat = 'all';
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const activeClasses = ['bg-brand-lime','text-brand-dark','shadow-glow'];
-  const inactiveClasses = ['bg-white/5','border','border-white/10','text-gray-300'];
-  filterBtns.forEach(b => { b.classList.remove(...activeClasses); b.classList.add(...inactiveClasses); });
-  const allBtn = document.querySelector('.filter-btn[data-filter="all"]');
-  if (allBtn) { allBtn.classList.remove(...inactiveClasses); allBtn.classList.add(...activeClasses); }
-  document.getElementById('clearSearch').classList.add('hidden');
-  renderProducts();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-});
-
-document.addEventListener('keydown', function(e) {
-  const input = document.getElementById('searchInput');
-  if (e.key === '/' && document.activeElement !== input) { e.preventDefault(); input.focus(); }
-  if (e.key === 'Escape' && document.activeElement === input) input.blur();
-});
-
-/* ---------- Card click → product-details ---------- */
-function bindCardClicks() {
-  document.querySelectorAll('.product-item').forEach(card => {
-    card.onclick = (e) => {
-      if (e.target.closest('a')) return;
-      const productId = card.getAttribute('data-product-id');
-      if (productId) {
-        window.location.href = `product-details.html?id=${encodeURIComponent(productId)}`;
+      if (!featErr && feats) {
+        feats.forEach(f => {
+          if (!featuresByProduct[f.product_id]) featuresByProduct[f.product_id] = [];
+          featuresByProduct[f.product_id].push(f.feature_text);
+        });
       }
-    };
-  });
-}
+    }
 
-/* ---------- Boot ---------- */
-(async () => {
-  try {
-    await loadCategories();
-    await loadProducts();
-  } catch (err) {
-    console.error('Boot error:', err);
-    document.getElementById('productsGrid').innerHTML = '';
-    document.getElementById('errorState').classList.remove('hidden');
-    document.getElementById('resultsCount').innerHTML = 'Failed to load products';
+    allProducts.forEach(p => {
+      p._features = (featuresByProduct[p.id] || []).slice(0, 3);
+    });
+
+    renderProducts();
   }
-})();
-</script>
+
+  /* ---------- Render products ---------- */
+  function renderProducts() {
+    const grid = document.getElementById('productsGrid');
+    const noResults = document.getElementById('noResults');
+    const resultsCount = document.getElementById('resultsCount');
+    const errorState = document.getElementById('errorState');
+
+    errorState.classList.add('hidden');
+
+    const term = searchTerm.toLowerCase().trim();
+    const visible = allProducts.filter(p => {
+      const catSlug = p.category?.slug || '';
+      const matchCat = currentCat === 'all' || catSlug === currentCat;
+      const searchable = [
+        p.name,
+        p.short_description,
+        p.category?.name,
+        (p.tags || []).join(' '),
+        (p._features || []).join(' ')
+      ].join(' ').toLowerCase();
+      const matchSearch = term === '' || searchable.includes(term);
+      return matchCat && matchSearch;
+    });
+
+    grid.innerHTML = '';
+
+    if (visible.length === 0) {
+      noResults.classList.remove('hidden');
+      resultsCount.innerHTML = `Showing <strong class="text-light-primary font-extrabold">0</strong> of ${allProducts.length} products`;
+      return;
+    }
+
+    noResults.classList.add('hidden');
+    resultsCount.innerHTML = `Showing <strong class="text-light-primary font-extrabold">${visible.length}</strong> of ${allProducts.length} products`;
+
+    visible.forEach(p => grid.appendChild(renderCard(p)));
+    bindCardClicks();
+  }
+
+  function renderCard(p) {
+    const card = document.createElement('div');
+    card.className = 'product-item group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary';
+    card.setAttribute('data-category', p.category?.slug || '');
+    card.setAttribute('data-product-id', p.id);
+
+    const img = p.featured_image_url || FALLBACK_IMG;
+    const catName = p.category?.name || 'Product';
+    const catIcon = categoryIcon(p.category?.slug);
+    const desc = p.short_description || '';
+
+    const featurePills = (p._features || []).map(f =>
+      `<span class="px-3 py-1 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">${escapeHtml(f)}</span>`
+    ).join('');
+
+    const featuredBadge = p.is_featured
+      ? `<span class="absolute top-4 right-4 px-3 py-1 rounded-sm bg-terracotta-accent text-on-terracotta-accent font-mono text-mono-sm uppercase tracking-wide">Featured</span>`
+      : '';
+
+    card.innerHTML = `
+      <div>
+        <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant relative">
+          <img src="${escapeAttr(img)}" alt="${escapeAttr(p.name)}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='${FALLBACK_IMG}'" />
+          <span class="product-category absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm uppercase tracking-wide">${escapeHtml(catName)}</span>
+          ${featuredBadge}
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-10 h-10 rounded-sm bg-light-primary/10 border border-light-primary/20 flex items-center justify-center text-light-primary group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">${escapeAttr(catIcon)}</span>
+            </span>
+            <span class="font-mono text-mono-sm text-light-primary uppercase">${escapeHtml(catName)}</span>
+          </div>
+          <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">${escapeHtml(p.name)}</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">${escapeHtml(desc)}</p>
+          ${featurePills ? `<div class="flex flex-wrap gap-gutter-xs product-features">${featurePills}</div>` : ''}
+        </div>
+      </div>
+      <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+          <span data-design-text-token="label-md">View Details</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+        </span>
+      </div>
+    `;
+    return card;
+  }
+
+  /* ---------- Filters ---------- */
+  function bindFilterButtons() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const activeClasses = ['bg-light-primary','text-light-on-primary'];
+    const inactiveClasses = ['bg-light-surface-container-lowest','border','border-light-outline-variant','text-light-on-surface-variant'];
+
+    function setActive(btn, isActive) {
+      if (isActive) {
+        btn.classList.remove(...inactiveClasses);
+        btn.classList.add(...activeClasses);
+      } else {
+        btn.classList.remove(...activeClasses);
+        btn.classList.add(...inactiveClasses);
+      }
+    }
+
+    filterBtns.forEach(btn => {
+      btn.onclick = () => {
+        filterBtns.forEach(b => setActive(b, false));
+        setActive(btn, true);
+        currentCat = btn.getAttribute('data-filter');
+        renderProducts();
+      };
+    });
+  }
+
+  /* ---------- Search ---------- */
+  let searchTimeout;
+  document.getElementById('searchInput').addEventListener('input', function() {
+    clearTimeout(searchTimeout);
+    const val = this.value;
+    searchTimeout = setTimeout(() => {
+      searchTerm = val;
+      renderProducts();
+      const clearBtn = document.getElementById('clearSearch');
+      if (val.length > 0) {
+        clearBtn.classList.remove('hidden'); clearBtn.classList.add('flex');
+      } else {
+        clearBtn.classList.add('hidden'); clearBtn.classList.remove('flex');
+      }
+    }, 200);
+  });
+
+  document.getElementById('clearSearch').addEventListener('click', function() {
+    const input = document.getElementById('searchInput');
+    input.value = '';
+    searchTerm = '';
+    renderProducts();
+    this.classList.add('hidden'); this.classList.remove('flex');
+    input.focus();
+  });
+
+  document.getElementById('resetFilters').addEventListener('click', function() {
+    const input = document.getElementById('searchInput');
+    input.value = '';
+    searchTerm = '';
+    currentCat = 'all';
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const activeClasses = ['bg-light-primary','text-light-on-primary'];
+    const inactiveClasses = ['bg-light-surface-container-lowest','border','border-light-outline-variant','text-light-on-surface-variant'];
+    filterBtns.forEach(b => { b.classList.remove(...activeClasses); b.classList.add(...inactiveClasses); });
+    const allBtn = document.querySelector('.filter-btn[data-filter="all"]');
+    if (allBtn) { allBtn.classList.remove(...inactiveClasses); allBtn.classList.add(...activeClasses); }
+    document.getElementById('clearSearch').classList.add('hidden');
+    renderProducts();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  document.addEventListener('keydown', function(e) {
+    const input = document.getElementById('searchInput');
+    if (e.key === '/' && document.activeElement !== input) { e.preventDefault(); input.focus(); }
+    if (e.key === 'Escape' && document.activeElement === input) input.blur();
+  });
+
+  /* ---------- Card click → product-details ---------- */
+  function bindCardClicks() {
+    document.querySelectorAll('.product-item').forEach(card => {
+      card.onclick = (e) => {
+        if (e.target.closest('a')) return;
+        const productId = card.getAttribute('data-product-id');
+        if (productId) {
+          window.location.href = `product-details.html?id=${encodeURIComponent(productId)}`;
+        }
+      };
+    });
+  }
+
+  /* ---------- Boot ---------- */
+  (async () => {
+    try {
+      await loadCategories();
+      await loadProducts();
+    } catch (err) {
+      console.error('Boot error:', err);
+      document.getElementById('productsGrid').innerHTML = '';
+      document.getElementById('errorState').classList.remove('hidden');
+      document.getElementById('resultsCount').textContent = 'Failed to load products';
+    }
+  })();
+  </script>
 
 </body>
 </html>

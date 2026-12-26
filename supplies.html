@@ -5,962 +5,947 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>General Supplies · Kilimanjaro Group</title>
 
-<!-- Tailwind CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<!-- Font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-<!-- Fonts -->
+<meta name="description" content="Kilimanjaro General Supplies — complete supply of mining equipment, safety gear, PPE, tools, and industrial consumables for Tanzania's mining operations." />
+<meta name="author" content="Kilimanjaro Group" />
+<meta name="theme-color" content="#0B131F" />
+<link rel="canonical" href="https://kilimanjarogroupltd.co.tz/supplies.html" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kilimanjaro Group" />
+<meta property="og:title" content="General Supplies · Kilimanjaro Group" />
+<meta property="og:description" content="Complete supply of mining equipment, safety gear, PPE, tools, and industrial consumables." />
+<meta property="og:url" content="https://kilimanjarogroupltd.co.tz/supplies.html" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200" />
+<meta property="og:locale" content="en_TZ" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="General Supplies · Kilimanjaro Group" />
+<meta name="twitter:description" content="Mining equipment, safety gear, PPE, tools, and industrial consumables across Tanzania." />
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200" />
+
+<link rel="icon" type="image/png" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
+<link rel="apple-touch-icon" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
+
+<link rel="preconnect" href="https://res.cloudinary.com" />
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link rel="preconnect" href="https://cdn.tailwindcss.com" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-<script>
-tailwind.config = {
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
   theme: {
     extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
       colors: {
-        brand: {
-          dark: '#0B131F',
-          cardBg: '#121C2B',
-          lightBg: '#F8FAFC',
-          lime: '#B8EC34',
-          limeHover: '#a3d928',
-          accent: '#10B981',
-          muted: '#94A3B8'
-        }
+        'charcoal': '#2B3036',
+        'on-charcoal': '#F7F4EF',
+        'charcoal-muted': '#42474E',
+        'on-charcoal-muted': '#E6E0D6',
+        'terracotta-accent': '#9E3B24',
+        'on-terracotta-accent': '#FFFFFF',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#2B3036',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E0D6',
+        'light-on-secondary-container': '#2B3036',
+        'light-tertiary': '#004B5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DDF4FF',
+        'light-on-tertiary-container': '#003543',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#1C1B19',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#E6E0D6',
+        'light-surface-bright': '#FAF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1ECE4',
+        'light-surface-container': '#E9E3D9',
+        'light-surface-container-high': '#E0D9CE',
+        'light-surface-container-highest': '#D6CEC2',
+        'light-on-surface': '#1C1B19',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#524E48',
+        'light-outline': '#7D776E',
+        'light-outline-variant': '#D2CBC0',
+        'light-inverse-surface': '#2B3036',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#FFB4A3',
       },
-      boxShadow: {
-        'glow': '0 0 25px rgba(184, 236, 52, 0.25)',
-        'card-glow': '0 10px 30px -10px rgba(0, 0, 0, 0.3)',
-        'glow-lg': '0 0 60px rgba(184, 236, 52, 0.15)'
-      }
-    }
-  }
-}
+      borderRadius: { 'none': '0px', 'sm': '2px', 'DEFAULT': '2px', 'md': '4px', 'full': '9999px' },
+      spacing: {
+        'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px',
+        'section': '64px', 'section-lg': '96px', 'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms', 'panel-enter': '250ms' },
+      transitionTimingFunction: { 'state-change': 'cubic-bezier(0.2, 0, 0, 1)', 'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)' },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
 <style>
-  body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0B131F; color: #F8FAFC; }
-
-  .glass-pill { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12); }
-
-  /* Scrollbar */
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-track { background: #0B131F; }
-  ::-webkit-scrollbar-thumb { background: #24303f; border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: #B8EC34; }
-
-  .search-input:focus { border-color: #B8EC34; box-shadow: 0 0 0 3px rgba(184,236,52,0.15); }
+  .material-symbols-outlined {
+    display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+    box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+  }
+  [hidden] { display: none !important; }
   .supply-card.hidden { display: none; }
 
-  /* FAB */
-  #fab-actions { transform-origin: bottom right; }
+  .skeleton { background: linear-gradient(90deg, #E6E0D6 25%, #F1ECE4 50%, #E6E0D6 75%); background-size: 200% 100%; animation: sk 1.5s infinite; border-radius: 2px; }
+  @keyframes sk { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
-  /* =========================================================
-     LONG SMOOTH GRADIENT FADE ZONES
-  ========================================================= */
-  .fade-zone-dark-to-light {
-    background: linear-gradient(
-      to bottom,
-      #0B131F 0%,
-      #0B131F 8%,
-      rgba(11, 19, 31, 0.92) 22%,
-      rgba(11, 19, 31, 0.75) 38%,
-      rgba(11, 19, 31, 0.5) 54%,
-      rgba(11, 19, 31, 0.28) 70%,
-      rgba(11, 19, 31, 0.12) 84%,
-      rgba(11, 19, 31, 0.04) 94%,
-      rgba(11, 19, 31, 0) 100%
-    );
-  }
-  .fade-zone-light-to-dark {
-    background: linear-gradient(
-      to bottom,
-      rgba(11, 19, 31, 0) 0%,
-      rgba(11, 19, 31, 0.04) 6%,
-      rgba(11, 19, 31, 0.12) 16%,
-      rgba(11, 19, 31, 0.28) 30%,
-      rgba(11, 19, 31, 0.5) 46%,
-      rgba(11, 19, 31, 0.75) 62%,
-      rgba(11, 19, 31, 0.92) 78%,
-      #0B131F 92%,
-      #0B131F 100%
-    );
+  .skip-link { position:absolute; left:-9999px; top:0; z-index:100; padding:10px 16px; background:#7E240F; color:#FFFFFF; font-weight:700; border-radius:0 0 2px 0; }
+  .skip-link:focus { left:0; }
+
+  *:focus-visible { outline: 2px solid #7E240F; outline-offset: 2px; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    .skeleton { animation: none; background: #E6E0D6; }
   }
 
-  /* =========================================================
-     CARD IMAGE FADE (dark → white) — for cards in light section
-  ========================================================= */
-  .card-img-fade-dark {
-    position: absolute;
-    left: 0; right: 0; bottom: 0;
-    height: 55%;
-    background: linear-gradient(
-      to top,
-      rgba(11, 19, 31, 0.85) 0%,
-      rgba(11, 19, 31, 0.7) 20%,
-      rgba(11, 19, 31, 0.45) 45%,
-      rgba(11, 19, 31, 0.2) 70%,
-      rgba(11, 19, 31, 0.05) 88%,
-      rgba(11, 19, 31, 0) 100%
-    );
-    pointer-events: none;
-  }
-  .card-img-fade-white {
-    position: absolute;
-    left: 0; right: 0; bottom: 0;
-    height: 30%;
-    background: linear-gradient(
-      to top,
-      #ffffff 0%,
-      rgba(255, 255, 255, 0.9) 30%,
-      rgba(255, 255, 255, 0.6) 60%,
-      rgba(255, 255, 255, 0) 100%
-    );
-    pointer-events: none;
-  }
+  .supply-card { content-visibility: auto; contain-intrinsic-size: 360px; }
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org", "@type": "Organization",
+  "name": "Kilimanjaro Group", "url": "https://kilimanjarogroupltd.co.tz/",
+  "logo": "https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png",
+  "address": { "@type": "PostalAddress", "streetAddress": "Mhongoro Street, Mbulu Msalabani, P.O. Box 533", "addressLocality": "Kahama", "addressRegion": "Shinyanga", "addressCountry": "TZ" },
+  "contactPoint": [{ "@type": "ContactPoint", "telephone": "+255-679-746-702", "contactType": "customer service", "areaServed": "TZ" }],
+  "email": "info@kilimanjaroexplosives.co.tz"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org", "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kilimanjarogroupltd.co.tz/" },
+    { "@type": "ListItem", "position": 2, "name": "Divisions", "item": "https://kilimanjarogroupltd.co.tz/#divisions" },
+    { "@type": "ListItem", "position": 3, "name": "General Supplies", "item": "https://kilimanjarogroupltd.co.tz/supplies.html" }
+  ]
+}
+</script>
 </head>
 
-<body class="overflow-x-hidden antialiased selection:bg-brand-lime selection:text-brand-dark">
+<body class="bg-light-surface text-light-on-surface antialiased overflow-x-hidden selection:bg-light-primary selection:text-light-on-primary">
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- ================= HEADER / NAVBAR ================= -->
-<header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-20">
-      <a href="index.html" class="flex items-center gap-3 group">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-14 w-auto group-hover:scale-105 transition-transform" />
-      </a>
-
-      <nav class="hidden lg:flex items-center space-x-1 bg-white/5 px-6 py-2 rounded-full border border-white/10">
-        <a href="index.html#overview" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">About</a>
-        <a href="products.html" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Products</a>
-        <a href="index.html#services" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Services</a>
-        <a href="supplies.html" class="px-4 py-2 text-sm font-semibold text-brand-lime transition-colors">Supplies</a>
-        <a href="index.html#partners" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Partners</a>
-        <a href="index.html#faq" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">FAQ</a>
-      </nav>
-
-      <div class="hidden sm:flex items-center gap-6">
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">
-          Staff Login
-        </a>
-        <a href="contact.html" class="px-6 py-3 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 flex items-center gap-2 shadow-glow">
-          Get in Touch <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-        </a>
+<header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+    <a href="index.html" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-12 w-auto object-contain shrink-0" loading="eager" />
+      <div class="flex flex-col">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-tight">Kilimanjaro Group</span>
+        <span data-design-text-token="mono-sm" class="hidden sm:block font-mono text-mono-sm text-light-on-surface-variant">EST. 2011 · KAHAMA, TANZANIA</span>
       </div>
+    </a>
 
-      <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white text-2xl focus:outline-none" aria-label="Toggle Menu">
-        <i class="fa-solid fa-bars"></i>
+    <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="supplies.html" class="font-label text-label-lg text-light-primary transition-colors duration-state-change" aria-current="page"><span data-design-text-token="label-lg">Supplies</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">FAQ</span></a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-sm shrink-0">
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hidden sm:inline-flex font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Staff Login</span>
+      </a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg"><span class="hidden sm:inline">Get in </span>Touch</span>
+      </a>
+      <button id="mobile-menu-btn" class="lg:hidden text-light-on-surface text-2xl focus:outline-none" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">menu</span>
       </button>
     </div>
   </div>
 
-  <div id="mobile-menu" class="hidden lg:hidden bg-brand-cardBg border-b border-white/10 px-6 py-6">
-    <nav class="flex flex-col gap-4">
-      <a href="index.html#overview" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">About</a>
-      <a href="products.html" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Products</a>
-      <a href="index.html#services" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Services</a>
-      <a href="supplies.html" class="text-brand-lime font-medium text-lg mobile-link">Supplies</a>
-      <a href="index.html#partners" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Partners</a>
-      <a href="index.html#faq" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">FAQ</a>
-
-      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="mt-2 w-full text-center py-3 text-brand-lime font-bold rounded-xl border border-brand-lime/30 flex items-center justify-center mobile-link">
-        Staff Login
-      </a>
-      <a href="contact.html" class="mt-2 w-full text-center py-3 bg-brand-lime text-brand-dark font-bold rounded-xl shadow-glow mobile-link">
-        Get in Touch
+  <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-lg">
+    <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="supplies.html" class="font-label text-label-lg text-light-primary mobile-link" aria-current="page"><span data-design-text-token="label-lg">Supplies</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">FAQ</span></a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Staff Login</span></a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg mobile-link">
+        <span data-design-text-token="label-lg">Get in Touch</span>
       </a>
     </nav>
   </div>
 </header>
 
-<!-- ================= PAGE BANNER (DARK) ================= -->
-<section class="relative pt-40 pb-32 lg:pt-52 lg:pb-40 bg-brand-dark overflow-hidden">
+<!-- ================= PAGE BANNER (compact) ================= -->
+<section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
+  <div class="absolute inset-0 z-0" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1600" alt="" class="w-full h-full object-cover" fetchpriority="high" decoding="async" />
+    <div class="absolute inset-0 bg-charcoal/85"></div>
+  </div>
 
-  <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1600" alt="General Supplies" class="absolute inset-0 w-full h-full object-cover" />
+  <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-16 lg:py-20 flex flex-col gap-gutter-md">
 
-  <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(
-    to bottom,
-    rgba(11, 19, 31, 0.55) 0%,
-    rgba(11, 19, 31, 0.80) 40%,
-    rgba(11, 19, 31, 0.95) 70%,
-    #0B131F 100%
-  );"></div>
+    <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center gap-gutter-sm self-start bg-charcoal-muted/90 border border-on-charcoal-muted/20 px-3 py-1 rounded-sm">
+      <a href="index.html" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">HOME</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <a href="index.html#divisions" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">DIVISIONS</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <span class="font-mono text-mono-sm text-terracotta-accent uppercase" aria-current="page">GENERAL SUPPLIES</span>
+    </nav>
 
-  <div class="absolute top-1/4 right-10 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="absolute top-1/3 left-10 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
-
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-    <div class="inline-flex flex-wrap items-center gap-3 px-4 py-2 rounded-full glass-pill border border-white/15 text-xs font-semibold text-gray-300 mb-6">
-      <a href="index.html" class="hover:text-brand-lime transition-colors">Home</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
-      <a href="index.html#divisions" class="hover:text-brand-lime transition-colors">Divisions</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500"></i>
-      <span class="text-brand-lime">General Supplies</span>
-    </div>
-
-    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.05] max-w-4xl">
-      General
-      <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-100 to-gray-400">Supplies</span>
+    <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-charcoal text-balance max-w-4xl leading-tight">
+      General Supplies
     </h1>
 
-    <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed mt-6">
+    <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-charcoal-muted max-w-prose text-pretty">
       Complete supply of mining equipment, safety gear, PPE, and essential industrial consumables — keeping Tanzania's mining operations running efficiently every single day.
     </p>
 
-    <div class="flex flex-wrap gap-3 mt-8">
-      <a href="#supplies" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 shadow-glow inline-flex items-center gap-3">
-        Browse Supplies <i class="fa-solid fa-arrow-right"></i>
+    <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+      <a href="#supplies" class="inline-flex items-center justify-center gap-gutter-sm bg-terracotta-accent text-on-terracotta-accent px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+        <span data-design-text-token="label-lg">Browse Supplies</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
       </a>
-      <a href="contact.html" class="px-7 py-3.5 rounded-full glass-pill border border-white/20 hover:bg-white/15 text-white font-bold text-sm transition-all inline-flex items-center gap-3">
-        <i class="fa-solid fa-phone"></i> Request a Quote
+      <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm bg-charcoal-muted/90 border border-on-charcoal-muted/20 text-on-charcoal px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-charcoal-muted">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg">Request a Quote</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ================= LIGHT WRAPPER: STATS + ABOUT + SUPPLIES ================= -->
-<section class="relative bg-[#F8FAFC] text-slate-900">
+<!-- ================= MAIN CONTENT ================= -->
+<main id="main-content" class="bg-light-surface">
 
-  <!-- LONG smooth fade: dark → light -->
-  <div class="absolute top-0 left-0 right-0 h-[50vh] lg:h-[60vh] pointer-events-none z-10 fade-zone-dark-to-light"></div>
+  <!-- ========== STATS STRIP ========== -->
+  <section class="py-section lg:py-section-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg sm:p-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
 
-  <div class="relative z-20 pt-40 sm:pt-52 lg:pt-64">
-
-    <!-- ========== STATS STRIP ========== -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-white rounded-3xl border border-slate-200 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)] p-6 sm:p-10 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-
-        <div class="text-center space-y-2">
-          <div class="w-14 h-14 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-xl mx-auto">
-            <i class="fa-solid fa-boxes-stacked"></i>
+        <div class="text-center flex flex-col items-center gap-gutter-sm">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">inventory_2</span>
           </div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            500<span class="text-brand-lime">+</span>
-          </div>
-          <div class="text-xs text-slate-500 font-semibold">Products in Stock</div>
+          <div class="font-display text-display-md text-light-on-surface tracking-tight">500<span class="text-light-primary">+</span></div>
+          <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Products in Stock</div>
         </div>
 
-        <div class="text-center space-y-2">
-          <div class="w-14 h-14 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-xl mx-auto">
-            <i class="fa-solid fa-industry"></i>
+        <div class="text-center flex flex-col items-center gap-gutter-sm">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">factory</span>
           </div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            7<span class="text-brand-lime">+</span>
-          </div>
-          <div class="text-xs text-slate-500 font-semibold">Branches</div>
+          <div class="font-display text-display-md text-light-on-surface tracking-tight">7<span class="text-light-primary">+</span></div>
+          <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Branches</div>
         </div>
 
-        <div class="text-center space-y-2">
-          <div class="w-14 h-14 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-xl mx-auto">
-            <i class="fa-solid fa-shipping-fast"></i>
+        <div class="text-center flex flex-col items-center gap-gutter-sm">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_shipping</span>
           </div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            24<span class="text-brand-lime">/48</span>
-          </div>
-          <div class="text-xs text-slate-500 font-semibold">Hour Delivery</div>
+          <div class="font-display text-display-md text-light-on-surface tracking-tight">24<span class="text-light-primary">/48</span></div>
+          <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Hour Delivery</div>
         </div>
 
-        <div class="text-center space-y-2">
-          <div class="w-14 h-14 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-xl mx-auto">
-            <i class="fa-solid fa-shield-halved"></i>
+        <div class="text-center flex flex-col items-center gap-gutter-sm">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
           </div>
-          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            100<span class="text-brand-lime">%</span>
-          </div>
-          <div class="text-xs text-slate-500 font-semibold">Quality Assured</div>
+          <div class="font-display text-display-md text-light-on-surface tracking-tight">100<span class="text-light-primary">%</span></div>
+          <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Quality Assured</div>
         </div>
 
       </div>
     </div>
+  </section>
 
-    <!-- ========== ABOUT ========== -->
-    <div class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-
-        <div class="space-y-6">
-          <div class="inline-flex items-center gap-3 text-xs font-extrabold uppercase tracking-widest text-brand-dark">
-            <span class="w-2 h-2 rounded-full bg-brand-lime"></span>
-            About General Supplies
+  <!-- ========== ABOUT ========== -->
+  <section class="pb-section lg:pb-section-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="grid lg:grid-cols-2 gap-gutter-xl items-center">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start">
+            <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">About General Supplies</span>
           </div>
 
-          <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Everything your operation needs,
-            <span class="text-brand-lime"> delivered fast</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+            Everything your operation needs, delivered fast
           </h2>
 
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
             Kilimanjaro General Supplies is the dedicated procurement and distribution division of Kilimanjaro Group. We supply a comprehensive range of essential mining products — from PPE and safety gear to industrial consumables and specialized equipment.
           </p>
 
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
             With a nationwide branch network and strong partnerships with global manufacturers, we ensure every mining operation has the equipment and supplies they need, exactly when they need them — with uncompromising quality and safety standards.
           </p>
 
-          <div class="grid sm:grid-cols-2 gap-4 pt-2">
-            <div class="flex items-start gap-3">
-              <div class="w-10 h-10 rounded-xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-sm shrink-0">
-                <i class="fa-solid fa-cubes"></i>
+          <div class="grid sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">category</span>
               </div>
-              <div>
-                <h4 class="text-sm font-extrabold text-slate-900">Wide Range</h4>
-                <p class="text-xs text-slate-500 mt-0.5">500+ products across all categories.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3">
-              <div class="w-10 h-10 rounded-xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-sm shrink-0">
-                <i class="fa-solid fa-truck-fast"></i>
-              </div>
-              <div>
-                <h4 class="text-sm font-extrabold text-slate-900">Fast Delivery</h4>
-                <p class="text-xs text-slate-500 mt-0.5">24-48 hours to any mining site.</p>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-label text-label-lg text-light-on-surface">Wide Range</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">500+ products across all categories.</p>
               </div>
             </div>
-
-            <div class="flex items-start gap-3">
-              <div class="w-10 h-10 rounded-xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-sm shrink-0">
-                <i class="fa-solid fa-award"></i>
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span>
               </div>
-              <div>
-                <h4 class="text-sm font-extrabold text-slate-900">Certified Quality</h4>
-                <p class="text-xs text-slate-500 mt-0.5">All products meet international standards.</p>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-label text-label-lg text-light-on-surface">Fast Delivery</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">24-48 hours to any mining site.</p>
               </div>
             </div>
-
-            <div class="flex items-start gap-3">
-              <div class="w-10 h-10 rounded-xl bg-brand-lime/20 border border-brand-lime/40 text-brand-dark flex items-center justify-center text-sm shrink-0">
-                <i class="fa-solid fa-hand-holding-dollar"></i>
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
               </div>
-              <div>
-                <h4 class="text-sm font-extrabold text-slate-900">Competitive Pricing</h4>
-                <p class="text-xs text-slate-500 mt-0.5">Bulk supply at industry-best rates.</p>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-label text-label-lg text-light-on-surface">Certified Quality</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">All products meet international standards.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-label text-label-lg text-light-on-surface">Competitive Pricing</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bulk supply at industry-best rates.</p>
               </div>
             </div>
           </div>
         </div>
 
         <div class="relative">
-          <div class="relative rounded-3xl overflow-hidden shadow-[0_20px_60px_-20px_rgba(10,30,70,0.25)] border-4 border-white group">
-            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200" alt="General Supplies" class="w-full h-96 lg:h-[520px] object-cover group-hover:scale-105 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/40 via-transparent to-transparent"></div>
+          <div class="relative rounded-sm overflow-hidden border border-light-outline-variant group">
+            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=1200" alt="General Supplies" class="w-full h-96 lg:h-[520px] object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async" />
           </div>
 
-          <div class="absolute bottom-6 left-6 right-6 sm:left-6 sm:right-auto bg-white/95 backdrop-blur rounded-2xl px-5 py-4 flex items-center gap-3 shadow-2xl border border-white">
-            <div class="w-11 h-11 rounded-full bg-brand-lime flex items-center justify-center text-brand-dark text-lg shrink-0">
-              <i class="fa-solid fa-boxes-stacked"></i>
+          <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md sm:right-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-md flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
             </div>
-            <div>
-              <div class="text-sm font-extrabold text-brand-dark">Full Inventory</div>
-              <div class="text-xs text-gray-500">Always in stock, always ready</div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-lg text-light-on-surface">Full Inventory</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">Always in stock, always ready</span>
             </div>
           </div>
         </div>
-
       </div>
     </div>
+  </section>
 
-    <!-- ========== SUPPLIES CATALOG ========== -->
-    <div id="supplies" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-200">
+  <!-- ========== SUPPLIES CATALOG ========== -->
+  <section id="supplies" class="py-section lg:py-section-lg border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
 
-      <div class="text-center max-w-2xl mx-auto mb-12 space-y-4">
-        <span class="px-4 py-1.5 rounded-full bg-brand-lime/20 text-brand-dark font-bold text-xs uppercase tracking-wider inline-flex items-center gap-2">
-          Our Supplies
-        </span>
-        <h2 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">Complete Range Of Mining Supplies</h2>
-        <p class="text-slate-600 text-sm">Everything your mining operation needs — searchable, filterable, and always in stock.</p>
+      <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-md items-center">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Our Supplies</span>
+        <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">Complete Range Of Mining Supplies</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Everything your mining operation needs — searchable, filterable, and always in stock.</p>
       </div>
 
-      <!-- Search + Filters (white card) -->
-      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)] mb-10 max-w-4xl mx-auto">
+      <!-- Search + Filters -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg sm:p-gutter-xl mb-gutter-xl max-w-4xl mx-auto">
 
-        <div class="relative mb-6">
-          <i class="fa-solid fa-search absolute left-5 top-1/2 -translate-y-1/2 text-slate-400 text-sm pointer-events-none"></i>
+        <div class="relative max-w-2xl mx-auto mb-gutter-lg">
+          <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-light-on-surface-variant text-[20px] pointer-events-none" aria-hidden="true">search</span>
           <input
             type="text"
             id="searchInput"
             placeholder="Search for a supply, category, or feature..."
             autocomplete="off"
-            class="search-input w-full pl-14 pr-14 py-4 rounded-full bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 outline-none transition-all"
+            aria-label="Search supplies"
+            class="w-full pl-12 pr-12 py-3.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder-light-on-surface-variant focus:outline focus:outline-2 focus:outline-light-primary"
           />
-          <button id="clearSearch" aria-label="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-slate-100 hover:bg-brand-lime hover:text-brand-dark text-slate-500 flex items-center justify-center transition-colors">
-            <i class="fa-solid fa-times text-xs"></i>
+          <button id="clearSearch" aria-label="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-sm bg-light-surface-container hover:bg-light-primary hover:text-light-on-primary text-light-on-surface-variant items-center justify-center transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
           </button>
         </div>
 
-        <div class="flex flex-wrap gap-2 justify-center" id="filterBar">
-          <button class="filter-btn active px-5 py-3 rounded-full bg-brand-dark text-brand-lime font-extrabold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-md" data-filter="all">
-            <i class="fa-solid fa-th-large"></i> All Supplies
+        <div class="flex flex-wrap gap-gutter-sm justify-center" id="filterBar" role="group" aria-label="Supply categories">
+          <button class="filter-btn active px-gutter-md py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="all" aria-pressed="true">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-md">All</span>
           </button>
-          <button class="filter-btn px-5 py-3 rounded-full bg-slate-100 border border-slate-200 text-slate-600 hover:border-brand-lime hover:text-brand-dark font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2" data-filter="ppe">
-            <i class="fa-solid fa-helmet-safety"></i> PPE
+          <button class="filter-btn px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="ppe" aria-pressed="false">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">health_and_safety</span>
+            <span data-design-text-token="label-md">PPE</span>
           </button>
-          <button class="filter-btn px-5 py-3 rounded-full bg-slate-100 border border-slate-200 text-slate-600 hover:border-brand-lime hover:text-brand-dark font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2" data-filter="equipment">
-            <i class="fa-solid fa-tools"></i> Equipment
+          <button class="filter-btn px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="equipment" aria-pressed="false">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">precision_manufacturing</span>
+            <span data-design-text-token="label-md">Equipment</span>
           </button>
-          <button class="filter-btn px-5 py-3 rounded-full bg-slate-100 border border-slate-200 text-slate-600 hover:border-brand-lime hover:text-brand-dark font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2" data-filter="consumables">
-            <i class="fa-solid fa-fire"></i> Consumables
+          <button class="filter-btn px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="consumables" aria-pressed="false">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_fire_department</span>
+            <span data-design-text-token="label-md">Consumables</span>
           </button>
-          <button class="filter-btn px-5 py-3 rounded-full bg-slate-100 border border-slate-200 text-slate-600 hover:border-brand-lime hover:text-brand-dark font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2" data-filter="tools">
-            <i class="fa-solid fa-screwdriver-wrench"></i> Tools
+          <button class="filter-btn px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md uppercase tracking-wider transition-colors flex items-center gap-gutter-xs" data-filter="tools" aria-pressed="false">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">handyman</span>
+            <span data-design-text-token="label-md">Tools</span>
           </button>
         </div>
 
-        <div class="text-center mt-6 text-xs font-semibold text-slate-500" id="resultsCount">
-          Showing <strong class="text-brand-dark font-extrabold">12</strong> products
+        <div class="text-center mt-gutter-lg font-mono text-mono-sm text-light-on-surface-variant" id="resultsCount" aria-live="polite">
+          Showing <strong class="text-light-primary">12</strong> products
         </div>
-
       </div>
 
       <!-- Grid -->
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="suppliesGrid">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter-lg" id="suppliesGrid">
 
         <!-- Safety Helmets -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="ppe" data-search="hard hats helmets safety head protection mining">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&q=80&w=800" alt="Safety Helmets" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">PPE</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="ppe" data-search="hard hats helmets safety head protection mining">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&q=80&w=800" alt="Safety Helmets" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-primary/10 text-light-primary border border-light-primary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">PPE</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Safety Helmets</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Industrial-grade hard hats with chin straps and integrated lamp mounts for underground and surface mining.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Certified</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Lamp Mount</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-helmet-safety"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Safety Helmets</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Industrial-grade hard hats with chin straps and integrated lamp mounts for underground and surface mining.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Certified</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Lamp Mount</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Safety Boots -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="ppe" data-search="safety boots steel toe mining footwear gloves">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Safety Boots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">PPE</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="ppe" data-search="safety boots steel toe mining footwear gloves">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Safety Boots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-primary/10 text-light-primary border border-light-primary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">PPE</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Safety Boots</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Steel-toe, puncture-resistant boots built for rugged mining terrains. Available in multiple sizes.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Steel Toe</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Waterproof</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-shoe-prints"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Safety Boots</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Steel-toe, puncture-resistant boots built for rugged mining terrains. Available in multiple sizes.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Steel Toe</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Waterproof</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- High-Vis Clothing -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="ppe" data-search="high visibility clothing vests reflective mining safety">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=800" alt="High-Vis Clothing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">PPE</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="ppe" data-search="high visibility clothing vests reflective mining safety">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=800" alt="High-Vis Clothing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-primary/10 text-light-primary border border-light-primary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">PPE</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">High-Vis Clothing</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Reflective vests and jackets for maximum visibility in low-light and hazardous work zones.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Reflective</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Breathable</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-vest"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">High-Vis Clothing</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Reflective vests and jackets for maximum visibility in low-light and hazardous work zones.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Reflective</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Breathable</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Respirators -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="ppe" data-search="respirators dust masks safety breathing protection mining">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=800" alt="Respirators" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">PPE</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="ppe" data-search="respirators dust masks safety breathing protection mining">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=800" alt="Respirators" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-primary/10 text-light-primary border border-light-primary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">PPE</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Respirators</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Dust and gas respirators for protection against airborne particles in mining environments.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Dust Filter</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Gas Safe</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-mask-ventilator"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Respirators</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Dust and gas respirators for protection against airborne particles in mining environments.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Dust Filter</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Gas Safe</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Drilling Equipment -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="equipment" data-search="drilling rigs mining equipment heavy machinery">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Drilling Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Equipment</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="equipment" data-search="drilling rigs mining equipment heavy machinery">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Drilling Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container border border-light-tertiary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">Equipment</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Drilling Equipment</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Professional drilling rigs, bits, and accessories for efficient blast hole drilling in all conditions.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Heavy Duty</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Reliable</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-bore-hole"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Drilling Equipment</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Professional drilling rigs, bits, and accessories for efficient blast hole drilling in all conditions.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Heavy Duty</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Reliable</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Air Compressors -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="equipment" data-search="air compressors mining pneumatic tools">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800" alt="Air Compressors" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Equipment</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="equipment" data-search="air compressors mining pneumatic tools">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800" alt="Air Compressors" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container border border-light-tertiary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">Equipment</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Air Compressors</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Industrial air compressors and pneumatic tools for underground and surface mining operations.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Pneumatic</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">High Output</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-fan"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Air Compressors</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Industrial air compressors and pneumatic tools for underground and surface mining operations.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Pneumatic</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">High Output</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Water Pumps -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="equipment" data-search="water pumps dewatering mining">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800" alt="Water Pumps" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Equipment</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="equipment" data-search="water pumps dewatering mining">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800" alt="Water Pumps" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-tertiary-container text-light-on-tertiary-container border border-light-tertiary/20 font-mono text-mono-sm uppercase tracking-wide supply-category">Equipment</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Water Pumps</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Heavy-duty dewatering pumps for managing water in underground mines and open-pit operations.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Dewatering</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Submersible</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-water"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Water Pumps</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Heavy-duty dewatering pumps for managing water in underground mines and open-pit operations.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Dewatering</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Submersible</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Drill Bits -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="consumables" data-search="drill bits mining consumables wear parts">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Drill Bits" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Consumables</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="consumables" data-search="drill bits mining consumables wear parts">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Drill Bits" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm uppercase tracking-wide supply-category">Consumables</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Drill Bits</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Carbide and diamond drill bits for all rock types and drilling applications. High wear resistance.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Carbide</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Long Life</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-circle-notch"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Drill Bits</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Carbide and diamond drill bits for all rock types and drilling applications. High wear resistance.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Carbide</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Long Life</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Welding Rods -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="consumables" data-search="welding rods electrodes mining repair">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800" alt="Welding Rods" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Consumables</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="consumables" data-search="welding rods electrodes mining repair">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800" alt="Welding Rods" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm uppercase tracking-wide supply-category">Consumables</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Welding Rods</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">High-quality welding rods and electrodes for mining equipment repair and maintenance.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Industrial</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Strong</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-fire"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Welding Rods</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">High-quality welding rods and electrodes for mining equipment repair and maintenance.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Industrial</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Strong</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Lubricants -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="consumables" data-search="lubricants oils grease mining machinery">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=800" alt="Lubricants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Consumables</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="consumables" data-search="lubricants oils grease mining machinery">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=800" alt="Lubricants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm uppercase tracking-wide supply-category">Consumables</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Lubricants &amp; Oils</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Premium lubricants, hydraulic oils, and grease for all mining machinery and heavy equipment.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Premium</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Long Life</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-oil-can"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Lubricants &amp; Oils</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Premium lubricants, hydraulic oils, and grease for all mining machinery and heavy equipment.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Premium</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Long Life</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Hand Tools -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="tools" data-search="hand tools wrench spanner mining maintenance">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=800" alt="Hand Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Tools</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="tools" data-search="hand tools wrench spanner mining maintenance">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=800" alt="Hand Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-success/10 text-success border border-success/20 font-mono text-mono-sm uppercase tracking-wide supply-category">Tools</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Hand Tools</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Complete range of wrenches, spanners, sockets, and hand tools for mining maintenance.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Professional</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Durable</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-screwdriver-wrench"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Hand Tools</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Complete range of wrenches, spanners, sockets, and hand tools for mining maintenance.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Professional</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Durable</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
         <!-- Power Tools -->
-        <div class="supply-card group bg-white rounded-3xl overflow-hidden border border-slate-200 hover:border-brand-lime transition-all duration-300 hover:-translate-y-2 shadow-[0_20px_60px_-20px_rgba(10,30,70,0.15)]" data-category="tools" data-search="power tools drills grinders mining">
-          <div class="h-44 overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=800" alt="Power Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-            <div class="card-img-fade-dark"></div>
-            <div class="card-img-fade-white"></div>
-            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide supply-category z-10">Tools</span>
+        <article class="supply-card group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary" data-category="tools" data-search="power tools drills grinders mining">
+          <div>
+            <div class="relative aspect-[16/10] overflow-hidden block border-b border-light-outline-variant">
+              <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=800" alt="Power Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" />
+              <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-success/10 text-success border border-success/20 font-mono text-mono-sm uppercase tracking-wide supply-category">Tools</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors leading-snug">Power Tools</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Heavy-duty power drills, angle grinders, and impact tools for demanding mining applications.</p>
+              <div class="flex flex-wrap gap-gutter-xs supply-features">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Heavy Duty</span>
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">Professional</span>
+              </div>
+            </div>
           </div>
-          <div class="p-5 pt-2 relative">
-            <div class="w-11 h-11 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 flex items-center justify-center text-brand-dark text-base mb-3 -mt-7 relative z-10 group-hover:bg-brand-dark group-hover:text-brand-lime transition-colors shadow-md">
-              <i class="fa-solid fa-bolt"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-slate-900 mb-2 group-hover:text-brand-dark transition-colors">Power Tools</h3>
-            <p class="text-xs text-slate-600 leading-relaxed mb-3">Heavy-duty power drills, angle grinders, and impact tools for demanding mining applications.</p>
-            <div class="flex flex-wrap gap-1.5 mb-3 supply-features">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Heavy Duty</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-[10px] font-bold text-slate-700">Professional</span>
-            </div>
-            <span class="text-xs font-bold text-brand-dark inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-              View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
             </span>
           </div>
-        </div>
+        </article>
 
       </div>
 
       <!-- No results -->
-      <div class="hidden text-center py-20" id="noResults">
-        <div class="inline-flex w-20 h-20 rounded-2xl bg-brand-lime/20 border border-brand-lime/40 items-center justify-center text-brand-dark text-3xl mb-6">
-          <i class="fa-solid fa-box-open"></i>
+      <div class="hidden text-center py-section" id="noResults" role="status">
+        <div class="inline-flex w-20 h-20 rounded-sm bg-light-primary/10 border border-light-primary/20 items-center justify-center text-light-primary mb-gutter-lg" aria-hidden="true">
+          <span class="material-symbols-outlined text-[40px]">inventory_2</span>
         </div>
-        <h3 class="text-2xl font-extrabold text-slate-900 mb-2">No supplies found</h3>
-        <p class="text-sm text-slate-500">Try selecting a different category or search keyword.</p>
+        <h3 class="font-display text-headline-lg text-light-on-surface mb-gutter-sm">No supplies found</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant">Try selecting a different category or search keyword.</p>
       </div>
 
     </div>
+  </section>
 
-  </div>
+  <!-- ========== CATEGORIES ========== -->
+  <section class="py-section lg:py-section-lg bg-light-surface-container-low border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-md items-center">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Categories</span>
+        <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">Shop By Category</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Browse our complete catalog across the key categories mining operations need most.</p>
+      </div>
 
-  <!-- LONG smooth fade: light → dark -->
-  <div class="absolute bottom-0 left-0 right-0 h-[50vh] lg:h-[60vh] pointer-events-none z-10 fade-zone-light-to-dark"></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
 
-</section>
+        <article class="group relative rounded-sm overflow-hidden h-80 border border-light-outline-variant bg-charcoal cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&q=80&w=1000" alt="PPE & Safety" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/60 to-transparent"></div>
+          <div class="relative h-full flex flex-col justify-end p-gutter-lg text-on-charcoal">
+            <div class="w-14 h-14 rounded-sm bg-terracotta-accent text-on-terracotta-accent flex items-center justify-center mb-gutter-md group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">health_and_safety</span>
+            </div>
+            <h3 class="font-display text-headline-lg mb-gutter-xs group-hover:text-terracotta-accent transition-colors">PPE &amp; Safety</h3>
+            <p class="font-body text-body-sm text-on-charcoal-muted text-pretty">Helmets, boots, gloves, high-vis clothing, respirators — everything for on-site protection.</p>
+          </div>
+        </article>
 
-<!-- ================= DARK WRAPPER: CATEGORIES + WHY CHOOSE + CTA ================= -->
-<section class="relative bg-brand-dark text-white">
+        <article class="group relative rounded-sm overflow-hidden h-80 border border-light-outline-variant bg-charcoal cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1000" alt="Equipment" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/60 to-transparent"></div>
+          <div class="relative h-full flex flex-col justify-end p-gutter-lg text-on-charcoal">
+            <div class="w-14 h-14 rounded-sm bg-terracotta-accent text-on-terracotta-accent flex items-center justify-center mb-gutter-md group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">precision_manufacturing</span>
+            </div>
+            <h3 class="font-display text-headline-lg mb-gutter-xs group-hover:text-terracotta-accent transition-colors">Equipment</h3>
+            <p class="font-body text-body-sm text-on-charcoal-muted text-pretty">Drilling rigs, compressors, pumps, and heavy machinery for every mining application.</p>
+          </div>
+        </article>
 
-  <div class="relative z-20 pt-56 sm:pt-72 lg:pt-80">
+        <article class="group relative rounded-sm overflow-hidden h-80 border border-light-outline-variant bg-charcoal cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=1000" alt="Tools" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async" />
+          <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/60 to-transparent"></div>
+          <div class="relative h-full flex flex-col justify-end p-gutter-lg text-on-charcoal">
+            <div class="w-14 h-14 rounded-sm bg-terracotta-accent text-on-terracotta-accent flex items-center justify-center mb-gutter-md group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">handyman</span>
+            </div>
+            <h3 class="font-display text-headline-lg mb-gutter-xs group-hover:text-terracotta-accent transition-colors">Tools</h3>
+            <p class="font-body text-body-sm text-on-charcoal-muted text-pretty">Professional hand tools and heavy-duty power tools for maintenance and operations.</p>
+          </div>
+        </article>
 
-    <!-- ========== CATEGORIES ========== -->
-    <div class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-brand-lime/5 rounded-full blur-3xl pointer-events-none"></div>
+      </div>
+    </div>
+  </section>
 
-      <div class="relative">
-        <div class="text-center max-w-2xl mx-auto mb-14 space-y-4">
-          <span class="px-4 py-1.5 rounded-full glass-pill text-brand-lime font-bold text-xs uppercase tracking-wider border border-brand-lime/20 inline-flex items-center gap-2">
-            Categories
-          </span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Shop By Category</h2>
-          <p class="text-gray-400 text-sm">Browse our complete catalog across the key categories mining operations need most.</p>
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="py-section lg:py-section-lg border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-md items-center">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Why Choose Us</span>
+        <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">Your Trusted Supply Partner</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">We combine a vast product range, fast delivery, and reliable service to keep your operation running.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+        <div class="group rounded-sm bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-lg transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">inventory_2</span>
+          </div>
+          <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Complete Range</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">500+ products in stock across PPE, equipment, tools, and industrial consumables.</p>
         </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
-          <div class="group relative rounded-3xl overflow-hidden h-80 shadow-xl border border-white/10 cursor-pointer">
-            <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&q=80&w=1000" alt="PPE & Safety" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/60 to-transparent group-hover:from-brand-dark/95 group-hover:via-brand-dark/50 transition-all"></div>
-            <div class="relative h-full flex flex-col justify-end p-7 text-white">
-              <div class="w-14 h-14 rounded-2xl bg-brand-lime text-brand-dark flex items-center justify-center text-2xl mb-4 group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
-                <i class="fa-solid fa-helmet-safety"></i>
-              </div>
-              <h3 class="text-2xl font-extrabold mb-2 group-hover:text-brand-lime transition-colors">PPE &amp; Safety</h3>
-              <p class="text-xs text-gray-300 leading-relaxed">Helmets, boots, gloves, high-vis clothing, respirators — everything for on-site protection.</p>
-            </div>
+        <div class="group rounded-sm bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-lg transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_shipping</span>
           </div>
-
-          <div class="group relative rounded-3xl overflow-hidden h-80 shadow-xl border border-white/10 cursor-pointer">
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1000" alt="Equipment" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/60 to-transparent group-hover:from-brand-dark/95 group-hover:via-brand-dark/50 transition-all"></div>
-            <div class="relative h-full flex flex-col justify-end p-7 text-white">
-              <div class="w-14 h-14 rounded-2xl bg-brand-lime text-brand-dark flex items-center justify-center text-2xl mb-4 group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
-                <i class="fa-solid fa-tools"></i>
-              </div>
-              <h3 class="text-2xl font-extrabold mb-2 group-hover:text-brand-lime transition-colors">Equipment</h3>
-              <p class="text-xs text-gray-300 leading-relaxed">Drilling rigs, compressors, pumps, and heavy machinery for every mining application.</p>
-            </div>
+          <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Fast Delivery</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Nationwide logistics network delivering within 24-48 hours to any mining site.</p>
+        </div>
+        <div class="group rounded-sm bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-lg transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">workspace_premium</span>
           </div>
-
-          <div class="group relative rounded-3xl overflow-hidden h-80 shadow-xl border border-white/10 cursor-pointer">
-            <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=1000" alt="Tools" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/95 via-brand-dark/60 to-transparent group-hover:from-brand-dark/95 group-hover:via-brand-dark/50 transition-all"></div>
-            <div class="relative h-full flex flex-col justify-end p-7 text-white">
-              <div class="w-14 h-14 rounded-2xl bg-brand-lime text-brand-dark flex items-center justify-center text-2xl mb-4 group-hover:scale-110 group-hover:rotate-[-5deg] transition-transform">
-                <i class="fa-solid fa-screwdriver-wrench"></i>
-              </div>
-              <h3 class="text-2xl font-extrabold mb-2 group-hover:text-brand-lime transition-colors">Tools</h3>
-              <p class="text-xs text-gray-300 leading-relaxed">Professional hand tools and heavy-duty power tools for maintenance and operations.</p>
-            </div>
+          <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Certified Quality</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">All products meet international safety and quality standards — no compromises.</p>
+        </div>
+        <div class="group rounded-sm bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-lg transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="w-14 h-14 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">support_agent</span>
           </div>
-
+          <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Expert Support</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">Experienced team available to help you find the right products for your operation.</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- ========== WHY CHOOSE US ========== -->
-    <div class="py-24 border-t border-white/5">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-14 space-y-4">
-          <span class="px-4 py-1.5 rounded-full glass-pill text-brand-lime font-bold text-xs uppercase tracking-wider border border-brand-lime/20 inline-flex items-center gap-2">
-            Why Choose Us
-          </span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Your Trusted Supply Partner</h2>
-          <p class="text-gray-400 text-sm">We combine a vast product range, fast delivery, and reliable service to keep your operation running.</p>
-        </div>
+  <!-- ========== CTA ========== -->
+  <section class="py-section lg:py-section-lg bg-light-surface-container-low border-t border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="relative rounded-sm overflow-hidden bg-charcoal border border-charcoal-muted p-gutter-xl text-center">
+        <div class="relative z-10 flex flex-col gap-gutter-md max-w-2xl mx-auto items-center">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted uppercase">Get Started</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-charcoal text-balance">Need Supplies For Your Operation?</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal-muted text-pretty">
+            Our team is ready to help you source the right products at the right price. Get in touch for a personalized quote and fast delivery.
+          </p>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-
-          <div class="group rounded-3xl bg-brand-cardBg border border-white/10 hover:border-brand-lime/40 p-6 transition-all duration-300 hover:-translate-y-2 shadow-xl">
-            <div class="w-14 h-14 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-xl mb-5 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-              <i class="fa-solid fa-boxes-stacked"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-white mb-2 group-hover:text-brand-lime transition-colors">Complete Range</h3>
-            <p class="text-xs text-gray-400 leading-relaxed">500+ products in stock across PPE, equipment, tools, and industrial consumables.</p>
-          </div>
-
-          <div class="group rounded-3xl bg-brand-cardBg border border-white/10 hover:border-brand-lime/40 p-6 transition-all duration-300 hover:-translate-y-2 shadow-xl">
-            <div class="w-14 h-14 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-xl mb-5 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-              <i class="fa-solid fa-truck-fast"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-white mb-2 group-hover:text-brand-lime transition-colors">Fast Delivery</h3>
-            <p class="text-xs text-gray-400 leading-relaxed">Nationwide logistics network delivering within 24-48 hours to any mining site.</p>
-          </div>
-
-          <div class="group rounded-3xl bg-brand-cardBg border border-white/10 hover:border-brand-lime/40 p-6 transition-all duration-300 hover:-translate-y-2 shadow-xl">
-            <div class="w-14 h-14 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-xl mb-5 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-              <i class="fa-solid fa-certificate"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-white mb-2 group-hover:text-brand-lime transition-colors">Certified Quality</h3>
-            <p class="text-xs text-gray-400 leading-relaxed">All products meet international safety and quality standards — no compromises.</p>
-          </div>
-
-          <div class="group rounded-3xl bg-brand-cardBg border border-white/10 hover:border-brand-lime/40 p-6 transition-all duration-300 hover:-translate-y-2 shadow-xl">
-            <div class="w-14 h-14 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-xl mb-5 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-              <i class="fa-solid fa-headset"></i>
-            </div>
-            <h3 class="text-base font-extrabold text-white mb-2 group-hover:text-brand-lime transition-colors">Expert Support</h3>
-            <p class="text-xs text-gray-400 leading-relaxed">Experienced team available to help you find the right products for your operation.</p>
-          </div>
-
-        </div>
-      </div>
-    </div>
-
-    <!-- ========== CTA ========== -->
-    <div class="py-20 bg-slate-900 border-t border-white/10">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-cardBg via-brand-dark to-slate-900 border border-white/10 p-8 sm:p-14 text-center">
-          <div class="absolute top-0 right-0 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-          <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
-
-          <div class="relative z-10 space-y-4 max-w-2xl mx-auto">
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Need Supplies For Your Operation?</h2>
-            <p class="text-gray-400 text-sm leading-relaxed">Our team is ready to help you source the right products at the right price. Get in touch for a personalized quote and fast delivery.</p>
-
-            <div class="flex flex-wrap gap-3 justify-center pt-4">
-              <a href="contact.html" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 shadow-glow inline-flex items-center gap-3">
-                Request a Quote <i class="fa-solid fa-arrow-right"></i>
-              </a>
-              <a href="products.html" class="px-7 py-3.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm transition-all inline-flex items-center gap-3">
-                <i class="fa-solid fa-th-large"></i> Browse All Products
-              </a>
-            </div>
+          <div class="flex flex-wrap gap-gutter-sm justify-center pt-gutter-sm">
+            <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm bg-terracotta-accent text-on-terracotta-accent px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Request a Quote</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="products.html" class="inline-flex items-center justify-center gap-gutter-sm bg-charcoal-muted/90 border border-on-charcoal-muted/20 text-on-charcoal px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-charcoal-muted">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+              <span data-design-text-token="label-lg">Browse All Products</span>
+            </a>
           </div>
         </div>
       </div>
     </div>
+  </section>
 
-  </div>
-</section>
+</main>
 
 <!-- ================= FOOTER ================= -->
-<footer class="bg-brand-dark text-gray-400 py-16 border-t border-white/5 text-xs">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-12 gap-10">
-
-      <div class="md:col-span-4 space-y-4">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-16 w-auto" />
-        <p class="text-gray-400 leading-relaxed">
-          Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.
-        </p>
-        <div class="flex gap-3 text-base">
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
+<footer class="bg-charcoal text-on-charcoal-muted py-section border-t border-charcoal-muted" role="contentinfo">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+    <div class="md:col-span-4 flex flex-col gap-gutter-md">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-16 w-auto object-contain shrink-0" loading="lazy" />
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted text-pretty">
+        Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.
+      </p>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">EST. 2011 · KAHAMA, TANZANIA</span>
+      <div class="flex gap-gutter-sm">
+        <a href="https://facebook.com/kilimanjarogroup" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="Facebook"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">public</span></a>
+        <a href="https://x.com/kilimanjarogroup" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="X Twitter"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">alternate_email</span></a>
+        <a href="https://linkedin.com/company/kilimanjaro-group" class="w-9 h-9 rounded-sm bg-charcoal-muted border border-charcoal-muted hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors text-on-charcoal-muted" aria-label="LinkedIn"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">work</span></a>
       </div>
-
-      <div class="md:col-span-2">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Branches</h4>
-        <ul class="space-y-2">
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Geita</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Mwanza</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Musoma (MMG)</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Dar es Salaam</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Tanga · Dodoma · Nzega</a></li>
-        </ul>
-      </div>
-
-      <div class="md:col-span-2">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Quick Links</h4>
-        <ul class="space-y-2">
-          <li><a href="index.html" class="hover:text-brand-lime transition-colors">Home</a></li>
-          <li><a href="products.html" class="hover:text-brand-lime transition-colors">Products</a></li>
-          <li><a href="chemicals.html" class="hover:text-brand-lime transition-colors">Chemicals</a></li>
-          <li><a href="logistics.html" class="hover:text-brand-lime transition-colors">Logistics</a></li>
-          <li><a href="supplies.html" class="hover:text-brand-lime transition-colors">Supplies</a></li>
-        </ul>
-      </div>
-
-      <div class="md:col-span-4">
-        <h4 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Stay Connected</h4>
-        <p class="mb-4">Get updates on our solutions and news.</p>
-        <form class="flex gap-2 bg-white/5 border border-white/10 rounded-full p-1" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-          <input type="email" placeholder="Your email" required class="flex-1 bg-transparent px-4 py-2 text-xs text-white outline-none" />
-          <button type="submit" class="px-5 py-2 rounded-full bg-brand-lime text-brand-dark font-extrabold text-xs hover:bg-brand-limeHover transition-colors">Join</button>
-        </form>
-        <p class="mt-4 text-xs"><i class="fa-solid fa-phone text-brand-lime"></i> +255 679 746 702 · +27 76 896 8767</p>
-      </div>
-
     </div>
 
-    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-      <span>© 2026 Kilimanjaro Group. All rights reserved.</span>
-      <span class="flex gap-4">
-        <a href="privacy.html" class="hover:text-brand-lime transition-colors">Privacy</a>
-        <a href="terms.html" class="hover:text-brand-lime transition-colors">Terms</a>
-        
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hover:text-brand-lime transition-colors">Staff Login</a>
-      </span>
+    <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Branches</span>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Geita</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mwanza</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Musoma (MMG)</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Dar es Salaam</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Tanga · Dodoma · Nzega</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Quick Links</span>
+      <a href="index.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Home</a>
+      <a href="products.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Products</a>
+      <a href="chemicals.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mining Chemicals</a>
+      <a href="supplies.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Equipment &amp; Supplies</a>
+      <a href="logistics.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Logistics &amp; Transport</a>
+      <a href="contact.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Contact</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Contact</span>
+      <a href="tel:+255679746702" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+255 679 746 702</a>
+      <a href="tel:+27768968767" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+27 76 896 8767</a>
+      <a href="mailto:info@kilimanjaroexplosives.co.tz" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">info@kilimanjaroexplosives.co.tz</a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Staff Login</a>
+      <a href="https://bufqcwcicvwknpyrofhc.supabase.co/storage/v1/object/public/documents/company%20profile/kilimanjaro%20CPv2.pdf-compressed.pdf" download="Kilimanjaro-Group-Company-Profile.pdf" target="_blank" rel="noopener" class="font-body text-body-sm text-light-primary hover:underline">Download Company Profile</a>
+    </div>
+  </div>
+
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin mt-gutter-xl pt-gutter-md border-t border-charcoal-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">© 2026 Kilimanjaro Group. All rights reserved.</span>
+    <div class="flex items-center gap-gutter-md">
+      <a href="privacy.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy</a>
+      <a href="terms.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms</a>
     </div>
   </div>
 </footer>
 
-<!-- ================= FLOATING ACTION BUTTON (CALL / WHATSAPP) ================= -->
+<!-- ================= FAB ================= -->
 <div id="fab-container" class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
-
-  <!-- Action buttons (hidden by default) -->
   <div id="fab-actions" class="flex flex-col items-end gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
-
-    <!-- WhatsApp -->
-    <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group%2C%20I%27d%20like%20to%20inquire%20about%20your%20general%20supplies."
-       target="_blank" rel="noopener"
-       class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">
-        WhatsApp Us
-      </span>
+    <a href="https://wa.me/255677800002?text=Hello%20Kilimanjaro%20Group%2C%20I%27d%20like%20to%20inquire%20about%20your%20general%20supplies." target="_blank" rel="noopener" class="group flex items-center gap-3">
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">WhatsApp Us</span>
       <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
       </span>
     </a>
-
-    <!-- Call -->
     <a href="tel:+255677800002" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">
-        Call Us
-      </span>
-      <span class="w-12 h-12 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-solid fa-phone text-lg"></i>
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">Call Us</span>
+      <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call</span>
       </span>
     </a>
-
   </div>
-
-  <!-- Main FAB toggle -->
-  <button id="fab-toggle"
-          aria-label="Contact options"
-          aria-expanded="false"
-          class="w-14 h-14 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-glow hover:scale-110 transition-transform relative">
-    <i id="fab-icon" class="fa-solid fa-headset text-xl transition-transform duration-300"></i>
+  <button id="fab-toggle" aria-label="Contact options" aria-expanded="false"
+          class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative">
+    <span id="fab-icon" class="material-symbols-outlined text-[26px] transition-transform duration-300" aria-hidden="true">headset_mic</span>
   </button>
 </div>
 
@@ -968,19 +953,21 @@ tailwind.config = {
 <script>
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ---------- Mobile Menu ---------- */
+  /* Mobile Menu */
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-  mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  mobileMenuBtn?.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    mobileMenuBtn.setAttribute('aria-expanded', mobileMenu.classList.contains('hidden') ? 'false' : 'true');
+  });
 
-  /* ---------- Floating Action Button (Call / WhatsApp) ---------- */
+  /* FAB */
   const fabToggle = document.getElementById('fab-toggle');
   const fabActions = document.getElementById('fab-actions');
   const fabIcon = document.getElementById('fab-icon');
   const fabContainer = document.getElementById('fab-container');
   let fabOpen = false;
-
   function setFab(open) {
     fabOpen = open;
     fabToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
@@ -994,129 +981,115 @@ document.addEventListener('DOMContentLoaded', () => {
       fabIcon.classList.remove('rotate-45');
     }
   }
+  fabToggle?.addEventListener('click', (e) => { e.stopPropagation(); setFab(!fabOpen); });
+  document.addEventListener('click', (e) => { if (fabOpen && !fabContainer.contains(e.target)) setFab(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && fabOpen) setFab(false); });
 
-  fabToggle.addEventListener('click', (e) => {
-    e.stopPropagation();
-    setFab(!fabOpen);
-  });
+  /* Search + Filter */
+  const searchInput = document.getElementById('searchInput');
+  const clearBtn = document.getElementById('clearSearch');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const products = document.querySelectorAll('.supply-card');
+  const noResults = document.getElementById('noResults');
+  const resultsCount = document.getElementById('resultsCount');
+  const totalProducts = products.length;
 
-  document.addEventListener('click', (e) => {
-    if (fabOpen && !fabContainer.contains(e.target)) {
-      setFab(false);
+  let activeFilter = 'all';
+  let searchTerm = '';
+
+  const activeClasses = ['bg-light-primary','text-light-on-primary'];
+  const inactiveClasses = ['bg-light-surface-container-lowest','border','border-light-outline-variant','text-light-on-surface-variant'];
+
+  function setFilterActive(btn, isActive) {
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    if (isActive) {
+      btn.classList.remove(...inactiveClasses);
+      btn.classList.add(...activeClasses);
+    } else {
+      btn.classList.remove(...activeClasses);
+      btn.classList.add(...inactiveClasses);
     }
-  });
+  }
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && fabOpen) setFab(false);
-  });
+  function applyFilters() {
+    let visibleCount = 0;
+    const term = searchTerm.toLowerCase().trim();
 
-  /* ---------- Search + Filter ---------- */
-  (function() {
-    const searchInput = document.getElementById('searchInput');
-    const clearBtn = document.getElementById('clearSearch');
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const products = document.querySelectorAll('.supply-card');
-    const noResults = document.getElementById('noResults');
-    const resultsCount = document.getElementById('resultsCount');
-    const totalProducts = products.length;
+    products.forEach(product => {
+      const category = product.getAttribute('data-category');
+      const searchData = product.getAttribute('data-search') || '';
+      const title = product.querySelector('h3').textContent.toLowerCase();
+      const description = product.querySelector('p').textContent.toLowerCase();
+      const categoryLabel = product.querySelector('.supply-category').textContent.toLowerCase();
+      const features = Array.from(product.querySelectorAll('.supply-features span'))
+        .map(s => s.textContent.toLowerCase()).join(' ');
 
-    let activeFilter = 'all';
-    let searchTerm = '';
+      const searchableText = (searchData + ' ' + title + ' ' + description + ' ' + categoryLabel + ' ' + features).toLowerCase();
 
-    const activeClasses = ['bg-brand-dark','text-brand-lime','shadow-md'];
-    const inactiveClasses = ['bg-slate-100','border','border-slate-200','text-slate-600'];
+      const matchesCategory = activeFilter === 'all' || category === activeFilter;
+      const matchesSearch = term === '' || searchableText.includes(term);
 
-    function setFilterActive(btn, isActive) {
-      if (isActive) {
-        btn.classList.remove(...inactiveClasses);
-        btn.classList.add(...activeClasses);
+      if (matchesCategory && matchesSearch) {
+        product.classList.remove('hidden');
+        visibleCount++;
       } else {
-        btn.classList.remove(...activeClasses);
-        btn.classList.add(...inactiveClasses);
+        product.classList.add('hidden');
       }
-    }
-
-    function applyFilters() {
-      let visibleCount = 0;
-      const term = searchTerm.toLowerCase().trim();
-
-      products.forEach(product => {
-        const category = product.getAttribute('data-category');
-        const searchData = product.getAttribute('data-search') || '';
-        const title = product.querySelector('h3').textContent.toLowerCase();
-        const description = product.querySelector('p').textContent.toLowerCase();
-        const categoryLabel = product.querySelector('.supply-category').textContent.toLowerCase();
-        const features = Array.from(product.querySelectorAll('.supply-features span'))
-          .map(s => s.textContent.toLowerCase()).join(' ');
-
-        const searchableText = (searchData + ' ' + title + ' ' + description + ' ' + categoryLabel + ' ' + features).toLowerCase();
-
-        const matchesCategory = activeFilter === 'all' || category === activeFilter;
-        const matchesSearch = term === '' || searchableText.includes(term);
-
-        if (matchesCategory && matchesSearch) {
-          product.classList.remove('hidden');
-          visibleCount++;
-        } else {
-          product.classList.add('hidden');
-        }
-      });
-
-      if (visibleCount === 0) {
-        noResults.classList.remove('hidden');
-        resultsCount.innerHTML = 'Showing <strong class="text-brand-dark font-extrabold">0</strong> of ' + totalProducts + ' products';
-      } else {
-        noResults.classList.add('hidden');
-        resultsCount.innerHTML = 'Showing <strong class="text-brand-dark font-extrabold">' + visibleCount + '</strong> of ' + totalProducts + ' products';
-      }
-
-      if (searchTerm.length > 0) {
-        clearBtn.classList.remove('hidden');
-        clearBtn.classList.add('flex');
-      } else {
-        clearBtn.classList.add('hidden');
-        clearBtn.classList.remove('flex');
-      }
-    }
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', function() {
-        filterBtns.forEach(b => setFilterActive(b, false));
-        setFilterActive(this, true);
-        activeFilter = this.getAttribute('data-filter');
-        applyFilters();
-      });
     });
 
-    let searchTimeout;
-    searchInput.addEventListener('input', function() {
-      clearTimeout(searchTimeout);
-      searchTimeout = setTimeout(() => {
-        searchTerm = this.value;
-        applyFilters();
-      }, 200);
-    });
+    if (visibleCount === 0) {
+      noResults.classList.remove('hidden');
+      resultsCount.innerHTML = 'Showing <strong class="text-light-primary">0</strong> of ' + totalProducts + ' products';
+    } else {
+      noResults.classList.add('hidden');
+      resultsCount.innerHTML = 'Showing <strong class="text-light-primary">' + visibleCount + '</strong> of ' + totalProducts + ' products';
+    }
 
-    clearBtn.addEventListener('click', function() {
-      searchInput.value = '';
-      searchTerm = '';
+    if (searchTerm.length > 0) {
+      clearBtn.classList.remove('hidden');
+      clearBtn.classList.add('flex');
+    } else {
+      clearBtn.classList.add('hidden');
+      clearBtn.classList.remove('flex');
+    }
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+      filterBtns.forEach(b => setFilterActive(b, false));
+      setFilterActive(this, true);
+      activeFilter = this.getAttribute('data-filter');
       applyFilters();
-      searchInput.focus();
     });
+  });
 
-    document.addEventListener('keydown', function(e) {
-      if (e.key === '/' && document.activeElement !== searchInput) {
-        e.preventDefault();
-        searchInput.focus();
-      }
-      if (e.key === 'Escape' && document.activeElement === searchInput) {
-        searchInput.blur();
-      }
-    });
+  let searchTimeout;
+  searchInput?.addEventListener('input', function() {
+    clearTimeout(searchTimeout);
+    searchTimeout = setTimeout(() => {
+      searchTerm = this.value;
+      applyFilters();
+    }, 200);
+  });
 
+  clearBtn?.addEventListener('click', function() {
+    searchInput.value = '';
+    searchTerm = '';
     applyFilters();
-  })();
+    searchInput.focus();
+  });
 
+  document.addEventListener('keydown', function(e) {
+    if (e.key === '/' && document.activeElement !== searchInput && !e.ctrlKey && !e.metaKey) {
+      e.preventDefault();
+      searchInput?.focus();
+    }
+    if (e.key === 'Escape' && document.activeElement === searchInput) {
+      searchInput?.blur();
+    }
+  });
+
+  applyFilters();
 });
 </script>
 

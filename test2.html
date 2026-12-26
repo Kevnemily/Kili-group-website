@@ -1,0 +1,1904 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kilimanjaro Group Limited — Integrated Mining &amp; Industrial Supply</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'charcoal': '#2B3036',
+        'on-charcoal': '#F7F4EF',
+        'charcoal-muted': '#42474E',
+        'on-charcoal-muted': '#E6E0D6',
+        'terracotta-accent': '#9E3B24',
+        'on-terracotta-accent': '#FFFFFF',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#2B3036',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E0D6',
+        'light-on-secondary-container': '#2B3036',
+        'light-tertiary': '#004B5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DDF4FF',
+        'light-on-tertiary-container': '#003543',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#1C1B19',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#E6E0D6',
+        'light-surface-bright': '#FAF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1ECE4',
+        'light-surface-container': '#E9E3D9',
+        'light-surface-container-high': '#E0D9CE',
+        'light-surface-container-highest': '#D6CEC2',
+        'light-on-surface': '#1C1B19',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#524E48',
+        'light-outline': '#7D776E',
+        'light-outline-variant': '#D2CBC0',
+        'light-inverse-surface': '#2B3036',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#FFB4A3',
+        'dark-primary': '#FFB4A3',
+        'dark-on-primary': '#621000',
+        'dark-primary-container': '#9E3B24',
+        'dark-on-primary-container': '#FFC7BA',
+        'dark-secondary': '#C2C7CE',
+        'dark-on-secondary': '#2C3137',
+        'dark-secondary-container': '#42474E',
+        'dark-on-secondary-container': '#E6E0D6',
+        'dark-tertiary': '#88D1EC',
+        'dark-on-tertiary': '#003543',
+        'dark-tertiary-container': '#00647C',
+        'dark-on-tertiary-container': '#96DEFA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1B1E',
+        'dark-on-background': '#F1ECE4',
+        'dark-surface': '#1A1B1E',
+        'dark-surface-dim': '#141518',
+        'dark-surface-bright': '#2B3036',
+        'dark-surface-container-lowest': '#121316',
+        'dark-surface-container-low': '#222428',
+        'dark-surface-container': '#2B3036',
+        'dark-surface-container-high': '#353B42',
+        'dark-surface-container-highest': '#42474E',
+        'dark-on-surface': '#F1ECE4',
+        'dark-surface-variant': '#353B42',
+        'dark-on-surface-variant': '#C2C7CE',
+        'dark-outline': '#8C9198',
+        'dark-outline-variant': '#42474E',
+        'dark-inverse-surface': '#F7F4EF',
+        'dark-inverse-on-surface': '#1C1B19',
+        'dark-inverse-primary': '#7E240F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Corporate Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+            <rect width="32" height="32" rx="2" fill="#2B3036"></rect>
+            <path d="M5 24L13.5 9L18.5 17.5L22 12L27 24H5Z" fill="#F7F4EF"></path>
+            <path d="M13.5 9L16 13.5L13.5 16L10.5 14L13.5 9Z" fill="#9E3B24"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-tight">Kilimanjaro Group</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:block font-mono text-mono-sm text-light-on-surface-variant">EST. 2009 · DAR ES SALAAM</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Divisions</span>
+          </a>
+          <a href="#products" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Leadership</span>
+          </a>
+          <a href="#blog" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Insights</span>
+          </a>
+          <a href="#faqs" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">FAQs</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button type="button" data-open-profile class="hidden sm:inline-flex items-center justify-center gap-gutter-xs bg-transparent text-light-on-surface border border-light-outline px-gutter-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg">Company Profile</span>
+          </button>
+          <a href="#tender-desk" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg"><span class="hidden sm:inline">Request </span>Tender Brief</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Bleed Rotating Hero -->
+      <section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
+        <div class="absolute inset-0 z-0" aria-hidden="true">
+          <img id="hero-slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA7zw7Ph2XZ924H_Dxt4WcT_j5EBg2AQKc7gY2PtWOE-SV16jPegEMHmt9izjEwQmE1fV4nov7RWaty3uUYz2ayx0TqqmD0-gFluJFAK97Mw8r0qhGwh4x-Z6CnmR-ni8MrPCIFuoOCI5ze3Io6cu0lkSd6TCs-NAT_-IhFpvVA_VIAqmu4pnhtDKFKkSpMz0y-M4CHsuAr4sv1wVMs_VTDPC7ygNfzR8KYoQmPvXuxpUiTnNcOIKc" alt="Kilimanjaro Group Limited East African open-pit mining and industrial supply operations" class="w-full h-full object-cover transition-opacity duration-500">
+          <div class="absolute inset-0 bg-charcoal/80"></div>
+        </div>
+
+        <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section lg:py-section-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-lg max-w-3xl">
+            <div class="inline-flex items-center gap-gutter-sm self-start bg-charcoal-muted/90 border border-on-charcoal-muted/20 px-3 py-1 rounded-sm">
+              <span class="w-2 h-2 rounded-full bg-terracotta-accent" aria-hidden="true"></span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal uppercase">Integrated Mining Supply Conglomerate · Dar es Salaam</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-charcoal text-balance">
+              Four Industrial Divisions. One Mining Backbone.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-charcoal-muted max-w-prose text-pretty">
+              Kilimanjaro Group Limited consolidates commercial explosives, mineral processing reagents, mine-site MRO procurement, and hazmat corridor haulage into a single accountable partner for East and Central African extraction operations.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#tender-desk" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-terracotta-accent text-on-terracotta-accent px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-charcoal">
+                <span data-design-text-token="label-lg">Request Tender Brief</span>
+              </a>
+              <a href="#divisions" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-charcoal/60 text-on-charcoal border border-on-charcoal-muted/40 px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-charcoal-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-charcoal">
+                <span data-design-text-token="label-lg">Inspect Division Specs</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-4 border-t border-on-charcoal-muted/25 pt-gutter-lg gap-gutter-lg items-end">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-on-charcoal tabular-nums">99.4%</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">On-Time Pit Dispatch</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs sm:border-l border-on-charcoal-muted/25 sm:pl-gutter-md">
+              <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-on-charcoal tabular-nums">4.2M+ m</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Annual Blast-Hole Meters</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs sm:border-l border-on-charcoal-muted/25 sm:pl-gutter-md">
+              <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-on-charcoal tabular-nums">Zero</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Lost-Time Hazmat Incidents</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs sm:border-l border-on-charcoal-muted/25 sm:pl-gutter-md">
+              <span id="hero-slide-caption" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal uppercase">LAKE VICTORIA GOLDFIELDS · OPEN-PIT BENCH</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">ISO 9001 · 14001 · 45001 Certified</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Strategic Partners & OEM Alliances -->
+      <section id="partners" aria-label="Strategic Partners" class="bg-light-surface-container-low border-b border-light-outline-variant py-section lg:py-section-lg">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Strategic Global Technology Partners</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Powered by Dyno Nobel &amp; WST Electronics.
+              </h2>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Authorized East &amp; Central African technical integration</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Partner 1: DYNO NOBEL -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative aspect-[16/9] bg-charcoal overflow-hidden border-b border-light-outline-variant">
+                  <img id="dyno-slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBjC7skA1ttR6WHGTZBq0PGMOXUnFskYBVaza5Xw9oAlfbMkW9ps_AAK6ord76YxhitmrdAgDBFRkKUTuO35c_tBaIevnHjjEiwuaXtFFwIIpS7MFHE-D-DeRI1kfttwr0QNTJXoIYJfAdVxGL9LQeUUlkUQbOv_HICftpyPAxYo7TKV62I_mogSpXXfvTAN2lij1tidTeSFF-tMnX8cukdfwZU_fl7t8rUg6grb_et_vbYXtLJ0LTYXg" alt="Dyno Nobel bulk emulsion and open-pit blasting technology in East Africa" class="w-full h-full object-cover">
+                  <div class="absolute inset-x-0 bottom-0 bg-charcoal/85 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                    <span id="dyno-slide-caption" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal">01 / 02 · BULK EMULSION &amp; MMU BENCH DELIVERY</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-partner-prev="dyno" aria-label="Previous Dyno Nobel image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">←</button>
+                      <button type="button" data-partner-next="dyno" aria-label="Next Dyno Nobel image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">→</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-md">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Commercial Explosives Partner</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SINCE 2018</span>
+                  </div>
+                  <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Dyno Nobel</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Through our strategic alliance with Dyno Nobel, Kilimanjaro Explosives deploys high-energy bulk emulsion matrices, Mobile Manufacturing Units (MMUs), and precision blast-modeling engineering across Tanzania&#39;s gold and base-metal pits—delivering consistent fragmentation while minimizing ground vibration.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">BULK EMULSION · INITIATION</span>
+                <a href="https://www.dynonobel.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-2 rounded-sm font-label text-label-md hover:bg-light-primary-container transition-colors">
+                  <span data-design-text-token="label-md">Visit Dyno Nobel</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Partner 2: WST ELECTRONICS -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative aspect-[16/9] bg-charcoal overflow-hidden border-b border-light-outline-variant">
+                  <img id="wst-slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCpDqtEvHbBsoKpg9PIUvZYniL1uukUJBW39Uv94__sReTgFPjiQj8tJghKYTV48Be5LmiVCQRXLxuMwBteTEX2tLe5xpfpGBVK7qK96ksdGIR8QEz3e66tUv2L_sjWLrjC3CpG13-xVV8faTO52olLxgtqj3g2-iawaEFVzMiHUbgxZfmezd0jByvvRTpH7cd1mm9nqUSQGmvvpLsryaDKeur-R-ISX0uXs_YCHkhXG5IwA3UFOAor" alt="WST Electronics digital electronic delay detonators and blasting control hardware" class="w-full h-full object-cover">
+                  <div class="absolute inset-x-0 bottom-0 bg-charcoal/85 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+                    <span id="wst-slide-caption" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal">01 / 02 · DIGITAL ELECTRONIC DELAY DETONATORS</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-partner-prev="wst" aria-label="Previous WST Electronics image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">←</button>
+                      <button type="button" data-partner-next="wst" aria-label="Next WST Electronics image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">→</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-md">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Electronic Initiation Partner</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">1 MS PRECISION</span>
+                  </div>
+                  <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">WST Electronics</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    WST Electronics supplies Kilimanjaro Group with programmable digital electronic delay detonators, bi-directional bench loggers, and encrypted firing consoles. Every blast-hole is verified in real time prior to initiation, protecting pit walls and adjacent infrastructure.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">DIGITAL BLASTING · TELEMETRY</span>
+                <a href="https://www.wst.com.cn/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-2 rounded-sm font-label text-label-md hover:bg-light-primary-container transition-colors">
+                  <span data-design-text-token="label-md">Visit WST Electronics</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-gutter-md items-stretch">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="10" stroke="#2B3036" stroke-width="2"></circle>
+                <path d="M14 4V24M4 14H24" stroke="#9E3B24" stroke-width="2"></path>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">DYNO NOBEL</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <polygon points="14,3 25,22 3,22" stroke="#2B3036" stroke-width="2" fill="none"></polygon>
+                <circle cx="14" cy="16" r="3" fill="#9E3B24"></circle>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">WST ELEC</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect x="4" y="6" width="20" height="16" stroke="#2B3036" stroke-width="2"></rect>
+                <path d="M4 14H24" stroke="#9E3B24" stroke-width="2"></path>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">SANDVIK</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M5 20L14 6L23 20H5Z" fill="#2B3036"></path>
+                <rect x="10" y="15" width="8" height="5" fill="#F7F4EF"></rect>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">CAT MINING</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect x="5" y="5" width="18" height="18" rx="2" stroke="#2B3036" stroke-width="2"></rect>
+                <path d="M9 14L13 18L19 10" stroke="#9E3B24" stroke-width="2"></path>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">SGS ASSAYS</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M4 18C8 14 20 14 24 18" stroke="#2B3036" stroke-width="2"></path>
+                <path d="M14 6V16M9 10H19" stroke="#9E3B24" stroke-width="2"></path>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">TPA PORTS</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="10" cy="14" r="5" stroke="#2B3036" stroke-width="2"></circle>
+                <circle cx="18" cy="14" r="5" stroke="#9E3B24" stroke-width="2"></circle>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">METSO</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col items-center justify-center gap-gutter-xs">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M6 8H22V13H11V16H20V20H6V8Z" fill="#2B3036"></path>
+              </svg>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">EPIROC</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Operating Subsidiaries Interactive Dossier -->
+      <section id="divisions" class="py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">01 / Operating Subsidiaries</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Four specialized companies under unified governance.
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Select any division below to inspect technical capacities, hazmat certifications, and site deployment standards.
+              </p>
+            </div>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+            <div role="tablist" aria-label="Operating divisions" class="flex flex-wrap border-b border-light-outline-variant gap-gutter-lg lg:gap-gutter-xl">
+              <button role="tab" id="tab-explosives" aria-selected="true" aria-controls="panel-explosives" tabindex="0" data-division-tab="explosives" class="pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Kilimanjaro Explosives</span>
+              </button>
+              <button role="tab" id="tab-chemicals" aria-selected="false" aria-controls="panel-chemicals" tabindex="-1" data-division-tab="chemicals" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Kilimanjaro Chemicals</span>
+              </button>
+              <button role="tab" id="tab-supply" aria-selected="false" aria-controls="panel-supply" tabindex="-1" data-division-tab="supply" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Kilimanjaro General Supply</span>
+              </button>
+              <button role="tab" id="tab-oltrek" aria-selected="false" aria-controls="panel-oltrek" tabindex="-1" data-division-tab="oltrek" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Oltrek Logistics</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Kilimanjaro Explosives -->
+            <div role="tabpanel" id="panel-explosives" aria-labelledby="tab-explosives" tabindex="0" data-division-panel="explosives" class="pt-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+                  <div class="aspect-[16/9] bg-light-surface-container border border-light-outline-variant rounded-sm overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdXwfCxbMmQkx5mS69lZovu-flvdj5qW2Mn99MBYMoK33MDOdC2nnuZon48rlSKA91h5X7pA3VolmNc2kRBIC-jHrlrOWdPLVAAhK7UBoieHcTQg4F_uwLyi1BKPr6t_3wA_0nAp8hGxkdBFhuqwQadrWsZeEzFl0vNKe_0dqQX7Eay9qDGEx56hE0yF6dVpJXrwXeEUFgrJIwpqC0hxtm9UvMaTJr0iVjRzmSYejlIdnCjDmML5KL" alt="Kilimanjaro Explosives mobile emulsion unit on open-pit bench" class="w-full h-full object-cover">
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 border border-light-outline-variant bg-light-surface-container-lowest rounded-sm">
+                    <div class="p-gutter-md border-b sm:border-b-0 border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">UN CLASS</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">1.1D / 5.1</span>
+                    </div>
+                    <div class="p-gutter-md border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MMU FLEET</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">18 Active Units</span>
+                    </div>
+                    <div class="p-gutter-md border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CAPACITY</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">64,000 MT/yr</span>
+                    </div>
+                    <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">VOD RANGE</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">4,800–5,600 m/s</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIVISION 01 · DRILL &amp; BLAST</span>
+                    <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Kilimanjaro Explosives</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      On-bench bulk emulsion manufacturing, packaged water-gel explosives, and programmable electronic initiation systems engineered to optimize ore fragmentation and reduce downstream crusher energy.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-col border-t border-light-outline-variant">
+                    <details class="group border-b border-light-outline-variant py-gutter-md" open>
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Bulk Emulsion &amp; ANFO Systems</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        Variable-density sensitized matrix formulated for wet-hole and dry-hole open-pit benches, pumped directly via calibrated Mobile Manufacturing Units.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Electronic Initiation &amp; Vibration Control</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        Millisecond-accurate electronic detonators with seismograph blast auditing for perimeter wall stability near active pit ramps.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Licensed Magazine Management</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        24/7 biometric magazine custody, Mining Commission compliance logging, and zero-discrepancy chain-of-custody reporting.
+                      </p>
+                    </details>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <button type="button" data-select-division="Kilimanjaro Explosives" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Include Explosives in Tender Brief</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                    <a href="../kilimanjaro-explosives/KilimanjaroExplosives.html" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">View Full Explosives Page</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Kilimanjaro Chemicals -->
+            <div role="tabpanel" id="panel-chemicals" aria-labelledby="tab-chemicals" tabindex="0" data-division-panel="chemicals" hidden class="pt-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+                  <div class="aspect-[16/9] bg-light-surface-container border border-light-outline-variant rounded-sm overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ-DvDuu-M3QF9rnVaFQkd3bl6JhVrEPeM7ZEOrPZAdpmyUQ7-EY8iyKlh2KLyWIKW7asbt5qgDi0EdIdTmqcct8xFkwvr3vfhpbWQmHTQq27QOT926pnmoAIHXVvECFCtkmfIAbiLGVm8jY_djH4d9sB4zAHHkma5GHIs4l8N30BKXvPX45P1qHmEkzgk8qQoxeNcEspTk-i9k8gf16YejHB3p9fUr392yAerdkXgPz9rp99fQqM" alt="Kilimanjaro Chemicals mineral processing reagent storage facility" class="w-full h-full object-cover">
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 border border-light-outline-variant bg-light-surface-container-lowest rounded-sm">
+                    <div class="p-gutter-md border-b sm:border-b-0 border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">PURITY SPEC</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">98.5% NaCN</span>
+                    </div>
+                    <div class="p-gutter-md border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">THROUGHPUT</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">48,000 MT/yr</span>
+                    </div>
+                    <div class="p-gutter-md border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GOVERNANCE</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ICMI Certified</span>
+                    </div>
+                    <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">BUFFER STOCK</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">45 Days</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIVISION 02 · MINERAL PROCESSING</span>
+                    <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Kilimanjaro Chemicals</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Direct-import and bonded-warehouse supply of leaching, flotation, and water-treatment reagents for CIL/CIP gold plants and copper-cobalt concentrators.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-col border-t border-light-outline-variant">
+                    <details class="group border-b border-light-outline-variant py-gutter-md" open>
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Leaching &amp; pH Modifiers</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        High-purity sodium cyanide briquettes, caustic soda pearls/liquid, hydrated lime, and hydrochloric acid with batch COA verification.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Flotation &amp; Tailings Flocculants</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        Collectors, frothers, and anionic polyacrylamide flocculants engineered for high-recovery thickener water clarification.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Vendor-Managed Inventory (VMI)</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        45-day strategic buffer reserves in Dar es Salaam and Mwanza bonded depots eliminating plant reagent stockouts.
+                      </p>
+                    </details>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <button type="button" data-select-division="Kilimanjaro Chemicals" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Include Chemicals in Tender Brief</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                    <a href="../kilimanjaro-chemicals/KilimanjaroChemicals.html" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">View Full Chemicals Page</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Kilimanjaro General Supply -->
+            <div role="tabpanel" id="panel-supply" aria-labelledby="tab-supply" tabindex="0" data-division-panel="supply" hidden class="pt-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+                  <div class="aspect-[16/9] bg-light-surface-container border border-light-outline-variant rounded-sm overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBju7ABCjc5wTGGpVGuTEctgJHUjUrVgMswXNGvpSR8Ol36owEa_GSUjuj6hT_O8JDLZdyg1PIFtjJup3FeXe-GeetCFzK4qXlJ0FdX7tq2Rim7wOEhn0UhLJhQGAqZdubBLbrQ859xlhbpJ3uCQ6PFcjRCNFWJhCXNawR1JrDOF4knxT17FBpiA1ZZeiPAjfH6qzIB6pk5m2EXhc19SASAu5L4qA3kHl5cetaZzvee4UdWJCs" alt="Kilimanjaro General Supply heavy MRO and certified mining PPE depot" class="w-full h-full object-cover">
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 border border-light-outline-variant bg-light-surface-container-lowest rounded-sm">
+                    <div class="p-gutter-md border-b sm:border-b-0 border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">ACTIVE SKUS</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">12,400+</span>
+                    </div>
+                    <div class="p-gutter-md border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">PPE STANDARD</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">EN / ANSI</span>
+                    </div>
+                    <div class="p-gutter-md border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">DISPATCH SLA</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">24 Hours</span>
+                    </div>
+                    <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">FILL RATE</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">97.8%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIVISION 03 · SITE SUSTAINMENT</span>
+                    <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Kilimanjaro General Supply</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Consolidated mine-site MRO procurement—delivering certified PPE, hydraulic assemblies, drilling consumables, and camp infrastructure under one master contract.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-col border-t border-light-outline-variant">
+                    <details class="group border-b border-light-outline-variant py-gutter-md" open>
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Certified Mining PPE &amp; Gas Detection</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        Arc-flash workwear, metatarsal safety boots, respiratory cartridges, and calibrated multi-gas monitors for underground and surface crews.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Drilling &amp; Plant MRO Consumables</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        DTH button bits, high-pressure hydraulic hoses, conveyor rollers, and OEM filtration kits stocked for immediate site call-off.
+                      </p>
+                    </details>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <button type="button" data-select-division="Kilimanjaro General Supply" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Include General Supply in Tender Brief</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                    <a href="../kilimanjaro-general-supply/KilimanjaroGeneralSupply.html" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">View Full General Supply Page</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Oltrek Logistics -->
+            <div role="tabpanel" id="panel-oltrek" aria-labelledby="tab-oltrek" tabindex="0" data-division-panel="oltrek" hidden class="pt-gutter-xl">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+                  <div class="aspect-[16/9] bg-light-surface-container border border-light-outline-variant rounded-sm overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_FkThZETFTcoMiE4JWT5as79Brgj3QLmSt7TQuTNWXE61ReUD715rZ6n_muZA-NXbvf6Kb2sudfvJn18-DU_O0BpUUxdvB2gqLITAStAar2fZbXRxYSlnIeS29tKq6ho44iLaTorEFy4nl34i9fusjvlDMcjd3qg5hritOskg2wxQd6JqQ8DJAO70f-GIYFDeOMy8jGqSwQV1iS9FMMsIJ9vAcGf1myHWh3qOGK_KGqZo-A" alt="Oltrek Logistics heavy-duty hazmat haulage convoy along East African highland corridor" class="w-full h-full object-cover">
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 border border-light-outline-variant bg-light-surface-container-lowest rounded-sm">
+                    <div class="p-gutter-md border-b sm:border-b-0 border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">HEAVY FLEET</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">110+ Prime Movers</span>
+                    </div>
+                    <div class="p-gutter-md border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">TELEMETRY</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">24/7 Sat-GPS</span>
+                    </div>
+                    <div class="p-gutter-md border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CORRIDORS</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">6 Countries</span>
+                    </div>
+                    <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">HAZMAT ADR</span>
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Class 1–9</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIVISION 04 · CORRIDOR HAULAGE</span>
+                    <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Oltrek Logistics</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Dedicated hazmat-certified heavy haulage, bonded port clearance, and escorted convoy operations linking Dar es Salaam and Mombasa ports directly to remote mine gates.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-col border-t border-light-outline-variant">
+                    <details class="group border-b border-light-outline-variant py-gutter-md" open>
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Escorted Hazmat &amp; ISO Tank Convoys</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        ADR-equipped prime movers with dual-driver fatigue monitoring, geofenced speed governors, and emergency spill-response escort vehicles.
+                      </p>
+                    </details>
+                    <details class="group border-b border-light-outline-variant py-gutter-md">
+                      <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">Cross-Border Bonded Clearance</span>
+                        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                      </summary>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-sm text-pretty">
+                        Pre-cleared customs transit bonds across Tanzania, DRC, Zambia, Kenya, Uganda, and Rwanda to cut border dwell times below 14 hours.
+                      </p>
+                    </details>
+                  </div>
+
+                  <div class="flex flex-col gap-gutter-sm">
+                    <button type="button" data-select-division="Oltrek Logistics" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Include Oltrek in Tender Brief</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                    <a href="../oltrek-logistics/OltrekLogistics.html" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">View Full Oltrek Logistics Page</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Division Quick-Jump Matrix -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <a href="../kilimanjaro-explosives/KilimanjaroExplosives.html" class="h-full text-left bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">01 · EXPLOSIVES</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kilimanjaro Explosives</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">View Division Page</span>
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <a href="../kilimanjaro-chemicals/KilimanjaroChemicals.html" class="h-full text-left bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">02 · CHEMICALS</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kilimanjaro Chemicals</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">View Division Page</span>
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <a href="../kilimanjaro-general-supply/KilimanjaroGeneralSupply.html" class="h-full text-left bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">03 · SUPPLY</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kilimanjaro General Supply</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">View Division Page</span>
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <a href="../oltrek-logistics/OltrekLogistics.html" class="h-full text-left bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-lowest hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">04 · LOGISTICS</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Oltrek Logistics</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">View Division Page</span>
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Pit-to-Port Integration Stage Selector -->
+      <section id="pit-to-port" class="py-section lg:py-section-lg bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">02 / Pit-to-Port Integration</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+              Consolidate four vendor contracts into one SLA.
+            </h2>
+          </div>
+
+          <!-- COMPONENT: tabs-with-icon -->
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg lg:p-gutter-xl">
+            <div role="tablist" aria-label="Operational stages" class="flex flex-wrap border-b border-light-outline-variant gap-gutter-lg lg:gap-gutter-xl">
+              <button role="tab" id="stage-tab-1" aria-selected="true" aria-controls="stage-panel-1" tabindex="0" data-stage-tab="1" class="inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">precision_manufacturing</span>
+                <span data-design-text-token="label-lg">01 Bench Blasting</span>
+              </button>
+              <button role="tab" id="stage-tab-2" aria-selected="false" aria-controls="stage-panel-2" tabindex="-1" data-stage-tab="2" class="inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">science</span>
+                <span data-design-text-token="label-lg">02 Plant Processing</span>
+              </button>
+              <button role="tab" id="stage-tab-3" aria-selected="false" aria-controls="stage-panel-3" tabindex="-1" data-stage-tab="3" class="inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">construction</span>
+                <span data-design-text-token="label-lg">03 Site MRO</span>
+              </button>
+              <button role="tab" id="stage-tab-4" aria-selected="false" aria-controls="stage-panel-4" tabindex="-1" data-stage-tab="4" class="inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg transition-colors duration-state-change hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_shipping</span>
+                <span data-design-text-token="label-lg">04 Corridor Haulage</span>
+              </button>
+            </div>
+
+            <div role="tabpanel" id="stage-panel-1" aria-labelledby="stage-tab-1" tabindex="0" data-stage-panel="1" class="pt-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">LEAD DIVISION: KILIMANJARO EXPLOSIVES</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Synchronized Blast-Bench Charging</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Precursor ammonium nitrate arrives via Oltrek bonded tankers directly into site silos, eliminating third-party haulage delays before drill patterns are charged.
+                </p>
+              </div>
+              <div class="border-l border-light-outline-variant pl-gutter-lg flex flex-col justify-center gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">FRAGMENTATION TARGET</span>
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface tabular-nums">P80 ≤ 180 mm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Verified by post-blast optical sieve</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="stage-panel-2" aria-labelledby="stage-tab-2" tabindex="0" data-stage-panel="2" hidden class="pt-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">LEAD DIVISION: KILIMANJARO CHEMICALS</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Uninterrupted CIL/CIP Reagent Dosing</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Dedicated 45-day bonded reagent reserves ensure leaching circuits and flotation cells operate at target recovery without port-congestion interruptions.
+                </p>
+              </div>
+              <div class="border-l border-light-outline-variant pl-gutter-lg flex flex-col justify-center gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">REAGENT AVAILABILITY</span>
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface tabular-nums">99.8% Uptime</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Automated VMI telemetry triggers</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="stage-panel-3" aria-labelledby="stage-tab-3" tabindex="0" data-stage-panel="3" hidden class="pt-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">LEAD DIVISION: KILIMANJARO GENERAL SUPPLY</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Zero-Stockout PPE &amp; MRO Replenishment</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Consolidates thousands of maintenance SKUs and certified PPE into scheduled weekly milk-runs, cutting procurement PO overhead by up to 40%.
+                </p>
+              </div>
+              <div class="border-l border-light-outline-variant pl-gutter-lg flex flex-col justify-center gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">EMERGENCY DISPATCH</span>
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface tabular-nums">&lt; 24 Hours</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">From regional Mwanza &amp; Dar hubs</span>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="stage-panel-4" aria-labelledby="stage-tab-4" tabindex="0" data-stage-panel="4" hidden class="pt-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">LEAD DIVISION: OLTREK LOGISTICS</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Single-Custody Port-to-Mine Transport</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Every ton of explosives, reagents, and MRO cargo moves under Oltrek’s own ADR-certified fleet with live satellite GPS shared with your site security desk.
+                </p>
+              </div>
+              <div class="border-l border-light-outline-variant pl-gutter-lg flex flex-col justify-center gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">BORDER DWELL TIME</span>
+                <span data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface tabular-nums">&lt; 14 Hours</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pre-cleared EAC &amp; SADC transit</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- High-Contrast HSE & Compliance Ledger Band -->
+      <section id="compliance" class="bg-charcoal text-on-charcoal py-section lg:py-section-lg border-b border-charcoal-muted">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted uppercase">03 / HSE &amp; Regulatory Governance</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-charcoal text-balance">
+              Zero-Compromise Compliance Ledger.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal-muted text-pretty">
+              Every Kilimanjaro Group subsidiary is audited annually against international mining safety, environmental, and hazardous-materials transport protocols.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 border border-charcoal-muted rounded-sm">
+            <div class="p-gutter-lg border-b sm:border-r border-charcoal-muted flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">ISO 45001:2018</span>
+                <span class="material-symbols-outlined text-[18px] text-on-charcoal" aria-hidden="true">verified</span>
+              </div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-charcoal">Occupational Health &amp; Safety</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Full-group certification covering bench blasting and hazmat fleet crews.</p>
+            </div>
+
+            <div class="p-gutter-lg border-b border-charcoal-muted flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">ICMI CYANIDE CODE</span>
+                <span class="material-symbols-outlined text-[18px] text-on-charcoal" aria-hidden="true">verified</span>
+              </div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-charcoal">Supply &amp; Transport Signatory</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Strict chain-of-custody from port discharge to mine-site reagent tanks.</p>
+            </div>
+
+            <div class="p-gutter-lg border-b sm:border-b-0 sm:border-r border-charcoal-muted flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">ISO 9001 &amp; 14001</span>
+                <span class="material-symbols-outlined text-[18px] text-on-charcoal" aria-hidden="true">verified</span>
+              </div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-charcoal">Quality &amp; Environmental Systems</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Batch-traceable reagent assays and spill-containment fleet standards.</p>
+            </div>
+
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">UN ADR CLASS 1–9</span>
+                <span class="material-symbols-outlined text-[18px] text-on-charcoal" aria-hidden="true">verified</span>
+              </div>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-charcoal">Cross-Border Hazmat Licensing</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Escorted transit permits across Tanzania, DRC, Zambia, and Kenya.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Products & Industrial Catalog -->
+      <section id="products" class="py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">04 / Products &amp; Technical Catalog</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Specification-grade mining consumables and fleet services.
+              </h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="../products-catalog/ProductsCatalog.html" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">View All Products →</span>
+              </a>
+              <button type="button" data-open-profile class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                <span data-design-text-token="label-lg">2026 Profile</span>
+              </button>
+            </div>
+          </div>
+
+          <div role="tablist" aria-label="Product categories" class="flex flex-wrap border-b border-light-outline-variant gap-gutter-lg">
+            <button type="button" role="tab" aria-selected="true" data-product-filter="all" class="pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">All Catalog (8)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-product-filter="explosives" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Explosives</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-product-filter="chemicals" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Chemicals</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-product-filter="supply" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">General Supply</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-product-filter="logistics" class="pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg hover:text-light-on-surface">
+              <span data-design-text-token="label-lg">Logistics</span>
+            </button>
+          </div>
+
+          <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <article data-product-cat="explosives" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY7FNvHhTfkSB4fmsuzzg_Vl2Nv_zfCXEeYAk7rdKKPLrxEtd1EcLVRtwa7nrE0krAlmRO1gfv89c9ec77dYYYHVhGks9AefgGp9Fz-ZKQb1SFrrxNtDFelSjiLm_AQOAkUuiXCS67uMr02aAq_AZWsYoyNhFYeAdn2vpcoXaZwH8IClItCcp_6D8UvmEix6pkuRyDhs9QMsaGCdElRkyeK6-_nSjclU47qKBfyIUgNnqH4x52Ikh6" alt="KiliBlast Bulk Emulsion Matrix" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KEX-101 · UN 0241</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">KiliBlast Bulk Emulsion</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Water-resistant 1.15 g/cm³ matrix for open-pit wet benches.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KEX-101" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro Explosives" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="explosives" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8xRUcKsmBgFxXv5kYWkW9cWoQH7ujUomiFtFZaw8VW37B_e5_efOLM4hXSe-OLE4MFHWsRbKHMjJMUOhCHnN5vSxdFEPugS8jzaD_BCnM8KgqRgnvHDXxTYsG8wfbkpLVXfBe_4Q3rFLOxhlds3QRDCCvF5PaicsvFvjUJsIptvUlcNrmZuGNNv3o8LDeRLkwfy_64QmOZwD6mG7Dj_VABOva9LVyjNCv0dRYr4PlZL_zeRHz571S9g" alt="Electronic Detonator Array" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KEX-204 · UN 0030</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Electronic Detonator Array</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 ms programmable delay timing with bi-directional diagnostics.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KEX-204" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro Explosives" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="chemicals" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ8enYm1jwk3ZWAVPYvBo7yBgF-F5g7BnB5WhISPISmhas3r2jW4SE_x_zwkq7Cb2Hjl0XavGYOr3G7BA1pO7C9jTlxLTBoKI_Wr4ft3CFqxtmnbVF8yY73zj9cmSI4JAgJMAwTsDoh5HDyxGAPWKrFRkCVhfeWG71vAYm1mVrvuinoPdWlENiwjSJ_8vmEiJOCoCFfTNqA7StiSaPy1XgfF4pB5PF01jKOx2Un_30FbAF0tJxjg" alt="Sodium Cyanide Briquettes" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KCH-302 · UN 1689</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sodium Cyanide Briquettes</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">98.5% min purity in 1,000 kg IBCs, ICMI Code compliant.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KCH-302" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro Chemicals" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="chemicals" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaGz8txJ8ajWdlbYt4QG79kLEXahSxAoEGipFoTpsOdTEBZcresBDHhi1D7lnbWUswE9W-5889PEmjCq1ayLCt49kBOVN84fWtn_0y0dLKsJYO8XH4gwLwAorw4nVTNjgifFMn7j8fmM7PWiju3bcKF_W7QkBAN2Ph-p89cAN25p7dlTPMZVetnm3j6HmfeAJB4-MPx3g3xFBSRft8xwoKV_aU2_ooGN-2RUEuP4wkVOXrwlF-yA" alt="Caustic Soda and Flocculants" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KCH-410 · UN 1823</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Caustic Soda &amp; Flocculants</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">99% NaOH pearls and high-molecular anionic thickener polymers.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KCH-410" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro Chemicals" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="supply" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG-BUQuS0KPt93Lx-h7B7O6OUTcexqOGUsaffPLAq3xVq23R2xFrsVOLVMTXaxPl6HCIxgSwZbpOaPOTvO-4AgpRcO0Ndti1IV942tyK2Ol6gRjkKg2zd2q_hvZLJot6ESgDUGIrC3Ertjz-aEatlFpP3YIZPLcNbW16wp5LpD3X77Bs8DIMDPUrCiG47efLHFV_ZZKHVqVnpXiOeRFYguHKDHZycL_tghYDF4G4UAw5Un" alt="Underground PPE and Gas Kits" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KGS-501 · EN 20345</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Underground PPE &amp; Gas Kits</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Metatarsal boots, arc-flash coveralls, and 4-gas detectors.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KGS-501" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro General Supply" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="supply" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVvQIabi7dmEMpv7XcZ8OwZ7PihE_WEOAxTZWlYzaLNQNf0StaR6tAk6LfJFTXVVZpLVakMV9r_qF-TcFvwxI7s8ExV4BTSq4ecGpYXs6CMpF4TlB7__hAj6o_nTnOQu_x6GG1DeHkCGlDr3Lrn0NflGDAH8kF7UhCr1GahDb-FKCKWZl-J32x8ht6vRs_UcvFq-ip9xgBUSqle2PxSce3yTq_jO81tuUrIR-jvVu47s2i" alt="DTH Bits and Hydraulic Hose" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KGS-618 · OEM MRO</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">DTH Bits &amp; Hydraulic Hose</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tungsten carbide drill bits, SAE 100R15 hoses, and crusher liners.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=KGS-618" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Kilimanjaro General Supply" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="logistics" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_FkThZETFTcoMiE4JWT5as79Brgj3QLmSt7TQuTNWXE61ReUD715rZ6n_muZA-NXbvf6Kb2sudfvJn18-DU_O0BpUUxdvB2gqLITAStAar2fZbXRxYSlnIeS29tKq6ho44iLaTorEFy4nl34i9fusjvlDMcjd3qg5hritOskg2wxQd6JqQ8DJAO70f-GIYFDeOMy8jGqSwQV1iS9FMMsIJ9vAcGf1myHWh3qOGK_KGqZo-A" alt="Escorted Hazmat Convoy" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">OLT-701 · ADR CLASS 1</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Escorted Hazmat Convoy</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Dual-driver sat-tracked prime movers with spill-response escort.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=OLT-701" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Oltrek Logistics" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+
+            <article data-product-cat="logistics" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ-DvDuu-M3QF9rnVaFQkd3bl6JhVrEPeM7ZEOrPZAdpmyUQ7-EY8iyKlh2KLyWIKW7asbt5qgDi0EdIdTmqcct8xFkwvr3vfhpbWQmHTQq27QOT926pnmoAIHXVvECFCtkmfIAbiLGVm8jY_djH4d9sB4zAHHkma5GHIs4l8N30BKXvPX45P1qHmEkzgk8qQoxeNcEspTk-i9k8gf16YejHB3p9fUr392yAerdkXgPz9rp99fQqM" alt="ISO Tank and Port Clearance" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">OLT-809 · BONDED</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ISO Tank &amp; Port Clearance</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">20ft ISO chemical tanks and Dar-to-Copperbelt customs bonds.</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <a href="../product-detail/ProductDetail.html?sku=OLT-809" class="font-label text-label-md text-light-primary hover:underline">
+                  <span data-design-text-token="label-md">View Details →</span>
+                </a>
+                <button type="button" data-select-division="Oltrek Logistics" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span data-design-text-token="label-md">+ RFQ</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Successful Projects (Large Slideshow Images) -->
+      <section id="projects" class="py-section lg:py-section-lg bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">05 / Successful Projects</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Delivered at scale across Tier-1 mineral belts.
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Field-verified project slideshows</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Project 1 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative aspect-[16/9] bg-charcoal overflow-hidden border-b border-light-outline-variant">
+                  <img id="proj-img-0" src="https://lh3.googleusercontent.com/aida/ALJJyrBskvrUn-1oKhP11FwWP_qDvAXuM65YaT3cX9FKLge_J6D0UP5Yz1uPJLcY83-Vq-0CrxmRX_44cpPo_wW0cJLelN2whSCGFYKDYTbwoSbuBKx6B7FrjXzQ45Deudq6nFmi0JmFPFOWv_PNHZqfnR48Y_6NOqf1tQWHlCvW4pESnM1LcsedOQUvmfj3LGTjjib9B-YYHKK-IBXJtdXcGeFy4Q8hZSR8hmRktAIRLIddu3YcH75iLw" alt="Geita Gold Belt bulk emulsion and electronic initiation project" class="w-full h-full object-cover">
+                  <div class="absolute inset-x-0 bottom-0 bg-charcoal/85 px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                    <span id="proj-cap-0" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal">01 / 02 · MMU BENCH CHARGING</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-proj-prev="0" aria-label="Previous Geita project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">←</button>
+                      <button type="button" data-proj-next="0" aria-label="Next Geita project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">→</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">GEITA GOLD BELT · 2023–2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">3-Year Bulk Emulsion &amp; Electronic Initiation</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Deployed 6 dedicated Mobile Manufacturing Units and on-site magazine custody for multi-pit gold extraction.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-xl pb-gutter-xl pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">18% Crusher Energy Saved</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success">COMPLETED</span>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative aspect-[16/9] bg-charcoal overflow-hidden border-b border-light-outline-variant">
+                  <img id="proj-img-1" src="https://lh3.googleusercontent.com/aida/ALJJyrB14w8OTSKYvNF-B_0LDKq65V3619GLFlHaFSKSVluiZoa9JAtsqxE4SrC7ZYRVEKwzwKjrpcuw-vwC8nN-SF0mcbmfhzgXSOeeDdApmU2dKWRuOQtxq5p7fhkNBgQH8W7VYyudSkQfkpEz_bmg3WTQCnk3aXOhJdbkW6W2AHTTBOyFwynO0MHYu2JIohch22btDeoaHAqPIIvkyKJSGHhynAN59wE64HMkMCQRmmj1fAhc-jAnHYRP" alt="Katanga Corridor bonded reagent terminal and Oltrek haulage" class="w-full h-full object-cover">
+                  <div class="absolute inset-x-0 bottom-0 bg-charcoal/85 px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                    <span id="proj-cap-1" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal">01 / 02 · BONDED ISO TERMINAL</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-proj-prev="1" aria-label="Previous Katanga project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">←</button>
+                      <button type="button" data-proj-next="1" aria-label="Next Katanga project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">→</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">KATANGA CORRIDOR · 2024–2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">18,000 MT/yr Bonded Reagent &amp; Oltrek Haulage</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Integrated Dar es Salaam port clearance, 45-day Mwanza buffer stock, and sat-tracked ISO tank convoys to Kolwezi.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-xl pb-gutter-xl pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">99.6% On-Time Delivery</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success">ACTIVE SLA</span>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative aspect-[16/9] bg-charcoal overflow-hidden border-b border-light-outline-variant">
+                  <img id="proj-img-2" src="https://lh3.googleusercontent.com/aida/ALJJyrBcZ6WS848ed9g5id58VNa46AWPKbS900XZ60euEi-IFdYfXsLskNUYTEKNRnQvEiO-jT-lnT4UlegUWyDIvdL_aF3ZMLd_uaxRMaRHEoPg7nO0MnDV0zoVmywf1dkmaH69-y2L-bT3Bu951KhyiPreTeE1woXgxOhTtO2E8YG-GKD8JeO_3b9hYcqV1m5K3pwbMytHBa_C7baO-dxKsZzGl6LhsUf_lQ2T7PtnHv2rhuWLwLy6tQ" alt="Tanga and SGR Quarries consolidated blasting and site MRO" class="w-full h-full object-cover">
+                  <div class="absolute inset-x-0 bottom-0 bg-charcoal/85 px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+                    <span id="proj-cap-2" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal">01 / 02 · QUARRY CRUSHING &amp; DRILLING</span>
+                    <div class="flex items-center gap-gutter-xs">
+                      <button type="button" data-proj-prev="2" aria-label="Previous Tanga project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">←</button>
+                      <button type="button" data-proj-next="2" aria-label="Next Tanga project image" class="px-2 py-0.5 border border-on-charcoal-muted/40 rounded-sm font-mono text-mono-sm text-on-charcoal hover:bg-charcoal-muted">→</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-gutter-xl flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">TANGA &amp; SGR QUARRIES · 2022–2025</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Consolidated Quarry Blasting &amp; Site MRO</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Combined packaged explosives, DTH drilling consumables, and EN-certified crew PPE under a single master contract.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-xl pb-gutter-xl pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">Zero Lost-Time Injuries</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success">VERIFIED</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Leadership & Operations Team Carousel -->
+      <section id="team" class="py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">06 / Executive Leadership &amp; Operations Team</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                Operational accountability led by industry veterans.
+              </h2>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span id="team-carousel-counter" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums mr-gutter-xs">01–04 / 06</span>
+              <button type="button" id="team-prev" aria-label="Previous team members" class="w-10 h-10 border border-light-outline rounded-sm bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center hover:bg-light-surface-container transition-colors">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+              </button>
+              <button type="button" id="team-next" aria-label="Next team members" class="w-10 h-10 border border-light-outline rounded-sm bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center hover:bg-light-surface-container transition-colors">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="team-carousel-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article data-team-card class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy8YL79AQooZgxLYlhZRytzaFa_ovGv77sZ2xeati2i_9_goHkuE_8QNcB53tTDqhDxgL7BlWxtrldgy1hWLH8jCt8gtxOZfOvCnX7V55E-0hXAx632XApNBVDaxZtd8OnHaOX7LmwnVyrVk6ca0EXAEHTOfybuvVL_UgVI-d7xSynetcB_4zphKKob9vBQyH12Tq87YfWnJD9vcXKWsh0Spqi0eUVVLDZtjFBB9D_86Ij" alt="Juma Mwakalinga, Group Managing Director" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">GROUP MANAGING DIRECTOR</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Juma Mwakalinga</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">19 years in East African mining supply chains, port concessions, and capital governance.</p>
+              </div>
+            </article>
+
+            <article data-team-card class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVlEcOD-FJCGUOD-kLj8Cr_6R17Yy854PrrQ4m_D4PkHFRlMqVhV5Xy6fbzHDG8cHzIlL2qOZHVzuM1Ou__1YUb-Q-V1CEWsSQ5ckrhCA9ukmlhgyhQGGgkOQhDd_Kd5KFPr13QHgHsCHzej-ws3PMfZ973Uzeq6KDtqCE2NIxA-nyvVhI7e4eJVuCQqKjAny3TYfei1bFinBzyOmY_ctn2rbs5uepdb7eWB6tZQWAUFbBoaSJ4Bsv_w" alt="Eng. Neema Massawe, Director of Kilimanjaro Explosives" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIRECTOR · EXPLOSIVES</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Eng. Neema Massawe</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Licensed Blaster-in-Charge overseeing 18 MMUs and electronic initiation engineering.</p>
+              </div>
+            </article>
+
+            <article data-team-card class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrQBMHeQeMGz0hNQIsTVv9mnG3p5wlXuRqShtAuwcPbGoUj7ijSzl5sI5Ep4ckXiKJk1beAbRqBFwhMWKeJDnDGGFIRwX4fSlbEUCAWIEO6_g_-ldmI___OWNttXwP483mM9oVkUho1zepPJcO5nUnARCRwFj642i4BVfq-ju3654QeB70NjbfrfzwjmfONt4L8PZ5UfH-n7Yux2lhd9xUEeDpRhkz7wD98cQ5CYp1gus8GbIHiG5KWg" alt="Dr. Baraka Shayo, Director of Kilimanjaro Chemicals" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIRECTOR · CHEMICALS</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dr. Baraka Shayo</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Metallurgical chemist leading ICMI Cyanide Code audits and 45-day VMI buffer depots.</p>
+              </div>
+            </article>
+
+            <article data-team-card class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr7uBRnqOxsWvEjFfv_l6SMtji8FfruqUtm90-oxmeT30IR0N0ovHiInFFKuARgYrDRsE2Fcef1NCj1ZHT2XYXa6oDr_IDtnESuZDrQfOowWTTMbZ2JQRm86fnsUqL3rP7R23yN-FQNbHBb0U2rNrX0yGDK8umLKN8J2BVC3dFVW_tD2otp_XGN7_8sQ9PolwjBQMUAeSnzhauNkUtqxohfVlguU46Q0SRhI2lcdW83pW6B4dcD4xU" alt="Amina Kileo, Managing Director of Oltrek Logistics" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIRECTOR · OLTREK LOGISTICS</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Amina Kileo</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Heads 110+ ADR prime movers, bonded customs clearance, and EAC/SADC convoy security.</p>
+              </div>
+            </article>
+
+            <article data-team-card hidden class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVJpJn3O2WY1Lb1iMQI8H9-CpGpPqg3jVFkXtinyBNmh0lOCbh3pDxqPY5JsdPhiJhFSDkUXhRQ1n2x3aEXrmkhCimtDujJ8IZkPmUiNGL4PQLTBZqKWea_HZwRiI8yEwF82SKMwXYWLB1wK1z1U4Fo2mWt6oT_W8fZ9McUevuRR3KZDVtjO_Iq2-Tq3hLrAN-N_ygR7PD3Q473CzSVm13PtXnRnd_wxMT2DTj_Z3AaD9xsGcC" alt="Hassan Mwinyi, Director of Kilimanjaro General Supply" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DIRECTOR · GENERAL SUPPLY</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Hassan Mwinyi</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Manages 14,200+ MRO SKUs, crusher wear parts, and mine-gate consignment hubs.</p>
+              </div>
+            </article>
+
+            <article data-team-card hidden class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmCv2IhWxAFoVZ_sm47aFSN8gdYe7qBQlrsk8txw98xPUqWYBzbi02iyOg7FZnLROHfaOwgCH3HqkBrxHPw0WIE5_rqW0cMZDZXqEKVzwfxAr6bnSUO0JOmaa7eDoZxZYj5qdP4GE3EbTlFlSuAuwLWXbgMXcfepTG92F4xMo6p88O4npVhWkJNsj6m6RFwg-JNiqcL-k9nan_e7rzPxVaiJ-UJaOOnRS-oZGLKbVw1N44" alt="Grace Nyerere, Head of Group HSE and Compliance" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">HEAD OF GROUP HSE</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Grace Nyerere</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Leads ISO 45001, ADR hazmat audits, and zero-harm field compliance across 6 corridors.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Client Testimonials -->
+      <section id="testimonials" class="py-section lg:py-section-lg bg-charcoal text-on-charcoal border-b border-charcoal-muted">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted uppercase">Client Testimonials</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-on-charcoal text-balance">
+                Trusted by mine managers and procurement leads.
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted uppercase">Verified Tier-1 Mine References</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-charcoal-muted border border-on-charcoal-muted/20 rounded-sm p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal text-pretty">
+                "Kilimanjaro Group's bench blasting optimization reduced our crusher energy consumption by 18% within the first two quarters. Their MMU deployment discipline is unmatched in East Africa."
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-on-charcoal-muted/20">
+                <div class="w-10 h-10 rounded-full bg-terracotta-accent flex items-center justify-center font-mono text-mono-sm text-on-charcoal">PM</div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-charcoal">Patrick Mabeya</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Senior Mine Manager · Geita Gold Belt</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-charcoal-muted border border-on-charcoal-muted/20 rounded-sm p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal text-pretty">
+                "Consolidating our reagents and hazmat haulage under one SLA eliminated port dwell delays entirely. Oltrek's satellite tracking gives our security desk full confidence."
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-on-charcoal-muted/20">
+                <div class="w-10 h-10 rounded-full bg-terracotta-accent flex items-center justify-center font-mono text-mono-sm text-on-charcoal">CK</div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-charcoal">Chipo Kasanga</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Head of Procurement · Copperbelt Operations</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-charcoal-muted border border-on-charcoal-muted/20 rounded-sm p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-charcoal text-pretty">
+                "Zero lost-time incidents across a full quarry shutdown and restart cycle. The EN-certified PPE and gas detection kits from General Supply met every audit requirement."
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-on-charcoal-muted/20">
+                <div class="w-10 h-10 rounded-full bg-terracotta-accent flex items-center justify-center font-mono text-mono-sm text-on-charcoal">SM</div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-charcoal">Samwel Mwangi</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">HSE Director · Tanga Quarries</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tender Desk Contact -->
+      <section id="tender-desk" class="py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">07 / Tender Desk</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+              Request a consolidated tender brief.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Submit your scope and our commercial desk will assemble a single multi-division quotation covering explosives, reagents, MRO supply, and corridor haulage.
+            </p>
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">call</span>
+                <a href="tel:+255679746702" class="font-body text-body-md text-light-on-surface hover:text-light-primary">+255 679 746 702</a>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">mail</span>
+                <a href="mailto:info@kilimanjarogroupltd.co.tz" class="font-body text-body-md text-light-on-surface hover:text-light-primary">info@kilimanjarogroupltd.co.tz</a>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-md text-light-on-surface">Dar es Salaam HQ · Kahama · Geita · Mwanza</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl">
+            <form id="tender-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="tf-name" class="font-label text-label-md text-light-on-surface">Full Name</label>
+                <input id="tf-name" type="text" required class="border border-light-outline-variant rounded-sm px-gutter-md py-2.5 font-body text-body-md text-light-on-surface bg-light-surface-container-lowest focus:outline focus:outline-2 focus:outline-light-primary" placeholder="Your name">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="tf-email" class="font-label text-label-md text-light-on-surface">Email</label>
+                <input id="tf-email" type="email" required class="border border-light-outline-variant rounded-sm px-gutter-md py-2.5 font-body text-body-md text-light-on-surface bg-light-surface-container-lowest focus:outline focus:outline-2 focus:outline-light-primary" placeholder="you@company.com">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="tf-company" class="font-label text-label-md text-light-on-surface">Mining Operation / Company</label>
+                <input id="tf-company" type="text" class="border border-light-outline-variant rounded-sm px-gutter-md py-2.5 font-body text-body-md text-light-on-surface bg-light-surface-container-lowest focus:outline focus:outline-2 focus:outline-light-primary" placeholder="Site or company name">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="tf-division" class="font-label text-label-md text-light-on-surface">Division Scope</label>
+                <select id="tf-division" class="border border-light-outline-variant rounded-sm px-gutter-md py-2.5 font-body text-body-md text-light-on-surface bg-light-surface-container-lowest focus:outline focus:outline-2 focus:outline-light-primary">
+                  <option value="">Select division(s)</option>
+                  <option>Kilimanjaro Explosives</option>
+                  <option>Kilimanjaro Chemicals</option>
+                  <option>Kilimanjaro General Supply</option>
+                  <option>Oltrek Logistics</option>
+                  <option>All Divisions</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <label for="tf-scope" class="font-label text-label-md text-light-on-surface">Scope Details</label>
+                <textarea id="tf-scope" rows="4" class="border border-light-outline-variant rounded-sm px-gutter-md py-2.5 font-body text-body-md text-light-on-surface bg-light-surface-container-lowest focus:outline focus:outline-2 focus:outline-light-primary" placeholder="Tonnage, delivery destination, timeline, and technical specifications"></textarea>
+              </div>
+              <div class="sm:col-span-2 flex justify-end pt-gutter-sm">
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Submit Tender Request</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-on-charcoal-muted py-section border-t border-charcoal-muted">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="2" fill="#F7F4EF"></rect>
+              <path d="M5 24L13.5 9L18.5 17.5L22 12L27 24H5Z" fill="#2B3036"></path>
+              <path d="M13.5 9L16 13.5L13.5 16L10.5 14L13.5 9Z" fill="#9E3B24"></path>
+            </svg>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-charcoal">Kilimanjaro Group Limited</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted text-pretty">
+            Integrated mining explosives, mineral processing reagents, site MRO supply, and hazmat corridor haulage across East and Central Africa.
+          </p>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">EST. 2009 · DAR ES SALAAM, TANZANIA</span>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Divisions</span>
+          <a href="../kilimanjaro-explosives/KilimanjaroExplosives.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Explosives</a>
+          <a href="../kilimanjaro-chemicals/KilimanjaroChemicals.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Chemicals</a>
+          <a href="../kilimanjaro-general-supply/KilimanjaroGeneralSupply.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">General Supply</a>
+          <a href="../oltrek-logistics/OltrekLogistics.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Oltrek Logistics</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Corporate</span>
+          <a href="#compliance" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">HSE &amp; Compliance</a>
+          <a href="#products" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Product Catalog</a>
+          <a href="#projects" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Projects</a>
+          <a href="#team" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Leadership</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Contact</span>
+          <a href="tel:+255679746702" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+255 679 746 702</a>
+          <a href="mailto:info@kilimanjarogroupltd.co.tz" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">info@kilimanjarogroupltd.co.tz</a>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">Dar es Salaam · Kahama · Geita · Mwanza</span>
+        </div>
+      </div>
+
+      <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin mt-gutter-xl pt-gutter-md border-t border-charcoal-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">© 2026 Kilimanjaro Group Limited. All rights reserved.</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy</a>
+          <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Company Profile Modal -->
+  <div id="profile-modal" hidden class="fixed inset-0 z-50 bg-charcoal/80 backdrop-blur-sm items-center justify-center p-4">
+    <div class="relative w-full max-w-2xl bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl shadow-2xl">
+      <button type="button" data-close-profile aria-label="Close company profile" class="absolute top-4 right-4 w-9 h-9 border border-light-outline-variant rounded-sm flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+      <div class="flex flex-col gap-gutter-md">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Corporate Dossier · 2026 Edition</span>
+        <h3 data-design-text-token="headline-lg" class="font-display text-headline-lg text-light-on-surface">Kilimanjaro Group Limited Company Profile</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Full overview of all four divisions, technical capacities, HSE certifications, regional depots, and OEM alliances across East and Central Africa.
+        </p>
+        <div class="flex flex-wrap gap-gutter-sm pt-gutter-sm">
+          <a href="#" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download PDF</span>
+          </a>
+          <a href="#tender-desk" data-close-profile class="inline-flex items-center justify-center gap-gutter-xs bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg hover:bg-light-surface-container transition-colors">
+            <span data-design-text-token="label-lg">Request by Email</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      /* ---------- Division tabs ---------- */
+      const divisionTabs = document.querySelectorAll('[data-division-tab]');
+      const divisionPanels = document.querySelectorAll('[data-division-panel]');
+
+      function activateDivision(name) {
+        divisionTabs.forEach((tab) => {
+          const active = tab.dataset.divisionTab === name;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          tab.tabIndex = active ? 0 : -1;
+          tab.classList.toggle('border-light-primary', active);
+          tab.classList.toggle('text-light-primary', active);
+          tab.classList.toggle('border-transparent', !active);
+          tab.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        divisionPanels.forEach((panel) => {
+          panel.hidden = panel.dataset.divisionPanel !== name;
+        });
+      }
+
+      divisionTabs.forEach((tab) => {
+        tab.addEventListener('click', () => activateDivision(tab.dataset.divisionTab));
+        tab.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            const arr = Array.from(divisionTabs);
+            const i = arr.indexOf(tab);
+            const next = e.key === 'ArrowRight' ? (i + 1) % arr.length : (i - 1 + arr.length) % arr.length;
+            arr[next].focus();
+            activateDivision(arr[next].dataset.divisionTab);
+          }
+        });
+      });
+
+      /* ---------- Stage tabs ---------- */
+      const stageTabs = document.querySelectorAll('[data-stage-tab]');
+      const stagePanels = document.querySelectorAll('[data-stage-panel]');
+
+      function activateStage(id) {
+        stageTabs.forEach((tab) => {
+          const active = tab.dataset.stageTab === id;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          tab.tabIndex = active ? 0 : -1;
+          tab.classList.toggle('border-light-primary', active);
+          tab.classList.toggle('text-light-primary', active);
+          tab.classList.toggle('border-transparent', !active);
+          tab.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        stagePanels.forEach((panel) => {
+          panel.hidden = panel.dataset.stagePanel !== id;
+        });
+      }
+
+      stageTabs.forEach((tab) => {
+        tab.addEventListener('click', () => activateStage(tab.dataset.stageTab));
+      });
+
+      /* ---------- Product filter ---------- */
+      const productFilters = document.querySelectorAll('[data-product-filter]');
+      const productCards = document.querySelectorAll('#product-grid [data-product-cat]');
+
+      productFilters.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.productFilter;
+          productFilters.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            b.classList.toggle('border-light-primary', active);
+            b.classList.toggle('text-light-primary', active);
+            b.classList.toggle('border-transparent', !active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          productCards.forEach((card) => {
+            card.hidden = filter !== 'all' && card.dataset.productCat !== filter;
+          });
+        });
+      });
+
+      /* ---------- Company profile modal ---------- */
+      const profileModal = document.getElementById('profile-modal');
+      const openProfileBtns = document.querySelectorAll('[data-open-profile]');
+      const closeProfileBtns = document.querySelectorAll('[data-close-profile]');
+
+      function openProfile() {
+        profileModal.hidden = false;
+        profileModal.classList.add('flex');
+      }
+      function closeProfile() {
+        profileModal.hidden = true;
+        profileModal.classList.remove('flex');
+      }
+
+      openProfileBtns.forEach((b) => b.addEventListener('click', openProfile));
+      closeProfileBtns.forEach((b) => b.addEventListener('click', closeProfile));
+      profileModal.addEventListener('click', (e) => {
+        if (e.target === profileModal) closeProfile();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !profileModal.hidden) closeProfile();
+      });
+
+      /* ---------- Team carousel ---------- */
+      const teamCards = Array.from(document.querySelectorAll('[data-team-card]'));
+      const teamPrev = document.getElementById('team-prev');
+      const teamNext = document.getElementById('team-next');
+      const teamCounter = document.getElementById('team-carousel-counter');
+      const teamPageSize = 4;
+      let teamPage = 0;
+
+      function renderTeamPage() {
+        const total = teamCards.length;
+        const start = teamPage * teamPageSize;
+        teamCards.forEach((card, i) => {
+          card.hidden = i < start || i >= start + teamPageSize;
+        });
+        const first = start + 1;
+        const last = Math.min(start + teamPageSize, total);
+        teamCounter.textContent = String(first).padStart(2, '0') + '–' + String(last).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+      }
+
+      if (teamCards.length) {
+        teamPrev.addEventListener('click', () => {
+          teamPage = (teamPage - 1 + Math.ceil(teamCards.length / teamPageSize)) % Math.ceil(teamCards.length / teamPageSize);
+          renderTeamPage();
+        });
+        teamNext.addEventListener('click', () => {
+          teamPage = (teamPage + 1) % Math.ceil(teamCards.length / teamPageSize);
+          renderTeamPage();
+        });
+        renderTeamPage();
+      }
+
+      /* ---------- Partner / Project slideshows ---------- */
+      const partnerData = {
+        dyno: {
+          img: document.getElementById('dyno-slide-img'),
+          cap: document.getElementById('dyno-slide-caption'),
+          slides: [
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrBjC7skA1ttR6WHGTZBq0PGMOXUnFskYBVaza5Xw9oAlfbMkW9ps_AAK6ord76YxhitmrdAgDBFRkKUTuO35c_tBaIevnHjjEiwuaXtFFwIIpS7MFHE-D-DeRI1kfttwr0QNTJXoIYJfAdVxGL9LQeUUlkUQbOv_HICftpyPAxYo7TKV62I_mogSpXXfvTAN2lij1tidTeSFF-tMnX8cukdfwZU_fl7t8rUg6grb_et_vbYXtLJ0LTYXg',
+              caption: '01 / 02 · BULK EMULSION & MMU BENCH DELIVERY'
+            },
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrBskvrUn-1oKhP11FwWP_qDvAXuM65YaT3cX9FKLge_J6D0UP5Yz1uPJLcY83-Vq-0CrxmRX_44cpPo_wW0cJLelN2whSCGFYKDYTbwoSbuBKx6B7FrjXzQ45Deudq6nFmi0JmFPFOWv_PNHZqfnR48Y_6NOqf1tQWHlCvW4pESnM1LcsedOQUvmfj3LGTjjib9B-YYHKK-IBXJtdXcGeFy4Q8hZSR8hmRktAIRLIddu3YcH75iLw',
+              caption: '02 / 02 · PRECISION BLAST DESIGN & SAFETY'
+            }
+          ],
+          index: 0
+        },
+        wst: {
+          img: document.getElementById('wst-slide-img'),
+          cap: document.getElementById('wst-slide-caption'),
+          slides: [
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrCpDqtEvHbBsoKpg9PIUvZYniL1uukUJBW39Uv94__sReTgFPjiQj8tJghKYTV48Be5LmiVCQRXLxuMwBteTEX2tLe5xpfpGBVK7qK96ksdGIR8QEz3e66tUv2L_sjWLrjC3CpG13-xVV8faTO52olLxgtqj3g2-iawaEFVzMiHUbgxZfmezd0jByvvRTpH7cd1mm9nqUSQGmvvpLsryaDKeur-R-ISX0uXs_YCHkhXG5IwA3UFOAor',
+              caption: '01 / 02 · DIGITAL ELECTRONIC DELAY DETONATORS'
+            },
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrC8xRUcKsmBgFxXv5kYWkW9cWoQH7ujUomiFtFZaw8VW37B_e5_efOLM4hXSe-OLE4MFHWsRbKHMjJMUOhCHnN5vSxdFEPugS8jzaD_BCnM8KgqRgnvHDXxTYsG8wfbkpLVXfBe_4Q3rFLOxhlds3QRDCCvF5PaicsvFvjUJsIptvUlcNrmZuGNNv3o8LDeRLkwfy_64QmOZwD6mG7Dj_VABOva9LVyjNCv0dRYr4PlZL_zeRHz571S9g',
+              caption: '02 / 02 · TELEMETRY LOGGERS & FIRING CONSOLES'
+            }
+          ],
+          index: 0
+        }
+      };
+
+      function renderPartner(key) {
+        const data = partnerData[key];
+        if (!data || !data.img) return;
+        const slide = data.slides[data.index];
+        data.img.src = slide.src;
+        if (data.cap) data.cap.textContent = slide.caption;
+      }
+
+      document.querySelectorAll('[data-partner-prev]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.partnerPrev;
+          const data = partnerData[key];
+          if (!data) return;
+          data.index = (data.index - 1 + data.slides.length) % data.slides.length;
+          renderPartner(key);
+        });
+      });
+      document.querySelectorAll('[data-partner-next]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.partnerNext;
+          const data = partnerData[key];
+          if (!data) return;
+          data.index = (data.index + 1) % data.slides.length;
+          renderPartner(key);
+        });
+      });
+
+      /* ---------- Project slideshows ---------- */
+      const projectSlides = {
+        0: {
+          img: document.getElementById('proj-img-0'),
+          cap: document.getElementById('proj-cap-0'),
+          slides: [
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrBskvrUn-1oKhP11FwWP_qDvAXuM65YaT3cX9FKLge_J6D0UP5Yz1uPJLcY83-Vq-0CrxmRX_44cpPo_wW0cJLelN2whSCGFYKDYTbwoSbuBKx6B7FrjXzQ45Deudq6nFmi0JmFPFOWv_PNHZqfnR48Y_6NOqf1tQWHlCvW4pESnM1LcsedOQUvmfj3LGTjjib9B-YYHKK-IBXJtdXcGeFy4Q8hZSR8hmRktAIRLIddu3YcH75iLw',
+              caption: '01 / 02 · MMU BENCH CHARGING'
+            },
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrCdXwfCxbMmQkx5mS69lZovu-flvdj5qW2Mn99MBYMoK33MDOdC2nnuZon48rlSKA91h5X7pA3VolmNc2kRBIC-jHrlrOWdPLVAAhK7UBoieHcTQg4F_uwLyi1BKPr6t_3wA_0nAp8hGxkdBFhuqwQadrWsZeEzFl0vNKe_0dqQX7Eay9qDGEx56hE0yF6dVpJXrwXeEUFgrJIwpqC0hxtm9UvMaTJr0iVjRzmSYejlIdnCjDmML5KL',
+              caption: '02 / 02 · ELECTRONIC INITIATION'
+            }
+          ],
+          index: 0
+        },
+        1: {
+          img: document.getElementById('proj-img-1'),
+          cap: document.getElementById('proj-cap-1'),
+          slides: [
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrB14w8OTSKYvNF-B_0LDKq65V3619GLFlHaFSKSVluiZoa9JAtsqxE4SrC7ZYRVEKwzwKjrpcuw-vwC8nN-SF0mcbmfhzgXSOeeDdApmU2dKWRuOQtxq5p7fhkNBgQH8W7VYyudSkQfkpEz_bmg3WTQCnk3aXOhJdbkW6W2AHTTBOyFwynO0MHYu2JIohch22btDeoaHAqPIIvkyKJSGHhynAN59wE64HMkMCQRmmj1fAhc-jAnHYRP',
+              caption: '01 / 02 · BONDED ISO TERMINAL'
+            },
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrD_FkThZETFTcoMiE4JWT5as79Brgj3QLmSt7TQuTNWXE61ReUD715rZ6n_muZA-NXbvf6Kb2sudfvJn18-DU_O0BpUUxdvB2gqLITAStAar2fZbXRxYSlnIeS29tKq6ho44iLaTorEFy4nl34i9fusjvlDMcjd3qg5hritOskg2wxQd6JqQ8DJAO70f-GIYFDeOMy8jGqSwQV1iS9FMMsIJ9vAcGf1myHWh3qOGK_KGqZo-A',
+              caption: '02 / 02 · SAT-TRACKED CONVOY'
+            }
+          ],
+          index: 0
+        },
+        2: {
+          img: document.getElementById('proj-img-2'),
+          cap: document.getElementById('proj-cap-2'),
+          slides: [
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrBcZ6WS848ed9g5id58VNa46AWPKbS900XZ60euEi-IFdYfXsLskNUYTEKNRnQvEiO-jT-lnT4UlegUWyDIvdL_aF3ZMLd_uaxRMaRHEoPg7nO0MnDV0zoVmywf1dkmaH69-y2L-bT3Bu951KhyiPreTeE1woXgxOhTtO2E8YG-GKD8JeO_3b9hYcqV1m5K3pwbMytHBa_C7baO-dxKsZzGl6LhsUf_lQ2T7PtnHv2rhuWLwLy6tQ',
+              caption: '01 / 02 · QUARRY CRUSHING & DRILLING'
+            },
+            {
+              src: 'https://lh3.googleusercontent.com/aida/ALJJyrBju7ABCjc5wTGGpVGuTEctgJHUjUrVgMswXNGvpSR8Ol36owEa_GSUjuj6hT_O8JDLZdyg1PIFtjJup3FeXe-GeetCFzK4qXlJ0FdX7tq2Rim7wOEhn0UhLJhQGAqZdubBLbrQ859xlhbpJ3uCQ6PFcjRCNFWJhCXNawR1JrDOF4knxT17FBpiA1ZZeiPAjfH6qzIB6pk5m2EXhc19SASAu5L4qA3kHl5cetaZzvee4UdWJCs',
+              caption: '02 / 02 · SITE MRO & PPE'
+            }
+          ],
+          index: 0
+        }
+      };
+
+      function renderProject(key) {
+        const data = projectSlides[key];
+        if (!data || !data.img) return;
+        const slide = data.slides[data.index];
+        data.img.src = slide.src;
+        if (data.cap) data.cap.textContent = slide.caption;
+      }
+
+      document.querySelectorAll('[data-proj-prev]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.projPrev;
+          const data = projectSlides[key];
+          if (!data) return;
+          data.index = (data.index - 1 + data.slides.length) % data.slides.length;
+          renderProject(key);
+        });
+      });
+      document.querySelectorAll('[data-proj-next]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.projNext;
+          const data = projectSlides[key];
+          if (!data) return;
+          data.index = (data.index + 1) % data.slides.length;
+          renderProject(key);
+        });
+      });
+
+      /* ---------- Division select buttons ---------- */
+      document.querySelectorAll('[data-select-division]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const division = btn.dataset.selectDivision;
+          const select = document.getElementById('tf-division');
+          if (select) {
+            select.value = division;
+            select.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            select.focus();
+          }
+        });
+      });
+
+      /* ---------- Tender form ---------- */
+      const tenderForm = document.getElementById('tender-form');
+      if (tenderForm) {
+        tenderForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          alert('Thank you — your tender request has been received. Our commercial desk will respond within 24 hours.');
+          tenderForm.reset();
+        });
+      }
+
+      /* ---------- Hero image rotation (subtle) ---------- */
+      const heroImg = document.getElementById('hero-slide-img');
+      const heroCaption = document.getElementById('hero-slide-caption');
+      const heroSlides = [
+        {
+          src: heroImg ? heroImg.getAttribute('src') : '',
+          caption: 'LAKE VICTORIA GOLDFIELDS · OPEN-PIT BENCH'
+        },
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrCdXwfCxbMmQkx5mS69lZovu-flvdj5qW2Mn99MBYMoK33MDOdC2nnuZon48rlSKA91h5X7pA3VolmNc2kRBIC-jHrlrOWdPLVAAhK7UBoieHcTQg4F_uwLyi1BKPr6t_3wA_0nAp8hGxkdBFhuqwQadrWsZeEzFl0vNKe_0dqQX7Eay9qDGEx56hE0yF6dVpJXrwXeEUFgrJIwpqC0hxtm9UvMaTJr0iVjRzmSYejlIdnCjDmML5KL',
+          caption: 'GEITA GOLD BELT · BULK EMULSION CHARGING'
+        },
+        {
+          src: 'https://lh3.googleusercontent.com/aida/ALJJyrD_FkThZETFTcoMiE4JWT5as79Brgj3QLmSt7TQuTNWXE61ReUD715rZ6n_muZA-NXbvf6Kb2sudfvJn18-DU_O0BpUUxdvB2gqLITAStAar2fZbXRxYSlnIeS29tKq6ho44iLaTorEFy4nl34i9fusjvlDMcjd3qg5hritOskg2wxQd6JqQ8DJAO70f-GIYFDeOMy8jGqSwQV1iS9FMMsIJ9vAcGf1myHWh3qOGK_KGqZo-A',
+          caption: 'DAR-TO-COPPERBELT CORRIDOR · HAZMAT CONVOY'
+        }
+      ];
+      let heroIndex = 0;
+      if (heroImg && heroSlides.length > 1) {
+        setInterval(() => {
+          heroIndex = (heroIndex + 1) % heroSlides.length;
+          heroImg.style.opacity = '0';
+          setTimeout(() => {
+            heroImg.src = heroSlides[heroIndex].src;
+            if (heroCaption) heroCaption.textContent = heroSlides[heroIndex].caption;
+            heroImg.style.opacity = '1';
+          }, 300);
+        }, 6000);
+      }
+
+      /* ---------- Smooth focus-visible for scroll anchors ---------- */
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          const id = a.getAttribute('href');
+          if (id && id.length > 1) {
+            const el = document.querySelector(id);
+            if (el) {
+              e.preventDefault();
+              el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,248 +1,327 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<!-- ============ DYNAMIC SEO META (populated from Supabase) ============ -->
-<title id="pageTitle">Product Details · Kilimanjaro Group</title>
-<meta id="metaDescription" name="description" content="Explore mining explosives, chemicals, and general supplies from Kilimanjaro Group Ltd — trusted across Tanzania." />
-<meta id="metaKeywords" name="keywords" content="mining products, explosives, chemicals, Tanzania" />
-<link id="canonicalLink" rel="canonical" href="https://kilimanjarogroupltd.co.tz/product-details.html" />
+  <!-- ============ DYNAMIC SEO META (populated from Supabase) ============ -->
+  <title id="pageTitle">Product Details · Kilimanjaro Group</title>
+  <meta id="metaDescription" name="description" content="Explore mining explosives, chemicals, and general supplies from Kilimanjaro Group Ltd — trusted across Tanzania." />
+  <meta id="metaKeywords" name="keywords" content="mining products, explosives, chemicals, Tanzania" />
+  <link id="canonicalLink" rel="canonical" href="https://kilimanjarogroupltd.co.tz/product-details.html" />
 
-<!-- Open Graph -->
-<meta id="ogTitle" property="og:title" content="Product Details · Kilimanjaro Group" />
-<meta id="ogDescription" property="og:description" content="Explore mining products from Kilimanjaro Group Ltd." />
-<meta id="ogImage" property="og:image" content="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
-<meta property="og:type" content="product" />
-<meta property="og:site_name" content="Kilimanjaro Group Ltd" />
-<meta id="ogUrl" property="og:url" content="https://kilimanjarogroupltd.co.tz/product-details.html" />
+  <meta id="ogTitle" property="og:title" content="Product Details · Kilimanjaro Group" />
+  <meta id="ogDescription" property="og:description" content="Explore mining products from Kilimanjaro Group Ltd." />
+  <meta id="ogImage" property="og:image" content="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="Kilimanjaro Group Ltd" />
+  <meta id="ogUrl" property="og:url" content="https://kilimanjarogroupltd.co.tz/product-details.html" />
 
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta id="twitterTitle" name="twitter:title" content="Product Details · Kilimanjaro Group" />
-<meta id="twitterDescription" name="twitter:description" content="Explore mining products from Kilimanjaro Group Ltd." />
-<meta id="twitterImage" name="twitter:image" content="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta id="twitterTitle" name="twitter:title" content="Product Details · Kilimanjaro Group" />
+  <meta id="twitterDescription" name="twitter:description" content="Explore mining products from Kilimanjaro Group Ltd." />
+  <meta id="twitterImage" name="twitter:image" content="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
 
-<!-- Favicon -->
-<link rel="icon" type="image/png" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
+  <link rel="icon" type="image/png" href="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" />
 
-<!-- Tailwind CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script>
-tailwind.config = {
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
   theme: {
     extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
       colors: {
-        brand: {
-          dark: '#0B131F', cardBg: '#121C2B', lightBg: '#F8FAFC',
-          lime: '#B8EC34', limeHover: '#a3d928', accent: '#10B981', muted: '#94A3B8'
-        }
+        'charcoal': '#2B3036',
+        'on-charcoal': '#F7F4EF',
+        'charcoal-muted': '#42474E',
+        'on-charcoal-muted': '#E6E0D6',
+        'terracotta-accent': '#9E3B24',
+        'on-terracotta-accent': '#FFFFFF',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#2B3036',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6E0D6',
+        'light-on-secondary-container': '#2B3036',
+        'light-tertiary': '#004B5D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DDF4FF',
+        'light-on-tertiary-container': '#003543',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F4EF',
+        'light-on-background': '#1C1B19',
+        'light-surface': '#F7F4EF',
+        'light-surface-dim': '#E6E0D6',
+        'light-surface-bright': '#FAF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1ECE4',
+        'light-surface-container': '#E9E3D9',
+        'light-surface-container-high': '#E0D9CE',
+        'light-surface-container-highest': '#D6CEC2',
+        'light-on-surface': '#1C1B19',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#524E48',
+        'light-outline': '#7D776E',
+        'light-outline-variant': '#D2CBC0',
+        'light-inverse-surface': '#2B3036',
+        'light-inverse-on-surface': '#F7F4EF',
+        'light-inverse-primary': '#FFB4A3',
       },
-      boxShadow: {
-        'glow': '0 0 25px rgba(184, 236, 52, 0.25)',
-        'card-glow': '0 10px 30px -10px rgba(0, 0, 0, 0.3)',
-        'glow-lg': '0 0 60px rgba(184, 236, 52, 0.15)'
-      }
-    }
-  }
-}
+      borderRadius: { 'none': '0px', 'sm': '2px', 'DEFAULT': '2px', 'md': '4px', 'full': '9999px' },
+      spacing: {
+        'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px',
+        'section': '64px', 'section-lg': '96px', 'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: { 'state-change': '150ms', 'panel-enter': '250ms' },
+      transitionTimingFunction: { 'state-change': 'cubic-bezier(0.2, 0, 0, 1)', 'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)' },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 
-<style>
-  body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0B131F; color: #F8FAFC; }
-  .glass-pill { background: rgba(255,255,255,.08); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.12); }
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-track { background: #0B131F; }
-  ::-webkit-scrollbar-thumb { background: #24303f; border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: #B8EC34; }
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-  .tab-panel { display: none; }
-  .tab-panel.active { display: block; animation: fadeIn .4s ease; }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
 
-  #mainImage { transition: opacity .3s ease, transform .5s ease; }
-  #fab-actions { transform-origin: bottom right; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: fadeIn .4s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-  .skeleton { background: linear-gradient(90deg, #1a2636 25%, #24303f 50%, #1a2636 75%); background-size: 200% 100%; animation: sk 1.5s infinite; border-radius: 12px; }
-  @keyframes sk { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    #mainImage { transition: opacity .3s ease, transform .5s ease; }
 
-  /* Rich text (description_html) styling */
-  .rich-text { color: #d1d5db; font-size: 0.9rem; line-height: 1.75; }
-  .rich-text p { margin-bottom: 1rem; }
-  .rich-text h2 { font-size: 1.35rem; font-weight: 800; color: #fff; margin: 1.5rem 0 .75rem; }
-  .rich-text h3 { font-size: 1.15rem; font-weight: 700; color: #fff; margin: 1.25rem 0 .5rem; }
-  .rich-text ul, .rich-text ol { margin: 1rem 0; padding-left: 1.5rem; }
-  .rich-text ul { list-style: disc; }
-  .rich-text ol { list-style: decimal; }
-  .rich-text li { margin-bottom: .4rem; }
-  .rich-text a { color: #B8EC34; text-decoration: underline; }
-  .rich-text strong { color: #fff; font-weight: 700; }
-</style>
+    .skeleton { background: linear-gradient(90deg, #E6E0D6 25%, #F1ECE4 50%, #E6E0D6 75%); background-size: 200% 100%; animation: sk 1.5s infinite; border-radius: 2px; }
+    @keyframes sk { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
-<!-- ============ DYNAMIC JSON-LD (populated from Supabase) ============ -->
-<script type="application/ld+json" id="jsonLdProduct">{}</script>
-<script type="application/ld+json" id="jsonLdBreadcrumb">{}</script>
-<script type="application/ld+json" id="jsonLdOrganization">{}</script>
+    /* Rich text (description_html) styling — corporate light theme */
+    .rich-text { color: #524E48; font-size: 0.9375rem; line-height: 1.75; }
+    .rich-text p { margin-bottom: 1rem; }
+    .rich-text h2 { font-size: 1.35rem; font-weight: 600; color: #1C1B19; margin: 1.5rem 0 .75rem; }
+    .rich-text h3 { font-size: 1.15rem; font-weight: 600; color: #1C1B19; margin: 1.25rem 0 .5rem; }
+    .rich-text ul, .rich-text ol { margin: 1rem 0; padding-left: 1.5rem; }
+    .rich-text ul { list-style: disc; }
+    .rich-text ol { list-style: decimal; }
+    .rich-text li { margin-bottom: .4rem; }
+    .rich-text a { color: #7E240F; text-decoration: underline; }
+    .rich-text strong { color: #1C1B19; font-weight: 700; }
+  </style>
+
+  <!-- ============ DYNAMIC JSON-LD (populated from Supabase) ============ -->
+  <script type="application/ld+json" id="jsonLdProduct">{}</script>
+  <script type="application/ld+json" id="jsonLdBreadcrumb">{}</script>
+  <script type="application/ld+json" id="jsonLdOrganization">{}</script>
 </head>
 
-<body class="overflow-x-hidden antialiased selection:bg-brand-lime selection:text-brand-dark">
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary">
 
 <!-- ================= HEADER / NAVBAR ================= -->
-<header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-20">
-      <a href="index.html" class="flex items-center gap-3 group" aria-label="Kilimanjaro Group Home">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-14 w-auto group-hover:scale-105 transition-transform" />
-      </a>
-
-      <nav class="hidden lg:flex items-center space-x-1 bg-white/5 px-6 py-2 rounded-full border border-white/10" aria-label="Primary navigation">
-        <a href="index.html#overview" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">About</a>
-        <a href="products.html" class="px-4 py-2 text-sm font-semibold text-brand-lime transition-colors">Products</a>
-        <a href="index.html#services" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Services</a>
-        <a href="index.html#divisions" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Divisions</a>
-        <a href="index.html#partners" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">Partners</a>
-        <a href="index.html#faq" class="px-4 py-2 text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">FAQ</a>
-      </nav>
-
-      <div class="hidden sm:flex items-center gap-6">
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="text-sm font-semibold text-gray-300 hover:text-brand-lime transition-colors">
-          Staff Login
-        </a>
-        <a href="contact.html" class="px-6 py-3 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 flex items-center gap-2 shadow-glow">
-          Get in Touch <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-        </a>
+<header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+    <a href="index.html" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group logo" class="h-12 w-auto shrink-0" width="200" height="56" />
+      <div class="flex flex-col">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-tight">Kilimanjaro Group</span>
+        <span data-design-text-token="mono-sm" class="hidden sm:block font-mono text-mono-sm text-light-on-surface-variant">EST. 2011 · KAHAMA, TANZANIA</span>
       </div>
+    </a>
 
-      <button id="mobile-menu-btn" class="lg:hidden text-gray-300 hover:text-white text-2xl focus:outline-none" aria-label="Toggle Menu">
-        <i class="fa-solid fa-bars"></i>
+    <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-primary transition-colors duration-state-change"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">FAQ</span></a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-sm shrink-0">
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hidden sm:inline-flex font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Staff Login</span>
+      </a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span data-design-text-token="label-lg"><span class="hidden sm:inline">Get in </span>Touch</span>
+      </a>
+      <button id="mobile-menu-btn" class="lg:hidden text-light-on-surface text-2xl focus:outline-none" aria-label="Toggle Menu">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">menu</span>
       </button>
     </div>
   </div>
 
-  <div id="mobile-menu" class="hidden lg:hidden bg-brand-cardBg border-b border-white/10 px-6 py-6">
-    <nav class="flex flex-col gap-4" aria-label="Mobile navigation">
-      <a href="index.html#overview" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">About</a>
-      <a href="products.html" class="text-brand-lime font-medium text-lg mobile-link">Products</a>
-      <a href="index.html#services" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Services</a>
-      <a href="index.html#divisions" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Divisions</a>
-      <a href="index.html#partners" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">Partners</a>
-      <a href="index.html#faq" class="text-gray-300 hover:text-brand-lime font-medium text-lg mobile-link">FAQ</a>
-
-      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="mt-2 w-full text-center py-3 text-brand-lime font-bold rounded-xl border border-brand-lime/30 flex items-center justify-center mobile-link">
-        Staff Login
-      </a>
-      <a href="contact.html" class="mt-2 w-full text-center py-3 bg-brand-lime text-brand-dark font-bold rounded-xl shadow-glow mobile-link">
-        Get in Touch
+  <div id="mobile-menu" class="hidden lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-lg">
+    <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
+      <a href="index.html#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Divisions</span></a>
+      <a href="products.html" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Products</span></a>
+      <a href="index.html#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Projects</span></a>
+      <a href="index.html#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">Leadership</span></a>
+      <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">News</span></a>
+      <a href="index.html#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface mobile-link"><span data-design-text-token="label-lg">FAQ</span></a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-label text-label-lg text-light-primary mobile-link"><span data-design-text-token="label-lg">Staff Login</span></a>
+      <a href="contact.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm font-label text-label-lg mobile-link">
+        <span data-design-text-token="label-lg">Get in Touch</span>
       </a>
     </nav>
   </div>
 </header>
 
 <!-- ================= PAGE BANNER ================= -->
-<section class="relative pt-40 pb-24 lg:pt-48 lg:pb-28 bg-brand-dark overflow-hidden">
-  <img id="bannerImage" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1600" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover blur-[2px] scale-105" />
-  <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(to bottom, rgba(11,19,31,.55) 0%, rgba(11,19,31,.80) 40%, rgba(11,19,31,.95) 70%, #0B131F 100%);"></div>
-  <div class="absolute top-1/4 right-10 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
+<section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
+  <div class="absolute inset-0 z-0" aria-hidden="true">
+    <img id="bannerImage" src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1786977658/blasts_pdt8zc.webp" alt="" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-charcoal/80"></div>
+  </div>
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center gap-3 px-4 py-2 rounded-full glass-pill border border-white/15 text-xs font-semibold text-gray-300">
-      <a href="index.html" class="hover:text-brand-lime transition-colors">Home</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500" aria-hidden="true"></i>
-      <a href="products.html" class="hover:text-brand-lime transition-colors">Products</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500" aria-hidden="true"></i>
-      <a href="products.html" id="breadcrumbCategory" class="hover:text-brand-lime transition-colors">Category</a>
-      <i class="fa-solid fa-chevron-right text-[9px] text-gray-500" aria-hidden="true"></i>
-      <span class="text-brand-lime" id="breadcrumbProduct">Product</span>
+  <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin py-section lg:py-section-lg flex flex-col gap-gutter-lg">
+    <nav aria-label="Breadcrumb" class="inline-flex flex-wrap items-center gap-gutter-sm self-start bg-charcoal-muted/90 border border-on-charcoal-muted/20 px-3 py-1 rounded-sm">
+      <a href="index.html" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">HOME</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <a href="products.html" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">PRODUCTS</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <a href="products.html" id="breadcrumbCategory" class="font-mono text-mono-sm text-on-charcoal hover:text-terracotta-accent transition-colors">CATEGORY</a>
+      <span class="font-mono text-mono-sm text-on-charcoal-muted">/</span>
+      <span class="font-mono text-mono-sm text-terracotta-accent uppercase" id="breadcrumbProduct">PRODUCT</span>
     </nav>
   </div>
 </section>
 
 <!-- ================= PRODUCT DETAILS ================= -->
 <main>
-<section class="relative z-20 -mt-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20" itemscope itemtype="https://schema.org/Product">
-  <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+<section class="relative z-20 -mt-16 max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin pb-section" itemscope itemtype="https://schema.org/Product">
+  <div class="grid lg:grid-cols-2 gap-gutter-xl lg:gap-gutter-xl">
 
     <!-- GALLERY -->
     <div>
-      <div class="relative rounded-3xl overflow-hidden bg-brand-cardBg border border-white/10 shadow-card-glow group">
-        <span id="galleryCategoryBadge" class="absolute top-5 left-5 z-10 px-4 py-2 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wider shadow-lg">Category</span>
-        <div class="aspect-square lg:aspect-[4/5] overflow-hidden bg-brand-cardBg">
+      <div class="relative rounded-sm overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm group">
+        <span id="galleryCategoryBadge" class="absolute top-4 left-4 z-10 px-gutter-sm py-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm uppercase tracking-wide shadow-lg">Category</span>
+        <div class="aspect-square lg:aspect-[4/5] overflow-hidden bg-light-surface-container">
           <img id="mainImage" src="" alt="" itemprop="image" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
         </div>
       </div>
-      <div class="grid grid-cols-4 gap-3 mt-4" id="thumbContainer"></div>
+      <div class="grid grid-cols-4 gap-gutter-sm mt-gutter-md" id="thumbContainer"></div>
     </div>
 
     <!-- INFO -->
-    <div class="space-y-6">
-      <div id="productCategoryLabel" class="inline-flex items-center gap-3 text-xs font-extrabold uppercase tracking-widest text-brand-lime">
-        <span class="w-2 h-2 rounded-full bg-brand-lime"></span>
-        <span id="categoryLabelText">Category</span>
-      </div>
-
-      <h1 id="productTitle" class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.05]" itemprop="name">Product Name</h1>
-
-      <div id="productSkuWrapper" class="hidden text-[11px] font-semibold uppercase tracking-widest text-gray-500">
-        SKU: <span id="productSku" class="font-mono text-gray-300">—</span>
-      </div>
-
-      <div id="ratingWrapper" class="hidden flex items-center gap-3" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
-        <div class="flex text-amber-400 text-sm gap-1" aria-label="Product rating">
-          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-alt"></i>
+    <div class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-md">
+        <div id="productCategoryLabel" class="inline-flex items-center gap-gutter-sm self-start">
+          <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+          <span id="categoryLabelText" class="font-mono text-mono-sm text-light-primary uppercase">Category</span>
         </div>
-        <span id="productRating" class="text-xs text-gray-400 font-medium">
-          <span itemprop="ratingValue">4.8</span> · <span itemprop="reviewCount">127</span> reviews
-        </span>
+
+        <h1 id="productTitle" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface tracking-tight text-balance" itemprop="name">Product Name</h1>
+
+        <div id="productSkuWrapper" class="hidden font-mono text-mono-sm text-light-on-surface-variant uppercase tracking-wide">
+          SKU: <span id="productSku" class="text-light-on-surface">—</span>
+        </div>
+
+        <div id="ratingWrapper" class="hidden flex items-center gap-gutter-sm" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+          <div class="flex text-amber-500 text-sm gap-0.5" aria-label="Product rating">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star_half</span>
+          </div>
+          <span id="productRating" class="font-body text-body-sm text-light-on-surface-variant">
+            <span itemprop="ratingValue">4.8</span> · <span itemprop="reviewCount">127</span> reviews
+          </span>
+        </div>
+
+        <p id="productDescription" class="font-body text-body-md text-light-on-surface-variant text-pretty" itemprop="description">Product description loading...</p>
+
+        <div id="productFeatures" class="flex flex-wrap gap-gutter-sm" role="list"></div>
       </div>
 
-      <p id="productDescription" class="text-gray-300 text-sm sm:text-base leading-relaxed" itemprop="description">Product description loading...</p>
-
-      <div id="productFeatures" class="flex flex-wrap gap-2" role="list"></div>
-
-      <div class="flex flex-wrap gap-3 pt-2 pb-6 border-b border-white/10">
-        <a href="contact.html" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 shadow-glow inline-flex items-center gap-3">
-          Request a Quote <i class="fa-solid fa-arrow-right"></i>
+      <div class="flex flex-wrap gap-gutter-sm pb-gutter-lg border-b border-light-outline-variant">
+        <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Request a Quote</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
         </a>
-        <a href="products.html" class="px-7 py-3.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm transition-all inline-flex items-center gap-3">
-          <i class="fa-solid fa-arrow-left"></i> Back to Products
+        <a href="products.html" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-on-surface border border-light-outline px-gutter-lg py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Products</span>
         </a>
       </div>
 
-      <div class="grid grid-cols-2 gap-4">
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-bolt"></i></div>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-12 h-12 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">category</span>
+          </div>
           <div>
-            <div class="text-[10px] font-extrabold uppercase tracking-widest text-gray-500">Category</div>
-            <div id="metaCategory" class="text-sm font-bold text-white">—</div>
+            <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Category</div>
+            <div id="metaCategory" class="font-title text-title-md text-light-on-surface">—</div>
           </div>
         </div>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-box"></i></div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-12 h-12 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+          </div>
           <div>
-            <div class="text-[10px] font-extrabold uppercase tracking-widest text-gray-500">Availability</div>
-            <div id="metaAvailability" class="text-sm font-bold text-white" itemprop="availability">In Stock</div>
+            <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Availability</div>
+            <div id="metaAvailability" class="font-title text-title-md text-light-on-surface" itemprop="availability">In Stock</div>
           </div>
         </div>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-truck"></i></div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-12 h-12 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span>
+          </div>
           <div>
-            <div class="text-[10px] font-extrabold uppercase tracking-widest text-gray-500">Delivery</div>
-            <div id="metaDelivery" class="text-sm font-bold text-white">—</div>
+            <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Delivery</div>
+            <div id="metaDelivery" class="font-title text-title-md text-light-on-surface">—</div>
           </div>
         </div>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-base shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-12 h-12 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+          </div>
           <div>
-            <div class="text-[10px] font-extrabold uppercase tracking-widest text-gray-500">Certification</div>
-            <div id="metaCertification" class="text-sm font-bold text-white">—</div>
+            <div class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Certification</div>
+            <div id="metaCertification" class="font-title text-title-md text-light-on-surface">—</div>
           </div>
         </div>
       </div>
@@ -251,26 +330,34 @@ tailwind.config = {
 </section>
 
 <!-- ================= TABS ================= -->
-<section class="py-16 bg-brand-dark border-t border-white/5">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex gap-1 overflow-x-auto border-b border-white/10 mb-10" style="scrollbar-width:none;" role="tablist" aria-label="Product information tabs">
-      <button class="tab-btn active whitespace-nowrap px-5 sm:px-7 py-4 text-sm font-bold text-brand-lime border-b-2 border-brand-lime transition-all" data-tab="description" role="tab" aria-selected="true">Description</button>
-      <button class="tab-btn whitespace-nowrap px-5 sm:px-7 py-4 text-sm font-bold text-gray-400 hover:text-white border-b-2 border-transparent transition-all" data-tab="specs" role="tab" aria-selected="false">Specifications</button>
-      <button class="tab-btn whitespace-nowrap px-5 sm:px-7 py-4 text-sm font-bold text-gray-400 hover:text-white border-b-2 border-transparent transition-all" data-tab="features" role="tab" aria-selected="false">Features</button>
-      <button class="tab-btn whitespace-nowrap px-5 sm:px-7 py-4 text-sm font-bold text-gray-400 hover:text-white border-b-2 border-transparent transition-all" data-tab="applications" role="tab" aria-selected="false">Applications</button>
+<section class="py-section lg:py-section-lg bg-light-surface border-t border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+    <div class="flex gap-gutter-lg overflow-x-auto border-b border-light-outline-variant mb-gutter-xl" style="scrollbar-width:none;" role="tablist" aria-label="Product information tabs">
+      <button class="tab-btn active whitespace-nowrap pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change" data-tab="description" role="tab" aria-selected="true">
+        <span data-design-text-token="label-lg">Description</span>
+      </button>
+      <button class="tab-btn whitespace-nowrap pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-tab="specs" role="tab" aria-selected="false">
+        <span data-design-text-token="label-lg">Specifications</span>
+      </button>
+      <button class="tab-btn whitespace-nowrap pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-tab="features" role="tab" aria-selected="false">
+        <span data-design-text-token="label-lg">Features</span>
+      </button>
+      <button class="tab-btn whitespace-nowrap pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-tab="applications" role="tab" aria-selected="false">
+        <span data-design-text-token="label-lg">Applications</span>
+      </button>
     </div>
 
     <div class="tab-panel active" id="tab-description" role="tabpanel">
-      <div class="max-w-3xl space-y-4">
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Product Description</h2>
+      <div class="max-w-3xl flex flex-col gap-gutter-md">
+        <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Product Description</h2>
         <div id="tabDescriptionContent" class="rich-text"></div>
       </div>
     </div>
 
     <div class="tab-panel" id="tab-specs" role="tabpanel">
-      <div class="max-w-3xl space-y-4">
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-6">Technical Specifications</h2>
-        <div class="rounded-3xl bg-brand-cardBg border border-white/10 overflow-hidden">
+      <div class="max-w-3xl flex flex-col gap-gutter-md">
+        <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Technical Specifications</h2>
+        <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
           <table class="w-full" itemscope itemtype="https://schema.org/PropertyValue">
             <tbody id="specsTableBody"></tbody>
           </table>
@@ -279,17 +366,17 @@ tailwind.config = {
     </div>
 
     <div class="tab-panel" id="tab-features" role="tabpanel">
-      <div class="space-y-6">
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Key Features</h2>
-        <div id="featuresGrid" class="grid sm:grid-cols-2 gap-4"></div>
+      <div class="flex flex-col gap-gutter-lg">
+        <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Key Features</h2>
+        <div id="featuresGrid" class="grid sm:grid-cols-2 gap-gutter-md"></div>
       </div>
     </div>
 
     <div class="tab-panel" id="tab-applications" role="tabpanel">
-      <div class="max-w-3xl space-y-4">
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Applications</h2>
-        <p id="applicationsIntro" class="text-gray-300 text-sm leading-relaxed mb-6"></p>
-        <div class="rounded-3xl bg-brand-cardBg border border-white/10 overflow-hidden">
+      <div class="max-w-3xl flex flex-col gap-gutter-md">
+        <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Applications</h2>
+        <p id="applicationsIntro" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+        <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
           <table class="w-full">
             <tbody id="applicationsTableBody"></tbody>
           </table>
@@ -300,33 +387,32 @@ tailwind.config = {
 </section>
 
 <!-- ================= RELATED PRODUCTS ================= -->
-<section class="py-20 bg-brand-dark border-t border-white/5 relative overflow-hidden">
-  <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-brand-lime/5 rounded-full blur-3xl pointer-events-none"></div>
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-    <div class="text-center max-w-2xl mx-auto mb-14 space-y-4">
-      <span class="px-4 py-1.5 rounded-full glass-pill text-brand-lime font-bold text-xs uppercase tracking-wider border border-brand-lime/20 inline-flex items-center gap-2">Related Products</span>
-      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">You May Also Like</h2>
-      <p class="text-gray-400 text-sm">Explore other products from our catalog.</p>
+<section class="py-section lg:py-section-lg bg-light-surface-container-low border-t border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+    <div class="flex flex-col gap-gutter-sm max-w-2xl">
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Related Products</span>
+      <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">You May Also Like</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant">Explore other products from our catalog.</p>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="relatedProductsGrid"></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md" id="relatedProductsGrid"></div>
   </div>
 </section>
 
 <!-- ================= CTA ================= -->
-<section class="py-20 bg-slate-900 border-t border-white/10">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-cardBg via-brand-dark to-slate-900 border border-white/10 p-8 sm:p-14 text-center">
-      <div class="absolute top-0 right-0 w-96 h-96 bg-brand-lime/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="relative z-10 space-y-4 max-w-2xl mx-auto">
-        <h2 id="ctaTitle" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Interested In This Product?</h2>
-        <p id="ctaDescription" class="text-gray-400 text-sm leading-relaxed">Contact our team today to discuss your requirements and get a personalized quote for your operation.</p>
-        <div class="flex flex-wrap gap-3 justify-center pt-4">
-          <a href="contact.html" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all duration-300 shadow-glow inline-flex items-center gap-3">
-            Request a Quote <i class="fa-solid fa-arrow-right"></i>
+<section class="py-section lg:py-section-lg bg-light-surface border-t border-light-outline-variant">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin">
+    <div class="relative rounded-sm overflow-hidden bg-charcoal border border-charcoal-muted p-gutter-xl text-center">
+      <div class="relative z-10 flex flex-col gap-gutter-md max-w-2xl mx-auto items-center">
+        <h2 id="ctaTitle" class="font-display text-display-md-mobile lg:text-display-md text-on-charcoal text-balance">Interested In This Product?</h2>
+        <p id="ctaDescription" class="font-body text-body-md text-on-charcoal-muted text-pretty">Contact our team today to discuss your requirements and get a personalized quote for your operation.</p>
+        <div class="flex flex-wrap gap-gutter-sm justify-center pt-gutter-sm">
+          <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm bg-terracotta-accent text-on-terracotta-accent px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+            <span data-design-text-token="label-lg">Request a Quote</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
           </a>
-          <a href="products.html" class="px-7 py-3.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm transition-all inline-flex items-center gap-3">
-            <i class="fa-solid fa-th-large"></i> Browse All Products
+          <a href="products.html" class="inline-flex items-center justify-center gap-gutter-sm bg-charcoal/60 text-on-charcoal border border-on-charcoal-muted/40 px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-charcoal-muted">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Browse All Products</span>
           </a>
         </div>
       </div>
@@ -336,56 +422,49 @@ tailwind.config = {
 </main>
 
 <!-- ================= FOOTER ================= -->
-<footer class="bg-brand-dark text-gray-400 py-16 border-t border-white/5 text-xs">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid md:grid-cols-12 gap-10">
-      <div class="md:col-span-4 space-y-4">
-        <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-16 w-auto" />
-        <p class="text-gray-400 leading-relaxed">Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.</p>
-        <div class="flex gap-3 text-base">
-          <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" aria-label="X (Twitter)" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/5 hover:bg-brand-lime hover:text-brand-dark flex items-center justify-center transition-colors border border-white/10"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-      </div>
-      <div class="md:col-span-2">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Branches</h3>
-        <ul class="space-y-2">
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Geita</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Mwanza</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Musoma (MMG)</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Dar es Salaam</a></li>
-          <li><a href="#" class="hover:text-brand-lime transition-colors">Tanga · Dodoma · Nzega</a></li>
-        </ul>
-      </div>
-      <div class="md:col-span-2">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Quick Links</h3>
-        <ul class="space-y-2">
-          <li><a href="index.html" class="hover:text-brand-lime transition-colors">Home</a></li>
-          <li><a href="products.html" class="hover:text-brand-lime transition-colors">Products</a></li>
-          <li><a href="index.html#services" class="hover:text-brand-lime transition-colors">Services</a></li>
-          <li><a href="index.html#divisions" class="hover:text-brand-lime transition-colors">Divisions</a></li>
-          <li><a href="contact.html" class="hover:text-brand-lime transition-colors">Contact</a></li>
-        </ul>
-      </div>
-      <div class="md:col-span-4">
-        <h3 class="text-white font-extrabold uppercase text-[11px] tracking-widest mb-4">Stay Connected</h3>
-        <p class="mb-4">Get updates on our solutions and news.</p>
-        <form class="flex gap-2 bg-white/5 border border-white/10 rounded-full p-1" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-          <input type="email" placeholder="Your email" required class="flex-1 bg-transparent px-4 py-2 text-xs text-white outline-none" />
-          <button type="submit" class="px-5 py-2 rounded-full bg-brand-lime text-brand-dark font-extrabold text-xs hover:bg-brand-limeHover transition-colors">Join</button>
-        </form>
-        <p class="mt-4 text-xs"><i class="fa-solid fa-phone text-brand-lime"></i> +255 679 746 702 · +27 76 896 8767</p>
-      </div>
+<footer class="bg-charcoal text-on-charcoal-muted py-section border-t border-charcoal-muted">
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+    <div class="md:col-span-4 flex flex-col gap-gutter-md">
+      <img src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1787124270/kiligrouplogo.png" alt="Kilimanjaro Group" class="h-16 w-auto" width="200" height="64" />
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted text-pretty">
+        Head Office: P.O. Box 533, Mhongoro Street, Mbulu Msalabani, Kahama, Mwanza.
+      </p>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">EST. 2011 · KAHAMA, TANZANIA</span>
     </div>
-    <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-      <span>© 2026 Kilimanjaro Group. All rights reserved.</span>
-      <span class="flex gap-4">
-        <a href="privacy.html" class="hover:text-brand-lime transition-colors">Privacy</a>
-        <a href="terms.html" class="hover:text-brand-lime transition-colors">Terms</a>
-        
-        <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="hover:text-brand-lime transition-colors">Staff Login</a>
-      </span>
+
+    <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Branches</span>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Geita</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mwanza</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Musoma (MMG)</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Dar es Salaam</a>
+      <a href="#" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Tanga · Dodoma · Nzega</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Quick Links</span>
+      <a href="index.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Home</a>
+      <a href="products.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Products</a>
+      <a href="chemicals.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Mining Chemicals</a>
+      <a href="supplies.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Equipment &amp; Supplies</a>
+      <a href="logistics.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Logistics &amp; Transport</a>
+      <a href="contact.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Contact</a>
+    </div>
+
+    <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-charcoal uppercase">Contact</span>
+      <a href="tel:+255679746702" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">+255 679 746 702</a>
+      <a href="mailto:info@kilimanjaroexplosives.co.tz" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">info@kilimanjaroexplosives.co.tz</a>
+      <a href="https://webmail.kilimanjarogroupltd.co.tz" target="_blank" rel="noopener" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Staff Login</a>
+      <a href="https://bufqcwcicvwknpyrofhc.supabase.co/storage/v1/object/public/documents/company%20profile/kilimanjaro%20CPv2.pdf-compressed.pdf" download="Kilimanjaro-Group-Company-Profile.pdf" target="_blank" rel="noopener" class="font-body text-body-sm text-light-primary hover:underline">Download Company Profile</a>
+    </div>
+  </div>
+
+  <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin mt-gutter-xl pt-gutter-md border-t border-charcoal-muted flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-charcoal-muted">© 2026 Kilimanjaro Group. All rights reserved.</span>
+    <div class="flex items-center gap-gutter-md">
+      <a href="privacy.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Privacy</a>
+      <a href="terms.html" class="font-body text-body-sm text-on-charcoal-muted hover:text-on-charcoal">Terms</a>
     </div>
   </div>
 </footer>
@@ -394,21 +473,21 @@ tailwind.config = {
 <div id="fab-container" class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
   <div id="fab-actions" class="flex flex-col items-end gap-3 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
     <a id="fabWhatsapp" href="https://wa.me/255677800002" target="_blank" rel="noopener" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">WhatsApp Us</span>
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">WhatsApp Us</span>
       <span class="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
       </span>
     </a>
     <a href="tel:+255677800002" class="group flex items-center gap-3">
-      <span class="px-4 py-2 rounded-full bg-white text-slate-800 text-xs font-bold shadow-lg border border-slate-200 whitespace-nowrap">Call Us</span>
-      <span class="w-12 h-12 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-        <i class="fa-solid fa-phone text-lg"></i>
+      <span class="px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface text-xs font-bold shadow-lg border border-light-outline-variant whitespace-nowrap">Call Us</span>
+      <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call</span>
       </span>
     </a>
   </div>
   <button id="fab-toggle" aria-label="Contact options" aria-expanded="false"
-          class="w-14 h-14 rounded-full bg-brand-lime text-brand-dark flex items-center justify-center shadow-glow hover:scale-110 transition-transform relative">
-    <i id="fab-icon" class="fa-solid fa-headset text-xl transition-transform duration-300"></i>
+          class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-lg hover:scale-110 transition-transform relative">
+    <span id="fab-icon" class="material-symbols-outlined text-[26px] transition-transform duration-300" aria-hidden="true">headset_mic</span>
   </button>
 </div>
 
@@ -419,8 +498,8 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 const SITE_URL = 'https://kilimanjarogroupltd.co.tz';
-const FALLBACK_IMG = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1000';
-const FALLBACK_BANNER = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1600';
+const FALLBACK_IMG = 'https://res.cloudinary.com/dp7piqlbe/image/upload/v1786977658/blasts_pdt8zc.webp';
+const FALLBACK_BANNER = 'https://res.cloudinary.com/dp7piqlbe/image/upload/v1786977658/blasts_pdt8zc.webp';
 
 /* ---------- Helpers ---------- */
 function getParam(name) { return new URLSearchParams(window.location.search).get(name); }
@@ -445,53 +524,54 @@ function availabilitySchema(a) {
 }
 function categoryIcon(slug) {
   const s = (slug || '').toLowerCase();
-  if (s.includes('explosive')) return 'fa-bomb';
-  if (s.includes('chemical')) return 'fa-flask';
-  if (s.includes('supplies') || s.includes('supply')) return 'fa-tools';
-  if (s.includes('equipment')) return 'fa-tools';
-  if (s.includes('safety')) return 'fa-shield-halved';
-  return 'fa-box';
+  if (s.includes('explosive')) return 'bomb';
+  if (s.includes('chemical')) return 'science';
+  if (s.includes('supplies') || s.includes('supply')) return 'construction';
+  if (s.includes('equipment')) return 'precision_manufacturing';
+  if (s.includes('safety')) return 'health_and_safety';
+  if (s.includes('logistic')) return 'local_shipping';
+  return 'inventory_2';
 }
 
-/* Keyword → icon mapping for feature cards (schema has no icon column) */
+/* Keyword → Material Symbol icon mapping for feature cards */
 const FEATURE_ICON_MAP = [
-  [/water|resistan|moisture|flood/i, 'fa-droplet'],
-  [/velocity|speed|fast|rapid/i, 'fa-bolt'],
-  [/fragment|rock break|uniform/i, 'fa-mountain'],
-  [/safe|secur|protect/i, 'fa-shield-halved'],
-  [/deliver|logistic|transport|on-?site/i, 'fa-truck-fast'],
-  [/cost|value|economic|efficien/i, 'fa-gem'],
-  [/size|dimension|range|diameter/i, 'fa-ruler'],
-  [/precis|accurate|consistent|quality/i, 'fa-bullseye'],
-  [/pack|handl|ergonomic|load/i, 'fa-box'],
-  [/electronic|program|chip|digital/i, 'fa-microchip'],
-  [/wire|connect|cable|plug/i, 'fa-plug'],
-  [/clock|time|delay|timing/i, 'fa-clock'],
-  [/certif|standard|compliance|iso|ansi/i, 'fa-certificate'],
-  [/comfort|ergonomic|fit/i, 'fa-smile'],
-  [/visib|reflect|high-?vis/i, 'fa-eye'],
-  [/detect|gas|monitor|sensor/i, 'fa-gas-pump'],
-  [/fall|harness|anchor|lifeline/i, 'fa-harness'],
-  [/emergency|first aid|response/i, 'fa-kit-medical'],
-  [/fire|extinguish|flame/i, 'fa-fire'],
-  [/sign|label|barrier|warning/i, 'fa-sign'],
-  [/support|expert|advice|consult/i, 'fa-headset'],
-  [/durable|heavy duty|robust|long life/i, 'fa-shield'],
-  [/perform|high perf/i, 'fa-chart-line'],
-  [/tool|wrench|equipment/i, 'fa-tools'],
-  [/clean|environment|green|eco|sustain/i, 'fa-leaf'],
-  [/recover|yield|extract|adsorb/i, 'fa-chart-line'],
-  [/purity|pure|grade/i, 'fa-flask'],
-  [/hardness|hard|attrition/i, 'fa-cube'],
-  [/selective|select|precise/i, 'fa-shield'],
-  [/range|wide|multiple|various/i, 'fa-layer-group'],
-  [/gold|precious|metal/i, 'fa-gem'],
-  [/copper|zinc|nickel|lead/i, 'fa-copper']
+  [/water|resistan|moisture|flood/i, 'water_drop'],
+  [/velocity|speed|fast|rapid/i, 'bolt'],
+  [/fragment|rock break|uniform/i, 'terrain'],
+  [/safe|secur|protect/i, 'shield'],
+  [/deliver|logistic|transport|on-?site/i, 'local_shipping'],
+  [/cost|value|economic|efficien/i, 'savings'],
+  [/size|dimension|range|diameter/i, 'straighten'],
+  [/precis|accurate|consistent|quality/i, 'track_changes'],
+  [/pack|handl|ergonomic|load/i, 'inventory_2'],
+  [/electronic|program|chip|digital/i, 'memory'],
+  [/wire|connect|cable|plug/i, 'cable'],
+  [/clock|time|delay|timing/i, 'schedule'],
+  [/certif|standard|compliance|iso|ansi/i, 'verified'],
+  [/comfort|ergonomic|fit/i, 'sentiment_satisfied'],
+  [/visib|reflect|high-?vis/i, 'visibility'],
+  [/detect|gas|monitor|sensor/i, 'sensors'],
+  [/fall|harness|anchor|lifeline/i, 'safety_check'],
+  [/emergency|first aid|response/i, 'medical_services'],
+  [/fire|extinguish|flame/i, 'local_fire_department'],
+  [/sign|label|barrier|warning/i, 'warning'],
+  [/support|expert|advice|consult/i, 'support_agent'],
+  [/durable|heavy duty|robust|long life/i, 'shield'],
+  [/perform|high perf/i, 'trending_up'],
+  [/tool|wrench|equipment/i, 'construction'],
+  [/clean|environment|green|eco|sustain/i, 'eco'],
+  [/recover|yield|extract|adsorb/i, 'trending_up'],
+  [/purity|pure|grade/i, 'science'],
+  [/hardness|hard|attrition/i, 'diamond'],
+  [/selective|select|precise/i, 'shield'],
+  [/range|wide|multiple|various/i, 'layers'],
+  [/gold|precious|metal/i, 'diamond'],
+  [/copper|zinc|nickel|lead/i, 'hexagon']
 ];
 function iconForFeature(text) {
-  if (!text) return 'fa-check';
+  if (!text) return 'check';
   for (const [re, icon] of FEATURE_ICON_MAP) if (re.test(text)) return icon;
-  return 'fa-check';
+  return 'check';
 }
 
 /* ---------- Mobile Menu / FAB ---------- */
@@ -529,9 +609,13 @@ function initTabs() {
   tabBtns.forEach(btn => {
     btn.addEventListener('click', function() {
       const tabId = this.getAttribute('data-tab');
-      tabBtns.forEach(b => { b.classList.remove('text-brand-lime','border-brand-lime'); b.classList.add('text-gray-400','border-transparent'); b.setAttribute('aria-selected','false'); });
-      this.classList.add('text-brand-lime','border-brand-lime');
-      this.classList.remove('text-gray-400','border-transparent');
+      tabBtns.forEach(b => {
+        b.classList.remove('text-light-primary','border-light-primary');
+        b.classList.add('text-light-on-surface-variant','border-transparent');
+        b.setAttribute('aria-selected','false');
+      });
+      this.classList.add('text-light-primary','border-light-primary');
+      this.classList.remove('text-light-on-surface-variant','border-transparent');
       this.setAttribute('aria-selected','true');
       tabPanels.forEach(panel => panel.classList.remove('active'));
       document.getElementById('tab-' + tabId).classList.add('active');
@@ -575,7 +659,6 @@ function injectJsonLd(product, productUrl, relatedItems) {
     : [image];
   const brand = 'Kilimanjaro Group Ltd';
 
-  /* Product schema */
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -595,10 +678,8 @@ function injectJsonLd(product, productUrl, relatedItems) {
       "seller": { "@type": "Organization", "name": brand }
     }
   };
-  /* Clean undefined */
   Object.keys(productSchema).forEach(k => productSchema[k] === undefined && delete productSchema[k]);
 
-  /* Breadcrumb */
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -610,7 +691,6 @@ function injectJsonLd(product, productUrl, relatedItems) {
     ]
   };
 
-  /* Organization */
   const orgSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -648,7 +728,7 @@ function renderGallery(product) {
   mainImage.alt = product.name;
 
   thumbContainer.innerHTML = gallery.map((src, i) => `
-    <button class="thumb ${i === 0 ? 'active border-brand-lime' : 'border-white/10 hover:border-brand-lime/60'} relative rounded-2xl overflow-hidden border-2 aspect-square bg-brand-cardBg transition-all" data-src="${escapeAttr(src)}" aria-label="View image ${i+1}">
+    <button class="thumb ${i === 0 ? 'active border-light-primary' : 'border-light-outline-variant hover:border-light-primary'} relative rounded-sm overflow-hidden border-2 aspect-square bg-light-surface-container transition-colors" data-src="${escapeAttr(src)}" aria-label="View image ${i+1}">
       <img src="${escapeAttr(src)}" alt="${escapeAttr(product.name)} — view ${i+1}" class="w-full h-full object-cover" loading="lazy" />
     </button>
   `).join('');
@@ -656,9 +736,9 @@ function renderGallery(product) {
   const thumbs = thumbContainer.querySelectorAll('.thumb');
   thumbs.forEach(thumb => {
     thumb.addEventListener('click', function() {
-      thumbs.forEach(t => { t.classList.remove('border-brand-lime'); t.classList.add('border-white/10'); });
-      this.classList.remove('border-white/10');
-      this.classList.add('border-brand-lime');
+      thumbs.forEach(t => { t.classList.remove('border-light-primary'); t.classList.add('border-light-outline-variant'); });
+      this.classList.remove('border-light-outline-variant');
+      this.classList.add('border-light-primary');
       const newSrc = this.getAttribute('data-src');
       mainImage.style.opacity = '0';
       setTimeout(() => { mainImage.src = newSrc; mainImage.style.opacity = '1'; }, 150);
@@ -678,88 +758,77 @@ function renderProduct(product) {
   setText('galleryCategoryBadge', catName);
 
   document.getElementById('productCategoryLabel').innerHTML =
-    `<span class="w-2 h-2 rounded-full bg-brand-lime"></span><span>${escapeHtml(catName)}</span>`;
+    `<span class="w-2 h-2 rounded-full bg-light-primary"></span><span class="font-mono text-mono-sm text-light-primary uppercase">${escapeHtml(catName)}</span>`;
 
   setText('productTitle', product.name);
 
-  // SKU
   if (product.sku) {
     document.getElementById('productSku').textContent = product.sku;
     document.getElementById('productSkuWrapper').classList.remove('hidden');
   }
 
-  // Short description
   setText('productDescription', product.short_description || '');
 
-  // Feature pills (top 4-6 from catalog_product_features)
   const pills = (product._features || []).slice(0, 6);
   document.getElementById('productFeatures').innerHTML = pills.map(f =>
-    `<span role="listitem" class="px-4 py-2 rounded-full bg-brand-lime/10 border border-brand-lime/20 text-xs font-bold text-brand-lime inline-flex items-center gap-2">
-      <i class="fa-solid fa-check text-[10px]"></i> ${escapeHtml(f)}
+    `<span role="listitem" class="px-gutter-sm py-1 rounded-sm bg-light-primary/10 border border-light-primary/20 font-mono text-mono-sm text-light-primary inline-flex items-center gap-gutter-xs">
+      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span> ${escapeHtml(f)}
     </span>`
   ).join('');
 
-  // Meta grid
   setText('metaCategory', catName);
   setText('metaAvailability', availabilityLabel(product.availability));
   setText('metaDelivery', product.delivery_time || 'On request');
   setText('metaCertification', product.certification || 'International');
 
-  // Description tab (HTML from description_html)
   const descHtml = product.description_html && product.description_html.trim().length
     ? product.description_html
     : `<p>${escapeHtml(product.short_description || '')}</p>`;
   document.getElementById('tabDescriptionContent').innerHTML = descHtml;
 
-  // Specs tab
   const specs = product._specs || [];
   document.getElementById('specsTableBody').innerHTML = specs.length
     ? specs.map(s => `
-        <tr class="border-b border-white/5">
-          <td class="py-4 px-5 text-xs font-extrabold uppercase tracking-widest text-gray-500 w-2/5">${escapeHtml(s.spec_name)}</td>
-          <td class="py-4 px-5 text-sm text-gray-200">${escapeHtml(s.spec_value)}</td>
+        <tr class="border-b border-light-outline-variant last:border-b-0">
+          <td class="py-gutter-md px-gutter-lg font-mono text-mono-sm text-light-on-surface-variant uppercase w-2/5">${escapeHtml(s.spec_name)}</td>
+          <td class="py-gutter-md px-gutter-lg font-body text-body-md text-light-on-surface">${escapeHtml(s.spec_value)}</td>
         </tr>`).join('')
-    : `<tr><td class="py-6 px-5 text-sm text-gray-400 text-center" colspan="2">No specifications available.</td></tr>`;
+    : `<tr><td class="py-gutter-lg px-gutter-lg font-body text-body-md text-light-on-surface-variant text-center" colspan="2">No specifications available.</td></tr>`;
 
-  // Features tab (icon cards)
   const featureItems = product._features || [];
   document.getElementById('featuresGrid').innerHTML = featureItems.length
     ? featureItems.map(f => {
         const icon = iconForFeature(f);
         return `
-          <div class="group rounded-3xl bg-brand-cardBg border border-white/10 hover:border-brand-lime/40 p-6 flex gap-4 transition-all">
-            <div class="w-12 h-12 rounded-2xl bg-brand-lime/10 border border-brand-lime/20 text-brand-lime flex items-center justify-center text-lg shrink-0 group-hover:bg-brand-lime group-hover:text-brand-dark transition-colors">
-              <i class="fa-solid ${escapeAttr(icon)}"></i>
+          <div class="group rounded-sm bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-lg flex gap-gutter-md transition-colors">
+            <div class="w-12 h-12 rounded-sm bg-light-primary/10 border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0 group-hover:bg-light-primary group-hover:text-light-on-primary transition-colors">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">${escapeAttr(icon)}</span>
             </div>
-            <div>
-              <h3 class="text-base font-extrabold text-white mb-1">${escapeHtml(f)}</h3>
-              <p class="text-xs text-gray-400 leading-relaxed">${escapeHtml(product.name)} — ${escapeHtml(f.toLowerCase())}.</p>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface">${escapeHtml(f)}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(product.name)} — ${escapeHtml(f.toLowerCase())}.</p>
             </div>
           </div>`;
       }).join('')
-    : `<p class="text-sm text-gray-400">No feature details available.</p>`;
+    : `<p class="font-body text-body-md text-light-on-surface-variant">No feature details available.</p>`;
 
-  // Applications tab
   const apps = product._applications || [];
   setText('applicationsIntro',
     `Our ${product.name} are ideal for a wide range of applications in the mining and construction industries, including:`);
   document.getElementById('applicationsTableBody').innerHTML = apps.length
     ? apps.map(a => `
-        <tr class="border-b border-white/5">
-          <td class="py-4 px-5 text-sm font-extrabold text-white w-2/5">${escapeHtml(a.title)}</td>
-          <td class="py-4 px-5 text-sm text-gray-300">${escapeHtml(a.description || '')}</td>
+        <tr class="border-b border-light-outline-variant last:border-b-0">
+          <td class="py-gutter-md px-gutter-lg font-title text-title-md text-light-on-surface w-2/5">${escapeHtml(a.title)}</td>
+          <td class="py-gutter-md px-gutter-lg font-body text-body-sm text-light-on-surface-variant">${escapeHtml(a.description || '')}</td>
         </tr>`).join('')
-    : `<tr><td class="py-6 px-5 text-sm text-gray-400 text-center" colspan="2">No applications listed.</td></tr>`;
+    : `<tr><td class="py-gutter-lg px-gutter-lg font-body text-body-md text-light-on-surface-variant text-center" colspan="2">No applications listed.</td></tr>`;
 
-  // CTA
   setText('ctaTitle', `Interested In ${product.name}?`);
   setText('ctaDescription', `Contact our team today to discuss your ${catName.toLowerCase()} requirements and get a personalized quote for your operation.`);
 
-  // FAB WhatsApp
   document.getElementById('fabWhatsapp').href =
     `https://wa.me/255677800002?text=${encodeURIComponent(`Hello Kilimanjaro Group, I'd like to inquire about ${product.name}.`)}`;
 
-  // Tab titles
   document.querySelector('#tab-specs h2').textContent = `${product.name} Specifications`;
   document.querySelector('#tab-features h2').textContent = `${product.name} Key Features`;
   document.querySelector('#tab-applications h2').textContent = `${product.name} Applications`;
@@ -777,17 +846,21 @@ function renderRelated(items) {
     const img = p.featured_image_url || FALLBACK_IMG;
     const cat = p.category?.name || 'Product';
     return `
-      <a href="product-details.html?id=${encodeURIComponent(p.id)}" class="group bg-brand-cardBg rounded-3xl overflow-hidden border border-white/10 hover:border-brand-lime/50 transition-all duration-300 hover:-translate-y-2 shadow-xl">
-        <div class="h-44 overflow-hidden relative">
-          <img src="${escapeAttr(img)}" alt="${escapeAttr(p.name)}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
-          <div class="absolute inset-0 bg-gradient-to-t from-brand-cardBg via-transparent to-transparent"></div>
-          <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-lime text-brand-dark text-[10px] font-extrabold uppercase tracking-wide">${escapeHtml(cat)}</span>
+      <a href="product-details.html?id=${encodeURIComponent(p.id)}" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary">
+        <div>
+          <div class="aspect-[4/3] bg-light-surface-container overflow-hidden border-b border-light-outline-variant relative">
+            <img src="${escapeAttr(img)}" alt="${escapeAttr(p.name)}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+            <span class="absolute top-4 left-4 px-gutter-sm py-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm uppercase tracking-wide">${escapeHtml(cat)}</span>
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-display text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">${escapeHtml(p.name)}</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">${escapeHtml(p.short_description || '')}</p>
+          </div>
         </div>
-        <div class="p-5">
-          <h3 class="text-base font-extrabold text-white mb-2 group-hover:text-brand-lime transition-colors">${escapeHtml(p.name)}</h3>
-          <p class="text-xs text-gray-400 leading-relaxed mb-4">${escapeHtml(p.short_description || '')}</p>
-          <span class="text-xs font-bold text-brand-lime inline-flex items-center gap-2 group-hover:translate-x-1 transition-transform">
-            View Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+        <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+          <span class="font-label text-label-md text-light-primary inline-flex items-center gap-gutter-xs group-hover:gap-gutter-sm transition-all">
+            <span data-design-text-token="label-md">View Details</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
           </span>
         </div>
       </a>
@@ -798,14 +871,15 @@ function renderRelated(items) {
 /* ---------- Error state ---------- */
 function showError(message) {
   document.querySelector('main').innerHTML = `
-    <section class="pt-40 pb-24 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="inline-flex w-20 h-20 rounded-2xl bg-red-500/10 border border-red-500/20 items-center justify-center text-red-400 text-3xl mb-6">
-        <i class="fa-solid fa-triangle-exclamation"></i>
+    <section class="py-section lg:py-section-lg max-w-3xl mx-auto px-gutter-lg lg:px-page-margin text-center">
+      <div class="inline-flex w-20 h-20 rounded-sm bg-light-error-container border border-light-error/20 items-center justify-center text-light-error mb-gutter-lg">
+        <span class="material-symbols-outlined text-[40px]" aria-hidden="true">error</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">Product Not Found</h1>
-      <p class="text-gray-400 text-sm mb-8">${escapeHtml(message)}</p>
-      <a href="products.html" class="px-7 py-3.5 rounded-full bg-brand-lime hover:bg-brand-limeHover text-brand-dark font-extrabold text-sm transition-all shadow-glow inline-flex items-center gap-3">
-        <i class="fa-solid fa-arrow-left"></i> Back to Products
+      <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface tracking-tight mb-gutter-sm">Product Not Found</h1>
+      <p class="font-body text-body-md text-light-on-surface-variant mb-gutter-xl">${escapeHtml(message)}</p>
+      <a href="products.html" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Back to Products</span>
       </a>
     </section>
   `;
@@ -851,7 +925,6 @@ function showError(message) {
     return;
   }
 
-  /* Fetch specs, features, applications in parallel */
   const [specsRes, featsRes, appsRes, relatedRes] = await Promise.all([
     db.from('catalog_product_specs').select('spec_name, spec_value, display_order').eq('product_id', product.id).order('display_order'),
     db.from('catalog_product_features').select('feature_text, display_order').eq('product_id', product.id).order('display_order'),
@@ -870,7 +943,6 @@ function showError(message) {
 
   let related = relatedRes.data || [];
 
-  /* If fewer than 4 same-category, top up with featured/other */
   if (related.length < 4) {
     const { data: extra } = await db
       .from('catalog_products')
@@ -882,11 +954,9 @@ function showError(message) {
     (extra || []).forEach(p => { if (!seen.has(p.id) && related.length < 4) { related.push(p); seen.add(p.id); } });
   }
 
-  /* SEO URL — prefer slug */
   const productUrl = product.canonical_url
     || `${SITE_URL}/product-details.html?slug=${encodeURIComponent(product.slug || product.id)}`;
 
-  /* Apply everything */
   renderProduct(product);
   renderGallery(product);
   renderRelated(related);
