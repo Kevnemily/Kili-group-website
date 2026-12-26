@@ -133,6 +133,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <style>
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
       display: inline-block;
@@ -146,6 +148,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       vertical-align: middle;
     }
     [hidden] { display: none !important; }
+
+    /* Partner marquee */
+    @keyframes marquee {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #partners-marquee { animation: none !important; }
+    }
   </style>
 </head>
 <body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary">
@@ -167,6 +178,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="#divisions" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Divisions</span></a>
           <a href="#products" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Products</span></a>
           <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Projects</span></a>
+          <a href="#clients" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Clients</span></a>
           <a href="#team" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">Leadership</span></a>
           <a href="news.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">News</span></a>
           <a href="#faq" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change"><span data-design-text-token="label-lg">FAQ</span></a>
@@ -189,7 +201,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Full-Bleed Rotating Hero -->
       <section class="relative bg-charcoal border-b border-charcoal-muted overflow-hidden">
         <div class="absolute inset-0 z-0" aria-hidden="true">
-          <img id="hero-slide-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA7zw7Ph2XZ924H_Dxt4WcT_j5EBg2AQKc7gY2PtWOE-SV16jPegEMHmt9izjEwQmE1fV4nov7RWaty3uUYz2ayx0TqqmD0-gFluJFAK97Mw8r0qhGwh4x-Z6CnmR-ni8MrPCIFuoOCI5ze3Io6cu0lkSd6TCs-NAT_-IhFpvVA_VIAqmu4pnhtDKFKkSpMz0y-M4CHsuAr4sv1wVMs_VTDPC7ygNfzR8KYoQmPvXuxpUiTnNcOIKc" alt="Kilimanjaro Group Limited East African open-pit mining and industrial supply operations" class="w-full h-full object-cover transition-opacity duration-500" onerror="this.style.display='none'">
+          <img id="hero-slide-img" src="https://res.cloudinary.com/dp7piqlbe/image/upload/v1786956389/KPL10308_ujalr4.jpg" alt="Kilimanjaro Group Limited East African open-pit mining and industrial supply operations" class="w-full h-full object-cover transition-opacity duration-500" onerror="this.style.display='none'">
           <div class="absolute inset-0 bg-charcoal/80"></div>
         </div>
 
@@ -1020,6 +1032,50 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
+      <!-- ================= TRUSTED BY INDUSTRY LEADERS ================= -->
+      <section id="clients" aria-label="Trusted by industry leaders" class="py-section lg:py-section-lg bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">Trusted By Industry Leaders</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+                The mining houses and OEMs that works with Kilimanjaro Group.
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant uppercase">Kahama · Geita · Dar es Salaam · 7 branches</span>
+          </div>
+
+          <!-- Logo marquee — populated from Supabase 'partners' table -->
+          <div class="relative overflow-hidden">
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-light-surface-container-low to-transparent z-10"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-light-surface-container-low to-transparent z-10"></div>
+
+            <div id="partners-marquee" class="flex gap-gutter-md w-max animate-[marquee_38s_linear_infinite] hover:[animation-play-state:paused]">
+              <!-- Static fallback skeletons (replaced by loadPartnerLogos) -->
+              <div class="flex gap-gutter-md">
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+              </div>
+              <div class="flex gap-gutter-md" aria-hidden="true">
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+                <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm skel"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- ================= /TRUSTED BY INDUSTRY LEADERS ================= -->
+
       <!-- Leadership -->
       <section id="team" class="py-section lg:py-section-lg border-b border-light-outline-variant">
         <div class="max-w-[1280px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
@@ -1328,6 +1384,54 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     (function () {
+      /* ---------- Supabase client ---------- */
+      const SUPABASE_URL = 'https://bufqcwcicvwknpyrofhc.supabase.co';
+      const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ1ZnFjd2NpY3Z3a25weXJvZmhjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MDk3MDQsImV4cCI6MjA3NDI4NTcwNH0.sxChRQ9w3aQPDWFCxANxpIHxvAmVBSyzUbGknZmKb_0';
+
+      let supabaseClient = null;
+      try {
+        if (window.supabase) {
+          supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+        }
+      } catch (e) { console.warn('[Supabase] init failed:', e); }
+
+      function escapeHtml(str) {
+        return String(str ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]);
+      }
+
+      /* ---------- Trusted By Industry Leaders — load partners from Supabase ---------- */
+      async function loadPartnerLogos() {
+        const track = document.getElementById('partners-marquee');
+        if (!track || !supabaseClient) return;
+
+        const { data, error } = await supabaseClient
+          .from('partners')
+          .select('name, logo_url, icon, short_description, display_order')
+          .eq('is_visible', true)
+          .order('display_order', { ascending: true });
+
+        if (error) { console.warn('[partners]', error.message); return; }
+        if (!data || !data.length) return; // keep static skeleton fallback
+
+        const card = (p, dup) => {
+          const name = p.name || '';
+          const media = p.logo_url
+            ? `<img src="${escapeHtml(p.logo_url)}" alt="${dup ? '' : escapeHtml(name)}" class="max-h-14 max-w-[160px] object-contain" loading="lazy">`
+            : `<div class="w-12 h-12 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary text-xl"><i class="${escapeHtml(p.icon || 'fa-solid fa-handshake')}"></i></div>`;
+          const desc = p.short_description
+            ? `<div class="font-body text-body-sm text-light-on-surface-variant mt-1 text-center leading-tight">${escapeHtml(p.short_description)}</div>`
+            : '';
+          return `
+            <div class="w-56 h-28 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm flex flex-col items-center justify-center p-4 shadow-sm hover:shadow-md transition-shadow">
+              ${media}
+              ${desc}
+            </div>`;
+        };
+
+        const group = dup => `<div class="flex gap-gutter-md"${dup ? ' aria-hidden="true"' : ''}>${data.map(p => card(p, dup)).join('')}</div>`;
+        track.innerHTML = group(false) + group(true);
+      }
+
       /* ---------- Division tabs ---------- */
       const divisionTabs = document.querySelectorAll('[data-division-tab]');
       const divisionPanels = document.querySelectorAll('[data-division-panel]');
@@ -1440,6 +1544,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             }
           }
         });
+      });
+
+      /* ---------- Boot ---------- */
+      document.addEventListener('DOMContentLoaded', () => {
+        loadPartnerLogos();
       });
     })();
   </script>
